@@ -1,9 +1,9 @@
 ---
 title: "7 Simple after School Snacks ..."
-description: "Mini Pizza; Home Made Popcorn; Frozen Grapes; Smoothies; Hummus and Carrots; More ..."
+description: "Mini Pizza; Home Made Popcorn; Frozen Grapes; Smoothies; Hummus and Carrots"
 url: "https://parenting.allwomenstalk.com/simple-after-school-snacks/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 7 Simple after School Snacks ...

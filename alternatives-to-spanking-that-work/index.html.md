@@ -1,9 +1,9 @@
 ---
 title: "7 Alternatives to Spanking That Work ..."
-description: "Revoking Privileges; Making the Punishment Fit the Crime; Time-out; Having a Heart-to-Heart; Extra Chores; More ..."
+description: "Revoking Privileges; Making the Punishment Fit the Crime; Time-out; Having a Heart-to-Heart; Extra Chores"
 url: "https://parenting.allwomenstalk.com/alternatives-to-spanking-that-work/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 7 Alternatives to Spanking That Work ...
@@ -42,16 +42,16 @@ What alternatives to spanking work for you? Share your ideas here. Moms offering
 
 ## Related Posts
 
-- [legos to build with your boyfriend](https://parenting.allwomenstalk.com/things-to-build-with-legos-that-your-kids-will-love/)
 - [myths about parenting](https://parenting.allwomenstalk.com/popular-myths-about-parenting-that-arent-true/)
-- [biology doesn't make you a parent](https://parenting.allwomenstalk.com/best-parenting-infographics/)
-- [why am i jealous of my stepchildren](https://parenting.allwomenstalk.com/tips-for-when-your-partner-is-jealous-of-your-child/)
-- [what is food production?](https://food.allwomenstalk.com/ways-to-get-your-kids-interested-in-cooking/)
-- [characteristics of a little child](https://lifestyle.allwomenstalk.com/characteristics-of-a-controlling-parent/)
-- [parenting hacks](https://parenting.allwomenstalk.com/gentle-parenting-hacks-that-really-work/)
-- [oobleck recipe nz](https://parenting.allwomenstalk.com/gooey-science-experiments-to-do-with-your-kid/)
 - [how to deal with stubborn child](https://parenting.allwomenstalk.com/tips-for-dealing-with-a-stubborn-child/)
+- [legos to build with your boyfriend](https://parenting.allwomenstalk.com/things-to-build-with-legos-that-your-kids-will-love/)
+- [what is food production?](https://food.allwomenstalk.com/ways-to-get-your-kids-interested-in-cooking/)
+- [biology doesn't make you a parent](https://parenting.allwomenstalk.com/best-parenting-infographics/)
+- [parenting hacks](https://parenting.allwomenstalk.com/gentle-parenting-hacks-that-really-work/)
+- [characteristics of a little child](https://lifestyle.allwomenstalk.com/characteristics-of-a-controlling-parent/)
 - [how to start a babysitting service](https://money.allwomenstalk.com/simple-ways-to-start-your-own-babysitting-business/)
+- [oobleck recipe nz](https://parenting.allwomenstalk.com/gooey-science-experiments-to-do-with-your-kid/)
+- [why am i jealous of my stepchildren](https://parenting.allwomenstalk.com/tips-for-when-your-partner-is-jealous-of-your-child/)
 - [7 Ways to Get Your Child to Sleep ...](https://parenting.allwomenstalk.com/7-ways-to-get-your-child-to-sleep/)
 - [7 Ways to Calm an Unhappy Child ...](https://parenting.allwomenstalk.com/7-ways-to-calm-an-unhappy-child/)
 

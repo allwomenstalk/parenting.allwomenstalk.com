@@ -1,9 +1,9 @@
 ---
 title: "Skip the Cake, Let's Eat a Gender Reveal Lasagna ..."
-description: "Stay ahead, stay chic. Trusted guides on beauty, wellness, fashion, and everything that defines today's empowered woman."
+description: "Yes, you read that right. A lasagna that reveals the gender of your baby and will be the talk of your gender reveal party. Move over cake, lasagna is here…"
 url: "https://parenting.allwomenstalk.com/skip-the-cake-lets-eat-a-gender-reveal-lasagna/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # Skip the Cake, Let's Eat a Gender Reveal Lasagna ...

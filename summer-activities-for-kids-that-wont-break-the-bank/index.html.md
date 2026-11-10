@@ -1,9 +1,9 @@
 ---
 title: "7 Fabulous Summer Activities That Won't Break the Bank ..."
-description: "Create a Treasure Map, an Obstacle Course, or a Waterpark in the Backyard; Watch a Movie; Free Workshops, Classes and Day Camps; Free or Discounted Zoo, Museum or Bowling Tickets; Take a Tour; More ..."
+description: "Create a Treasure Map, an Obstacle Course, or a Waterpark in the Backyard; Watch a Movie; Free Workshops, Classes and Day Camps"
 url: "https://parenting.allwomenstalk.com/summer-activities-for-kids-that-wont-break-the-bank/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 7 Fabulous Summer Activities That Won't Break the Bank ...

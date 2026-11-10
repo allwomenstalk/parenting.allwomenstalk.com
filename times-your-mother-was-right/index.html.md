@@ -1,9 +1,9 @@
 ---
 title: "9 Times Your Mother Was Right ..."
-description: "Lose the Bad Boy; Visit Your Grandparents; Don’t Smoke; Nothing Good Happens after 2am; Tell the Truth; More ..."
+description: "Lose the Bad Boy; Visit Your Grandparents; Don’t Smoke; Nothing Good Happens after 2am; Tell the Truth"
 url: "https://parenting.allwomenstalk.com/times-your-mother-was-right/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 9 Times Your Mother Was Right ...
@@ -50,16 +50,16 @@ You may not want to admit it, but you will slowly turn into your mother – and 
 
 ## Related Posts
 
-- [what's your favourite](https://food.allwomenstalk.com/things-your-cup-of-tea-might-say-about-your-personality/)
-- [teenage worries](https://teen.allwomenstalk.com/top-things-teens-worry-about/)
-- [how to ignore negative criticism](https://inspiration.allwomenstalk.com/reasons-to-ignore-peoples-negative-criticism/)
-- [shadow questions to ask yourself](https://inspiration.allwomenstalk.com/profound-questions-to-ask-yourself-in-life/)
-- [the telltale signs of a highly sensitive person](https://lifestyle.allwomenstalk.com/things-highly-sensitive-people-do-differently/)
-- [describe hermione](https://books.allwomenstalk.com/of-hermione-grangers-traits-that-you-should-steal/)
-- [though provoking questions](https://inspiration.allwomenstalk.com/thought-provoking-questions-to-ask-yourself-about-your-personality/)
-- [gift for forgiveness](https://inspiration.allwomenstalk.com/wonderful-gifts-of-forgiveness-that-you-should-always-remember/)
-- [misconceptions of happiness](https://inspiration.allwomenstalk.com/happiness-myths-that-could-be-holding-you-back/)
 - [misconceptions of introverts](https://lifestyle.allwomenstalk.com/very-popular-myths-about-introverts-that-arent-true/)
+- [shadow questions to ask yourself](https://inspiration.allwomenstalk.com/profound-questions-to-ask-yourself-in-life/)
+- [gift for forgiveness](https://inspiration.allwomenstalk.com/wonderful-gifts-of-forgiveness-that-you-should-always-remember/)
+- [describe hermione](https://books.allwomenstalk.com/of-hermione-grangers-traits-that-you-should-steal/)
+- [misconceptions of happiness](https://inspiration.allwomenstalk.com/happiness-myths-that-could-be-holding-you-back/)
+- [how to ignore negative criticism](https://inspiration.allwomenstalk.com/reasons-to-ignore-peoples-negative-criticism/)
+- [though provoking questions](https://inspiration.allwomenstalk.com/thought-provoking-questions-to-ask-yourself-about-your-personality/)
+- [the telltale signs of a highly sensitive person](https://lifestyle.allwomenstalk.com/things-highly-sensitive-people-do-differently/)
+- [teenage worries](https://teen.allwomenstalk.com/top-things-teens-worry-about/)
+- [what's your favourite](https://food.allwomenstalk.com/things-your-cup-of-tea-might-say-about-your-personality/)
 - [8 Things Mothers like to Say ...](https://parenting.allwomenstalk.com/8-things-mothers-like-to-say/)
 - [8 Things Every New Mom Should Know ...](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
 

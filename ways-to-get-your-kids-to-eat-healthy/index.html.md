@@ -1,9 +1,9 @@
 ---
 title: "9 Ways to Get Your Kids to Eat Healthy ..."
-description: "Be Consistent; Set a Good Example; Take Your Children Grocery Shopping; Make Breakfast Every Morning; Avoid Foods That Cater to Kids; More ..."
+description: "Be Consistent; Set a Good Example; Take Your Children Grocery Shopping; Make Breakfast Every Morning; Avoid Foods That Cater to Kids"
 url: "https://parenting.allwomenstalk.com/ways-to-get-your-kids-to-eat-healthy/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 9 Ways to Get Your Kids to Eat Healthy ...

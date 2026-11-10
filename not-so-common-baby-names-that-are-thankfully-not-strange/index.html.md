@@ -1,9 +1,9 @@
 ---
 title: "11 Not-so-common Baby Names That Are Thankfully Not Strange ..."
-description: "Carter; Violet; Joel; Maeve; Jude; More ..."
+description: "Carter; Violet; Joel; Maeve; Jude"
 url: "https://parenting.allwomenstalk.com/not-so-common-baby-names-that-are-thankfully-not-strange/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # 11 Not\-so\-common Baby Names That Are Thankfully Not Strange ...
@@ -82,16 +82,16 @@ This article was written in collaboration with editor Lydia Sheehan.
 
 ## Related Posts
 
-- [victorian english words](https://lifestyle.allwomenstalk.com/victorian-words-you-should-add-to-your-vocabulary/)
-- [rare vocabulary words](https://lifestyle.allwomenstalk.com/uncommon-words-to-add-to-your-vocabulary/)
-- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
-- [how to pronounce billerica ma](https://travel.allwomenstalk.com/towns-in-massachusetts-youve-been-mispronouncing/)
-- [kalology facts](https://lifestyle.allwomenstalk.com/more-words-you-probably-dont-know/)
-- [talkers](https://lifestyle.allwomenstalk.com/most-entertaining-types-of-talkers/)
 - [nc romeo and juliet law](https://lifestyle.allwomenstalk.com/weird-laws-in-the-united-states-thatll-make-you-laugh/)
-- [code name for friends](https://lifestyle.allwomenstalk.com/creative-ways-to-create-nicknames-for-your-friends/)
-- [small boutique ideas](https://lifestyle.allwomenstalk.com/ridiculous-questions-you-hear-as-a-small-boutique-owner/)
 - [is mines grammatically correct](https://lifestyle.allwomenstalk.com/worst-grammar-mistakes-that-are-surprisingly-common/)
+- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
+- [kalology facts](https://lifestyle.allwomenstalk.com/more-words-you-probably-dont-know/)
+- [code name for friends](https://lifestyle.allwomenstalk.com/creative-ways-to-create-nicknames-for-your-friends/)
+- [how to pronounce billerica ma](https://travel.allwomenstalk.com/towns-in-massachusetts-youve-been-mispronouncing/)
+- [small boutique ideas](https://lifestyle.allwomenstalk.com/ridiculous-questions-you-hear-as-a-small-boutique-owner/)
+- [rare vocabulary words](https://lifestyle.allwomenstalk.com/uncommon-words-to-add-to-your-vocabulary/)
+- [victorian english words](https://lifestyle.allwomenstalk.com/victorian-words-you-should-add-to-your-vocabulary/)
+- [talkers](https://lifestyle.allwomenstalk.com/most-entertaining-types-of-talkers/)
 - [25 Cute Uncommon Baby Names ...](https://parenting.allwomenstalk.com/cute-uncommon-baby-names/)
 - [7 Darling Baby Pictures ...](https://allwomenstalk.com/7-darling-baby-pictures/)
 

@@ -1,9 +1,9 @@
 ---
 title: "Can't Stand Cookies? 7 Alternatives Santa Will Adore ..."
-description: "Brownies in Cookie Cutter Shapes; Carrots for the Reindeer; Healthy Muffins; Assorted Chocolate; Fruit; More ..."
+description: "Brownies in Cookie Cutter Shapes; Carrots for the Reindeer; Healthy Muffins; Assorted Chocolate; Fruit"
 url: "https://parenting.allwomenstalk.com/cant-stand-cookies-alternatives-santa-will-adore/"
 category: "parenting"
-last_updated: "2026-10-22"
+last_updated: "2026-11-10"
 ---
 
 # Can't Stand Cookies? 7 Alternatives Santa Will Adore ...
@@ -48,16 +48,16 @@ If you're sick of cookies, tell your children about one of Santa's other favorit
 
 ## Related Posts
 
-- [what to make with jello](https://food.allwomenstalk.com/jello-recipes-to-serve-at-your-new-years-party/)
-- [food in snow](https://food.allwomenstalk.com/desserts-you-can-make-using-freshly-fallen-snow/)
+- [chewing gum](https://love.allwomenstalk.com/the-tastiest-flavors-of-gum-to-chew-before-kissing/)
+- [treehouse gingerbread house](https://food.allwomenstalk.com/gingerbread-houses-that-look-as-good-as-they-taste/)
+- [chocolate recipes christmas](https://food.allwomenstalk.com/festive-desserts-for-chocoholics/)
+- [make ahead cookies for wedding reception](https://wedding.allwomenstalk.com/skip-the-cake-and-go-for-these-cute-wedding-desserts/)
 - [night owl icing](https://food.allwomenstalk.com/cute-shapes-to-cut-your-christmas-cookies-into/)
 - [what is the hardest thing to bake](https://food.allwomenstalk.com/romantic-desserts-to-make-with-your-bf-to-set-the-mood/)
-- [easy dessert recipes from around the world](https://food.allwomenstalk.com/you-need-to-try-these-delicious-desserts-from-around-the-world/)
-- [treehouse gingerbread house](https://food.allwomenstalk.com/gingerbread-houses-that-look-as-good-as-they-taste/)
 - [christmas party appetizers](https://food.allwomenstalk.com/tiny-toothpick-appetizers-thatll-fit-any-occasion/)
-- [make ahead cookies for wedding reception](https://wedding.allwomenstalk.com/skip-the-cake-and-go-for-these-cute-wedding-desserts/)
-- [chocolate recipes christmas](https://food.allwomenstalk.com/festive-desserts-for-chocoholics/)
-- [chewing gum](https://love.allwomenstalk.com/the-tastiest-flavors-of-gum-to-chew-before-kissing/)
+- [food in snow](https://food.allwomenstalk.com/desserts-you-can-make-using-freshly-fallen-snow/)
+- [what to make with jello](https://food.allwomenstalk.com/jello-recipes-to-serve-at-your-new-years-party/)
+- [easy dessert recipes from around the world](https://food.allwomenstalk.com/you-need-to-try-these-delicious-desserts-from-around-the-world/)
 - [7 Great Cookie Recipes ...](https://thecrepescafe.com/great-cookie-recipes-2/)
 - [7 Types of Cookies That I Love ...](https://cooking.allwomenstalk.com/types-of-cookies-that-i-love/)
 
