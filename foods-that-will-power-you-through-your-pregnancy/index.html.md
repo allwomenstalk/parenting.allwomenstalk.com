@@ -1,12 +1,12 @@
 ---
-title: "7 Foods That Will Power You through Your Pregnancy 🤰🤰🤰🤰 ..."
+title: "7 Foods That Will Power You through Your Pregnancy ..."
 description: "Pour Yourself a Bowl of Cereal; Nonfat Milk is a Pretty Great Choice; Carry a Banana Everywhere You Go; Make Sure You Eat Some Chicken or Lean Beef"
 url: "https://parenting.allwomenstalk.com/foods-that-will-power-you-through-your-pregnancy/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# 7 Foods That Will Power You through Your Pregnancy 🤰🤰🤰🤰 ...
+# 7 Foods That Will Power You through Your Pregnancy ...
 
 Being pregnant is a wonderful time, even if it isn’t the most comfortable thing you’ll ever go through. While you are growing your new baby, it’s important to eat the right foods to help him or her grow and develop normally. The foods you eat will go to your baby, but they will also benefit you as well. Talk to your doctor about how many calories you need. In the meantime, these foods are great options for both mom and baby.
 

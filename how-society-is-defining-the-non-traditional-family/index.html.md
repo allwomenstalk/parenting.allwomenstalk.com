@@ -1,5 +1,5 @@
 ---
-title: "How Society is Defining the Non-Traditional Family to Make It the New Norm 🆕 ..."
+title: "How Society is Defining the Non-Traditional Family to Make It the New Norm ..."
 description: "Everyone remembers this iconic family the Brady Bunch, but in today's day and age, more and more people are defining the non-traditional family . The Brady…"
 url: "https://parenting.allwomenstalk.com/how-society-is-defining-the-non-traditional-family/"
 category: "parenting"

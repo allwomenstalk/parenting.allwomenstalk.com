@@ -1,12 +1,12 @@
 ---
-title: "How to Help Your Kids Make the Adjustment to a 🆕 Addition to the Family ‍‍‍ ..."
+title: "How to Help Your Kids Make the Adjustment to a Addition to the Family ..."
 description: "Constantly Point at Your Belly; Read Books about Big Brother/big Sister; Take Them Shopping for Baby Stuff; Prepare the Nursery with Them"
 url: "https://parenting.allwomenstalk.com/new-baby-coming-heres-how-to-make-your-kids-love-the-new-addition/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# How to Help Your Kids Make the Adjustment to a 🆕 Addition to the Family ‍‍‍ ...
+# How to Help Your Kids Make the Adjustment to a Addition to the Family ...
 
 A new baby is coming to your home soon and you're wondering, "How do I prepare my older children for the new addition to our family?" It can be tough but as with other things in life, it starts with good planning, followed by careful implementation, and sustained by diligent follow-ups. Here are some tips to make your older children love your new bundle of joy:
 

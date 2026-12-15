@@ -1,12 +1,12 @@
 ---
-title: "Great Ways for Parents ‍‍‍ to Use Technology to Help Manage Their Kids Homework ..."
+title: "Great Ways for Parents to Use Technology to Help Manage Their Kids Homework ..."
 description: "Google Keep; Google Sheets; Individual Folders"
 url: "https://parenting.allwomenstalk.com/how-to-use-technology-to-help-with-kids-homework/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# Great Ways for Parents ‍‍‍ to Use Technology to Help Manage Their Kids Homework ...
+# Great Ways for Parents to Use Technology to Help Manage Their Kids Homework ...
 
 Here's **how to use technology to help with kids' homework**.
 

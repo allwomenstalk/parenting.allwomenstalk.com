@@ -1,12 +1,12 @@
 ---
-title: "Positive Affirmations to Encourage Your Children ‍‍‍ and Build Them up ..."
+title: "Positive Affirmations to Encourage Your Children and Build Them up ..."
 description: "You Make Me Laugh!; You Have the Best Ideas!; You Have Such a Big Heart!; You Are so Kind!; You Are so Good at Helping!"
 url: "https://parenting.allwomenstalk.com/positive-affirmations-to-encourage-your-children-and-build-them-up/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# Positive Affirmations to Encourage Your Children ‍‍‍ and Build Them up ...
+# Positive Affirmations to Encourage Your Children and Build Them up ...
 
 If you're in the middle of raising the next generation of strong, capable, bright little humans, chances are, you're always looking for creative, encouraging affirmations you can share with them. Whether you're celebrating a success or just want to let them know how very special they are, here are a few of my favorite kids'-esteem-building affirmations you can use.
 

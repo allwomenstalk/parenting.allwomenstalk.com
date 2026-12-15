@@ -1,5 +1,5 @@
 ---
-title: "7 Best Books for Soon to Be Parents ‍‍ to Read up on Their Tater-Tot ..."
+title: "7 Best Books for Soon to Be Parents to Read up on Their Tater-Tot ..."
 description: "Your Pregnancy and Childbirth; The Happiest Mom; Happier at Home; Things I've Said to My Children; The Happiest Baby Guide to Great Sleep"
 url: "https://parenting.allwomenstalk.com/best-books-for-soon-to-be-parents/"
 category: "parenting"

@@ -1,12 +1,12 @@
 ---
-title: "Is the 🤔 Digital Age Good for Today's Kids ?"
+title: "Is the Digital Age Good for Today's Kids ?"
 description: "Kids today are smarter than ever but…..are they overexposed to the digital age, social media and the like? Is the digital age good for today's kids ? Have you…"
 url: "https://parenting.allwomenstalk.com/is-the-digital-age-good-for-todays-kids/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# Is the 🤔 Digital Age Good for Today's Kids ?
+# Is the Digital Age Good for Today's Kids ?
 
 Kids today are smarter than ever but…..are they overexposed to the digital age, social media and the like? **Is the digital age good for today's kids**?
 

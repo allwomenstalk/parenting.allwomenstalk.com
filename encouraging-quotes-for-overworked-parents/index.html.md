@@ -1,12 +1,12 @@
 ---
-title: "Encouraging Quotes for Overworked Parents ‍‍‍ ..."
+title: "Encouraging Quotes for Overworked Parents ..."
 description: "What Life is All about; How They Feel; Think Happy Thoughts; You Have Strength; Inspire Them"
 url: "https://parenting.allwomenstalk.com/encouraging-quotes-for-overworked-parents/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# Encouraging Quotes for Overworked Parents ‍‍‍ ...
+# Encouraging Quotes for Overworked Parents ...
 
 Even on the good day, being a parent is hard. Kids are a lot of work and it's can be challenging to raise them when they are sassy, grumpy and disobedient. No matter how old your kids are, parents all need some encouragement from time to time. Next time parenting threatens to do you in, read these awesome quotes.
 

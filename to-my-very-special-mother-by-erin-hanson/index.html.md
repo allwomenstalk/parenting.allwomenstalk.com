@@ -1,12 +1,12 @@
 ---
-title: "To My Very Special Mother ‍‍ by Erin Hanson ..."
+title: "To My Very Special Mother by Erin Hanson ..."
 description: "To My Very Special Mother by Erin Hanson On her very special day, Am writing you this poem. Since there's some things I'd like to say, Thanks for thinking I'm…"
 url: "https://parenting.allwomenstalk.com/to-my-very-special-mother-by-erin-hanson/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# To My Very Special Mother ‍‍ by Erin Hanson ...
+# To My Very Special Mother by Erin Hanson ...
 
 **To My Very Special Mother by Erin Hanson**
 

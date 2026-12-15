@@ -1,12 +1,12 @@
 ---
-title: "7 Nutritional Tips for Eating Healthy 🥗 during Your Pregnancy 🤰 ..."
+title: "7 Nutritional Tips for Eating Healthy during Your Pregnancy ..."
 description: "Always Eat Breakfast; Eat a High Fiber Diet; Healthy Snacks; Take a Prenatal Vitamin Daily; Consume 12 Ounces of Fish Weekly"
 url: "https://parenting.allwomenstalk.com/how-to-eat-healthy-during-your-pregnancy/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# 7 Nutritional Tips for Eating Healthy 🥗 during Your Pregnancy 🤰 ...
+# 7 Nutritional Tips for Eating Healthy during Your Pregnancy ...
 
 Wondering **how to eat healthy during your pregnancy**? It's important to get the right nutrients so that you and your baby are healthy during pregnancy and after delivery. You've heard all about what you can't eat - sushi, unpasteurized cheese, wine, just to name a few, but do you know what you should be eating? Here's **how to eat healthy during your pregnancy**.
 

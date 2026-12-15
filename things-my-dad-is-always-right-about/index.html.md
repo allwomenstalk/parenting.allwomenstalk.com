@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Dad ‍‍ is Always Right about ..."
+title: "7 Things Your Dad is Always Right about ..."
 description: "Just Because You Have It Doesn’t Mean You Have to Spend It; Boyfriends; You Can Always do Better; School; Friends"
 url: "https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# 7 Things Your Dad ‍‍ is Always Right about ...
+# 7 Things Your Dad is Always Right about ...
 
 There are an insane amount of **things your dad is always right about**. It's certainly true about my Dad. It’s been a tad infuriating over the years and I’ve rarely admitted to him how spot on his assumptions and advice have been. He seems to have a gift for always knowing what’s going to happen. Since I was young, the things my dad is always right about have been adding up. I don’t always abide by his guidance at first, but in the end what he told me to do in the beginning ends up being the right thing to do. Here are the **things your dad is always right about**.
 

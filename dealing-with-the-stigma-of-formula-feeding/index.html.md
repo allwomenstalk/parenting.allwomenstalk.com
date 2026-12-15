@@ -1,12 +1,12 @@
 ---
-title: "How to Deal with the Stigma 🤐 of Formula Feeding for Moms ..."
+title: "How to Deal with the Stigma of Formula Feeding for Moms ..."
 description: "Are you dealing with the stigma of formula feeding? It is true that breastfeeding has many added benefits when compared to bottle feeding. However, women who…"
 url: "https://parenting.allwomenstalk.com/dealing-with-the-stigma-of-formula-feeding/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# How to Deal with the Stigma 🤐 of Formula Feeding for Moms ...
+# How to Deal with the Stigma of Formula Feeding for Moms ...
 
 Are you **dealing with the stigma of formula feeding?** It is true that breastfeeding has many added benefits when compared to bottle feeding. However, women who choose not to or are unable to breastfeed are sometimes looked down upon. Being a fairly new mom myself I chose to formula feed my daughter and several factors played into this decision.
 

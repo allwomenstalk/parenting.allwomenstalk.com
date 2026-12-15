@@ -1,12 +1,12 @@
 ---
-title: "Exceptional ⭐️ Things for Parents to Remember 🤔 when Disciplining Your Child ‍‍‍ ..."
+title: "Exceptional Things for Parents to Remember when Disciplining Your Child ..."
 description: "Patience is Really a Virtue; Every Child is Different; The Reward System Still Works (most of the Time)"
 url: "https://parenting.allwomenstalk.com/things-to-remember-when-disciplining-your-child/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# Exceptional ⭐️ Things for Parents to Remember 🤔 when Disciplining Your Child ‍‍‍ ...
+# Exceptional Things for Parents to Remember when Disciplining Your Child ...
 
 As a parent, there are some **things to remember when disciplining your child**. Parenting is as hard as it is amazing. You are the most sleep deprived person in the world. It's never ending cleanup duties. You wonder how you tolerate the mess, but you do. Sometimes it gets overwhelming and you just want to scream, and when you see that messy face with all the reasons why, you just burst into laughter. It's easy to say "calm down" when you really want to scream. Here are some **things to remember when disciplining your child**.
 

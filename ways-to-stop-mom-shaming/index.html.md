@@ -1,12 +1,12 @@
 ---
-title: "Doable Ways to Stop Mom Shaming ‍‍ Because We've All Had Enough 🤚 ..."
+title: "Doable Ways to Stop Mom Shaming Because We've All Had Enough ..."
 description: "Telling an Expecting Mother How Big She is; Do NOT Try to Touch the Belly without Permission; Do Not Try to One up Each Other with Birth Stories"
 url: "https://parenting.allwomenstalk.com/ways-to-stop-mom-shaming/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# Doable Ways to Stop Mom Shaming ‍‍ Because We've All Had Enough 🤚 ...
+# Doable Ways to Stop Mom Shaming Because We've All Had Enough ...
 
 I think we can all use some **ways to stop mom shaming**. Being a new mother myself, I have heard and experienced all sorts of unwanted advice, comments, and just plain rude statements regarding my child, my appearance, or gasp, the way I choose to feed him. Unfortunately, these things happen and as much as we would like to avoid them, here are some easy **ways to stop mom shaming**. We have enough to worry about!
 

@@ -1,12 +1,12 @@
 ---
-title: "My Experience of Becoming a Mother ‍‍ ..."
+title: "My Experience of Becoming a Mother ..."
 description: "Here's my experience of becoming a mother. Ah being a mother. Whimsical. Magical. Wonderous. When I found out I was pregnant with Sam, I was excited. Rick was…"
 url: "https://parenting.allwomenstalk.com/my-experience-of-becoming-a-mother/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# My Experience of Becoming a Mother ‍‍ ...
+# My Experience of Becoming a Mother ...
 
 Here's my **experience of becoming a mother.**
 

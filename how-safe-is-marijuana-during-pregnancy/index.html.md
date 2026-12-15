@@ -1,12 +1,12 @@
 ---
-title: "How Safe 🤔 is Marijuana during Pregnancy 🤰?"
+title: "How Safe is Marijuana during Pregnancy?"
 description: "Have you ever asked how safe is marijuana during pregnancy ? Look up the Facebook group \"Pot Smoking Moms Who Cuss Sometimes\" and you will find 2600 members…"
 url: "https://parenting.allwomenstalk.com/how-safe-is-marijuana-during-pregnancy/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# How Safe 🤔 is Marijuana during Pregnancy 🤰?
+# How Safe is Marijuana during Pregnancy?
 
 Have you ever asked **how safe is marijuana during pregnancy**? Look up the Facebook group "Pot Smoking Moms Who Cuss Sometimes" and you will find 2600 members consisting of mothers that partake in cannabis. From postpartum depression to morning sickness, marijuana is used as an all natural and seemingly harmless remedy. But, what are the effects? How safe is it really? The truth is, science really can’t say.
 

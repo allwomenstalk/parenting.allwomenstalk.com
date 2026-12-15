@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Entertain Kids While Thanksgiving Cooks 🦃 ..."
+title: "7 Ways to Entertain Kids While Thanksgiving Cooks ..."
 description: "Colorful Tablecloth; Set out a Craft; Let Them Help; Screen a Favorite Movie; Put out Board Games"
 url: "https://parenting.allwomenstalk.com/ways-to-entertain-kids-while-thanksgiving-cooks/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# 7 Ways to Entertain Kids While Thanksgiving Cooks 🦃 ...
+# 7 Ways to Entertain Kids While Thanksgiving Cooks ...
 
 If you need some ways to entertain kids this year while Thanksgiving dinner is cooking, you are in the right place. I have three kids of my own and a ton of nieces, nephews and cousins that run through the house causing havoc wherever they go. Keeping kids busy helps prevent disaster and keeps you sane while you cook. So, without further ado, here are some fun and easy ways to entertain kids so that you can prepare the meal and the kids can have some fun at the same time.
 

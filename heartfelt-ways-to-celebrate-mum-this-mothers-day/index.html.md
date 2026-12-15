@@ -1,12 +1,12 @@
 ---
-title: "3 Heartfelt Ways to Celebrate Mum ‍‍ This Mother's Day ..."
+title: "3 Heartfelt Ways to Celebrate Mum This Mother's Day ..."
 description: "Thoughtful Gifts; Plant a Garden; Scenic Walk"
 url: "https://parenting.allwomenstalk.com/heartfelt-ways-to-celebrate-mum-this-mothers-day/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# 3 Heartfelt Ways to Celebrate Mum ‍‍ This Mother's Day ...
+# 3 Heartfelt Ways to Celebrate Mum This Mother's Day ...
 
 Mother’s Day in the UK in 2018 is Sunday March 11th. If you’re looking for **ways to celebrate mum on Mother’s Day**, you’ve come to the right place.
 

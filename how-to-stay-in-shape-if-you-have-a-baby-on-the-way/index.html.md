@@ -1,12 +1,12 @@
 ---
-title: "Awesome Tips for Mommys to Be 🤰🤰🤰🤰 to Stay Fit during Pregnancy ..."
+title: "Awesome Tips for Mommys to Be to Stay Fit during Pregnancy ..."
 description: "Listen to Your Body; Move Every Hour; Choose Healthy Meals; Always Park Further Away; Set Your Daily Fitness Goals"
 url: "https://parenting.allwomenstalk.com/how-to-stay-in-shape-if-you-have-a-baby-on-the-way/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# Awesome Tips for Mommys to Be 🤰🤰🤰🤰 to Stay Fit during Pregnancy ...
+# Awesome Tips for Mommys to Be to Stay Fit during Pregnancy ...
 
 If you want to stay in shape while you are pregnant you have to continue to exercise on a regular basis, listen to your body and keep moving. You can easily lay your feet up for the next 9-10 months of your pregnancy but studies show your labor will be more difficult as a result and it will take a heck of a lot to get back in your pre-baby shape. As a mom of three with a fourth child on the way, I have exercised with every pregnancy until the day I delivered and if your doctor gives you approval, so can you! As a result, I had speedier deliveries, was happier, healthier and my new arrival was healthier from my efforts. So follow my tips in how you can stay in shape if you have a baby on the way, and congrats in advance, beautiful mama!
 

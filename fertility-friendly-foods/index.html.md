@@ -1,5 +1,5 @@
 ---
-title: "Fertility-friendly Foods 🥦🥚🥛for Women Who Want to Conceive 🤰 ..."
+title: "Fertility-friendly Foods for Women Who Want to Conceive ..."
 description: "Beans, Lentils, and Tofu; Full-Fat Dairy Foods; Dark Leafy Greens; Pumpkin Seeds; Whole Grains"
 url: "https://parenting.allwomenstalk.com/fertility-friendly-foods/"
 category: "parenting"

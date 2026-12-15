@@ -1,5 +1,5 @@
 ---
-title: "3 Emotional Challenges Stay-at-Home Dads ‍‍ Face ..."
+title: "3 Emotional Challenges Stay-at-Home Dads Face ..."
 description: "I Should Be Working; I Hope She Doesn't Criticize or Patronize the Work I've Done; Will She Leave Me/what Does She Need Me for?"
 url: "https://parenting.allwomenstalk.com/emotional-challenges-for-stay-at-home-dads/"
 category: "parenting"

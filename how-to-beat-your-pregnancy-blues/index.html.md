@@ -1,5 +1,5 @@
 ---
-title: "Heart-Warming 🤗 Tips to Help Mamas-to-Be Beat the Pregnancy Blues ..."
+title: "Heart-Warming Tips to Help Mamas-to-Be Beat the Pregnancy Blues ..."
 description: "Get out; Get Dressed; Pace Yourself; Take a Class; Discuss Your Situation with Adults"
 url: "https://parenting.allwomenstalk.com/how-to-beat-your-pregnancy-blues/"
 category: "parenting"

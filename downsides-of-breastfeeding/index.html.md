@@ -1,12 +1,12 @@
 ---
-title: "9 Downsides of Breastfeeding for Moms Contemplating It 🤔 ..."
+title: "9 Downsides of Breastfeeding for Moms Contemplating It ..."
 description: "Pushy Nurses; Breast Milk Production; Latching Issues; Family Members Who Agree or Disagree; Pain and Engorgement"
 url: "https://parenting.allwomenstalk.com/downsides-of-breastfeeding/"
 category: "parenting"
 last_updated: "2026-12-15"
 ---
 
-# 9 Downsides of Breastfeeding for Moms Contemplating It 🤔 ...
+# 9 Downsides of Breastfeeding for Moms Contemplating It ...
 
 If you're a nursing mother, you know there are some **downsides of breastfeeding.** You also know that you'll do anything for baby and can often get past them. You also know that if you choose not to breastfeed, that your baby can grow and develop just find with formula. If your little one hasn't been born yet, understanding the **downsides of breastfeeding** can help you make the decision that's best for you and your new baby.
 

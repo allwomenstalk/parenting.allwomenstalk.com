@@ -1,5 +1,5 @@
 ---
-title: "That Beautiful Moment when Your #couplesgoals Become #famgoals ‍‍‍ ..."
+title: "That Beautiful Moment when Your #couplesgoals Become #famgoals ..."
 description: "Road Trip for 3; Kiss the Bump; Big Bear for Baby?; Daddy to Be; Matching Outfits"
 url: "https://parenting.allwomenstalk.com/that-beautiful-moment-when-your-couplesgoals-become-famgoals/"
 category: "parenting"
