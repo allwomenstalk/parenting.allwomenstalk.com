@@ -3,7 +3,7 @@ title: "You Have to See These Rice Ball Babies ..."
 description: "There's a new trend in Japan involving little children. It's called Rice Ball Babies! What is that, you ask? Why, it's when parents squish their child's head…"
 url: "https://parenting.allwomenstalk.com/you-have-to-see-these-rice-ball-babies/"
 category: "parenting"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # You Have to See These Rice Ball Babies ...
@@ -29,15 +29,15 @@ Now aren't those babies (and kittens) absolutely adorable? As long as you don't 
 ## Related Posts
 
 - [spin the bottle with sister](https://love.allwomenstalk.com/short-story-spin-the-bottle/)
-- [cards against humanity funny](https://funny.allwomenstalk.com/the-funniest-cards-against-humanity-photos/)
-- [17gifs](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-cancer/)
-- [marrige gif](https://love.allwomenstalk.com/the-first-year-of-marriage-a-trainwreck-fairy-tale-told-in-gifs/)
-- [plastic surgery you can't hide it forever](https://beauty.allwomenstalk.com/youll-never-believe-these-plastic-surgery-stories/)
-- [kissing gif for whatsapp](https://love.allwomenstalk.com/pieces-of-pda-that-arent-at-all-inappropriate/)
-- [funny football commercials](https://funny.allwomenstalk.com/the-funniest-commercials-from-superbowl-50/)
-- [cheating girlfriend story](https://love.allwomenstalk.com/an-eye-opening-short-story-about-cheating/)
 - [loreal paris riche le stylo vegas](https://movies.allwomenstalk.com/funny-superbowl-commercials-youll-crack-up-at/)
+- [17gifs](https://lifestyle.allwomenstalk.com/gifs-that-perfectly-describe-a-cancer/)
 - [true crime docs](https://movies.allwomenstalk.com/true-crime-shock-docs-that-will-keep-you-up-at-night/)
+- [cards against humanity funny](https://funny.allwomenstalk.com/the-funniest-cards-against-humanity-photos/)
+- [plastic surgery you can't hide it forever](https://beauty.allwomenstalk.com/youll-never-believe-these-plastic-surgery-stories/)
+- [funny football commercials](https://funny.allwomenstalk.com/the-funniest-commercials-from-superbowl-50/)
+- [marrige gif](https://love.allwomenstalk.com/the-first-year-of-marriage-a-trainwreck-fairy-tale-told-in-gifs/)
+- [kissing gif for whatsapp](https://love.allwomenstalk.com/pieces-of-pda-that-arent-at-all-inappropriate/)
+- [cheating girlfriend story](https://love.allwomenstalk.com/an-eye-opening-short-story-about-cheating/)
 - [Tasty Treats ...](https://allwomenstalk.com/tasty-treats/)
 - [50 of the Cutest Cupcakes You'll Ever See ...](https://food.allwomenstalk.com/of-the-cutest-cupcakes-youll-ever-see/)
 

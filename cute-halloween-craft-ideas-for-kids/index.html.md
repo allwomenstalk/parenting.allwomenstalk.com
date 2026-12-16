@@ -3,7 +3,7 @@ title: "7 Simple and Fun Halloween Crafts for Kids"
 description: "Pumpkin Masks; Footprint Ghosts; Pumpkin Bags"
 url: "https://parenting.allwomenstalk.com/cute-halloween-craft-ideas-for-kids/"
 category: "parenting"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Simple and Fun Halloween Crafts for Kids
@@ -24,16 +24,16 @@ These are perfect for collecting treats or storing small autumn treasures. Start
 
 ## Related Posts
 
-- [alien hemorrhage](https://food.allwomenstalk.com/terrifyingly-delicious-cocktails-for-halloween-thatll-stun-your-guests/)
-- [plus size ren faire ideas](https://fashion.allwomenstalk.com/incredible-ren-faire-costumes/)
-- [inflatable jelly bean costume](https://diy.allwomenstalk.com/totally-simple-diy-halloween-costumes-for-kids/)
-- [lady sugar skull tattoo](https://lifestyle.allwomenstalk.com/downright-awesome-sugar-skulls-youre-going-to-love/)
 - [true blood halloween costume](https://fashion.allwomenstalk.com/common-halloween-costumes-youll-see-at-every-party/)
-- [phantom of opera costume ideas](https://fashion.allwomenstalk.com/masquerade-costume-ideas/)
-- [queen nefertiti outfit](https://fashion.allwomenstalk.com/awesome-costumes-for-you-next-costume-party/)
-- [traditional dress of brazil](https://fashion.allwomenstalk.com/traditional-costumes-from-around-the-world/)
+- [alien hemorrhage](https://food.allwomenstalk.com/terrifyingly-delicious-cocktails-for-halloween-thatll-stun-your-guests/)
 - [neil patrick harris costumes](https://celebs.allwomenstalk.com/celebrity-halloween-costumes-that-made-us-gasp-and-groan/)
+- [lady sugar skull tattoo](https://lifestyle.allwomenstalk.com/downright-awesome-sugar-skulls-youre-going-to-love/)
+- [phantom of opera costume ideas](https://fashion.allwomenstalk.com/masquerade-costume-ideas/)
+- [inflatable jelly bean costume](https://diy.allwomenstalk.com/totally-simple-diy-halloween-costumes-for-kids/)
+- [queen nefertiti outfit](https://fashion.allwomenstalk.com/awesome-costumes-for-you-next-costume-party/)
 - [best pumpkin patches in the u.s.](https://travel.allwomenstalk.com/epic-pumpkin-patches-in-the-united-states/)
+- [plus size ren faire ideas](https://fashion.allwomenstalk.com/incredible-ren-faire-costumes/)
+- [traditional dress of brazil](https://fashion.allwomenstalk.com/traditional-costumes-from-around-the-world/)
 - [7 Great Halloween Crafts for Kids ...](https://allwomenstalk.com/7-great-halloween-crafts-for-kids/)
 - [7 Halloween Crafts to do with Your Child ...](https://allwomenstalk.com/7-halloween-crafts-to-do-with-your-child/)
 
