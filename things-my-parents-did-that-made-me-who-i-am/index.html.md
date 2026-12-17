@@ -3,7 +3,7 @@ title: "7 Things My Parents Did That Made Me Who I Am ..."
 description: "Always Open; Family Dinners; Let Us Make Our Own Mistakes; Always There to Help; Financial Planning"
 url: "https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/"
 category: "parenting"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Things My Parents Did That Made Me Who I Am ...
@@ -44,15 +44,15 @@ My parents have taught me a lot through the years and helped me grow into the pe
 
 ## Related Posts
 
-- [someone who is always right](https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/)
-- [how to appreciate the small things in life](https://inspiration.allwomenstalk.com/little-things-in-life-to-appreciate/)
 - [victorian etiquette for gentlemen](https://lifestyle.allwomenstalk.com/rules-of-victorian-etiquette-we-should-still-observe/)
-- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
 - [question about decision making](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
-- [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
-- [secrets of happy people](https://lifestyle.allwomenstalk.com/new-secrets-of-happy-people/)
-- [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
 - [geeky glasses meaning](https://lifestyle.allwomenstalk.com/perks-of-being-a-nerd/)
+- [how to appreciate the small things in life](https://inspiration.allwomenstalk.com/little-things-in-life-to-appreciate/)
+- [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
+- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
+- [someone who is always right](https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/)
+- [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
+- [secrets of happy people](https://lifestyle.allwomenstalk.com/new-secrets-of-happy-people/)
 - [never take for granted quotes](https://inspiration.allwomenstalk.com/things-you-should-never-take-for-granted/)
 - [7 Things Being a Parent Has Taught Me ...](https://allwomenstalk.com/7-things-being-a-parent-has-taught-me/)
 - [10 Things That Make Me Happy ...](https://allwomenstalk.com/10-things-that-make-me-happy/)

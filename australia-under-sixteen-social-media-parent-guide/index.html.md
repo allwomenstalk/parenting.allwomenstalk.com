@@ -3,7 +3,7 @@ title: "What Parents Can Take From Australia’s First Year of Under-16 Social M
 description: "Ahead of the December 10 anniversary, early data finds fewer kids reporting accounts. Many still encounter the platforms, and messaging has become more common."
 url: "https://parenting.allwomenstalk.com/australia-under-sixteen-social-media-parent-guide/"
 category: "parenting"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # What Parents Can Take From Australia’s First Year of Under\-16 Social Media Restrictions

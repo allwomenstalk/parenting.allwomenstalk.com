@@ -3,7 +3,7 @@ title: "Is the Digital Age Good for Today's Kids ?"
 description: "Kids today are smarter than ever but…..are they overexposed to the digital age, social media and the like? Is the digital age good for today's kids ? Have you…"
 url: "https://parenting.allwomenstalk.com/is-the-digital-age-good-for-todays-kids/"
 category: "parenting"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Is the Digital Age Good for Today's Kids ?
@@ -33,16 +33,16 @@ So what do you think? **Is the digital age good for today's kids**? In your opin
 
 ## Related Posts
 
-- [is college right for you](https://lifestyle.allwomenstalk.com/is-college-right-for-you/)
-- [what do i want to est](https://food.allwomenstalk.com/what-do-you-want-to-eat/)
-- [arebts](https://music.allwomenstalk.com/who-are-bts/)
-- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/breakfast-around-the-world/)
-- [how many types jeans](https://fashion.allwomenstalk.com/how-many-types-of-jeans-do-you-own/)
-- [what does spring fever mean](https://lifestyle.allwomenstalk.com/do-you-have-spring-fever/)
-- [undermine apk](https://inspiration.allwomenstalk.com/do-you-undermine-sisterhood/)
 - [what does confident mean](https://inspiration.allwomenstalk.com/what-does-it-mean-to-be-confident/)
+- [what does spring fever mean](https://lifestyle.allwomenstalk.com/do-you-have-spring-fever/)
+- [how many types jeans](https://fashion.allwomenstalk.com/how-many-types-of-jeans-do-you-own/)
 - [Do Women Ever Talk about Premature Ejaculation ?](https://health.allwomenstalk.com/do-women-talk-about-premature-ejaculation/)
+- [undermine apk](https://inspiration.allwomenstalk.com/do-you-undermine-sisterhood/)
+- [what do i want to est](https://food.allwomenstalk.com/what-do-you-want-to-eat/)
 - [underfat balance](https://fitness.allwomenstalk.com/what-is-your-body-type/)
+- [is college right for you](https://lifestyle.allwomenstalk.com/is-college-right-for-you/)
+- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/breakfast-around-the-world/)
+- [arebts](https://music.allwomenstalk.com/who-are-bts/)
 - [Sleepovers Are More Popular than MySpace?](https://allwomenstalk.com/sleepovers-are-more-popular-than-myspace/)
 - [Is the World a Playground? Finding Freedom for the...](https://allwomenstalk.com/is-the-world-a-playground-finding-freedom-for-the-kids/)
 
