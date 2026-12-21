@@ -3,7 +3,7 @@ title: "7 Fun Halloween Costumes Your Kids Will Love ..."
 description: "Super Mario Bros: Gamer Halloween Costumes for Kids...; Ride Em' Cowgirl: Country Halloween Costumes for Kids..."
 url: "https://parenting.allwomenstalk.com/fun-halloween-costumes-your-kids-will-love/"
 category: "parenting"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Fun Halloween Costumes Your Kids Will Love ...

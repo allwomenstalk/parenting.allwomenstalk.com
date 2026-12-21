@@ -3,7 +3,7 @@ title: "When a Parent Vapes, the Pediatrician’s Next Question Could Help the W
 description: "A study of 60,069 teenagers found the largest gap in nicotine use when both a caregiver and another adult at home smoked or vaped."
 url: "https://parenting.allwomenstalk.com/parent-vaping-household-teen-nicotine-study/"
 category: "parenting"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # When a Parent Vapes, the Pediatrician’s Next Question Could Help the Whole Family
