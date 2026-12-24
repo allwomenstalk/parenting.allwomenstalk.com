@@ -1,12 +1,12 @@
 ---
-title: "8 Things You Should Know before You Get Pregnant ..."
-description: "Your Family’s Health History; You Should Have a Check up before You Get Pregnant; You Need More Folic Acid; Clean up Your Act; You Need to Eat Right"
+title: "8 Things You Should Know before You Get Pregnant"
+description: "To ensure a healthy pregnancy there are things you should know about yourself and your body before you get pregnant."
 url: "https://parenting.allwomenstalk.com/things-you-should-know-before-you-get-pregnant/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Things You Should Know before You Get Pregnant ...
+# 8 Things You Should Know before You Get Pregnant
 
 To ensure a healthy pregnancy there are things you should know about yourself and your body before you get pregnant. Planning a pregnancy can help you avoid or reduce many risks that can lead to difficult pregnancies, pre-term labor, low birth weight babies and infant mortality. While being armed with information can help prevent pregnancy issues, every pregnancy is different and there are no guarantees. However, knowledge can help you have a healthier, happier pregnancy and could even help you to decide that pregnancy may not be right for you. Here are 8 things you should know before you get pregnant.
 
@@ -44,22 +44,20 @@ Talk to your husband before you start trying for a baby. Make sure you are both 
 
 Having a baby is a special time in your life, but it can also be stressful. If you remember these 8 things you should know before you get pregnant, it can save you a lot of difficulty in the long run! What do you wish you had known before getting pregnant?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/7708640)
-
 ## Related Posts
 
-- [being a teenage mom](https://parenting.allwomenstalk.com/9-tips-for-real-teen-moms/)
-- [7 Baby Products You Don't Need to Buy ...](https://parenting.allwomenstalk.com/7-baby-products-you-dont-need-to-buy/)
-- [advice for stay at home moms](https://parenting.allwomenstalk.com/8-great-tips-for-stay-at-home-moms/)
-- [10 facts about breastfeeding](https://parenting.allwomenstalk.com/10-facts-on-breast-feeding/)
-- [the best exercises for pregnant women](https://parenting.allwomenstalk.com/best-exercises-for-pregnant-women/)
-- [when to buy a crib](https://parenting.allwomenstalk.com/7-things-to-consider-before-buying-a-baby-crib/)
-- [7 Pregnancy Facts You Should Know ...](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
+- [7 Baby Products You Don't Need to Buy](https://parenting.allwomenstalk.com/7-baby-products-you-dont-need-to-buy/)
 - [pregnancy nine months](https://parenting.allwomenstalk.com/facts-for-the-nine-months-youre-pregnant/)
-- [7 Most Popular Pregnancy Myths ...](https://parenting.allwomenstalk.com/7-most-popular-pregnancy-myths/)
 - [how to prepare for baby arrival](https://parenting.allwomenstalk.com/ways-to-get-ready-for-your-babys-arrival/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [8 of the Worst Reasons to Get Pregnant ...](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
+- [advice for stay at home moms](https://parenting.allwomenstalk.com/8-great-tips-for-stay-at-home-moms/)
+- [7 Pregnancy Facts You Should Know](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
+- [the best exercises for pregnant women](https://parenting.allwomenstalk.com/best-exercises-for-pregnant-women/)
+- [being a teenage mom](https://parenting.allwomenstalk.com/9-tips-for-real-teen-moms/)
+- [when to buy a crib](https://parenting.allwomenstalk.com/7-things-to-consider-before-buying-a-baby-crib/)
+- [10 facts about breastfeeding](https://parenting.allwomenstalk.com/10-facts-on-breast-feeding/)
+- [7 Most Popular Pregnancy Myths](https://parenting.allwomenstalk.com/7-most-popular-pregnancy-myths/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [8 of the Worst Reasons to Get Pregnant](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
 
 ## Site Information
 
