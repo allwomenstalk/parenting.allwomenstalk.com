@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Never to Lie to Your Teen ..."
-description: "Openness and Honesty Works Both Ways; Kids Are Smarter than You Think; If You Get Caught in a Lie, You’ll Lose Their Trust; Treat Them with Respect"
+title: "7 Reasons Never to Lie to Your Teen"
+description: "As parents, from the time our children come to us, we are constantly lying to them."
 url: "https://parenting.allwomenstalk.com/7-reasons-never-to-lie-to-your-teen/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Reasons Never to Lie to Your Teen ...
+# 7 Reasons Never to Lie to Your Teen
 
 As parents, from the time our children come to us, we are constantly lying to them. We lie about Santa Claus, the tooth fairy, about what happened to the family dog and the list just goes on. In the early days we lie because we want to encourage their imagination or protect them but as they get older, some of us fail to realize that the lying just cannot continue. Here are 7 reasons never to lie to your teen.
 
@@ -40,22 +40,20 @@ Sometimes your teenager will ask complex questions and you may not be in a posit
 
 Lying to your teen is a slippery slope so tread carefully. You want to have a strong and long lasting relationship with your children and during these [adolescent](https://parenting.allwomenstalk.com/teenage-phases-your-daughter-may-go-through/) years, you will face the greatest challenges. Being open and honest is one sure way to keep the dialogue going.
 
-Top image source: [michaelshouse.com](https://www.michaelshouse.com/wp-content/uploads/2010/12/teen-drug-use-and-parents.jpg)
-
 ## Related Posts
 
 - [why do i want to get pregnant so bad](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
-- [8 Reasons for Reduced under-the-Sheet Action ...](https://love.allwomenstalk.com/8-reasons-for-reduced-under-the-sheet-action/)
-- [good excuse to get out of a date](https://love.allwomenstalk.com/excuses-to-get-out-of-a-date/)
-- [reasons to seek marriage counseling](https://love.allwomenstalk.com/seriously-obvious-reasons-to-seek-marriage-counseling/)
-- [7 Reasons Why Celebrities Shouldn't Tweet ...](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
-- [7 Good Reasons Not to Be Ashamed of Mental Health ...](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
+- [7 Reasons Why Celebrities Shouldn't Tweet](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
+- [7 Good Reasons Not to Be Ashamed of Mental Health Problems](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
+- [7 Reasons to Avoid Loud Music](https://health.allwomenstalk.com/7-reasons-to-avoid-loud-music/)
+- [7 Shrewdly Clever Reasons to Avoid a Dating Type](https://love.allwomenstalk.com/shrewdly-clever-reasons-to-avoid-a-dating-type/)
 - [seeing first love after many years](https://love.allwomenstalk.com/reasons-why-first-love-rarely-works/)
-- [7 Reasons to Avoid Loud Music ...](https://health.allwomenstalk.com/7-reasons-to-avoid-loud-music/)
-- [7 Shrewdly Clever Reasons to Avoid a Dating Type ....](https://love.allwomenstalk.com/shrewdly-clever-reasons-to-avoid-a-dating-type/)
-- [8 Compelling Reasons for Talking on a Cellphone In...](https://lifestyle.allwomenstalk.com/compelling-reasons-for-talking-on-a-cellphone-instead-of-texting/)
-- [7 Reasons to Monitor Your Teen's Internet Usage .....](https://parenting.allwomenstalk.com/7-reasons-to-monitor-your-teens-internet-usage/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [good excuse to get out of a date](https://love.allwomenstalk.com/excuses-to-get-out-of-a-date/)
+- [8 Reasons for Reduced under-the-Sheet Action](https://love.allwomenstalk.com/8-reasons-for-reduced-under-the-sheet-action/)
+- [8 Compelling Reasons for Talking on a Cellphone Instead of Texting](https://lifestyle.allwomenstalk.com/compelling-reasons-for-talking-on-a-cellphone-instead-of-texting/)
+- [reasons to seek marriage counseling](https://love.allwomenstalk.com/seriously-obvious-reasons-to-seek-marriage-counseling/)
+- [7 Reasons to Monitor Your Teen's Internet Usage](https://parenting.allwomenstalk.com/7-reasons-to-monitor-your-teens-internet-usage/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
 
 ## Site Information
 
