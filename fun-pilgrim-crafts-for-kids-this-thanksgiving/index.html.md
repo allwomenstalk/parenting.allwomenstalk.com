@@ -1,12 +1,12 @@
 ---
-title: "20 Fun Pilgrim Crafts for Kids This Thanksgiving ..."
-description: "Paper Boat; Pilgrim Hats; Paper Bag Tepees; Toilet Paper Rolls; Pilgrim Hat Crayon Cup Holders"
+title: "20 Fun Pilgrim Crafts for Kids This Thanksgiving"
+description: "If you have little ones at home, pilgrim crafts are a fun way to keep them entertained during the Thanksgiving holiday."
 url: "https://parenting.allwomenstalk.com/fun-pilgrim-crafts-for-kids-this-thanksgiving/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 20 Fun Pilgrim Crafts for Kids This Thanksgiving ...
+# 20 Fun Pilgrim Crafts for Kids This Thanksgiving
 
 If you have little ones at home, pilgrim crafts are a fun way to keep them entertained during the Thanksgiving holiday. You can use them to decorate your home or set them out for the kids to do while the turkey and mashed potatoes finish cooking. No matter how you decide to do it, pilgrim crafts (or any craft for that matter) build a child's fine motor development and encourage creativity. Also, they are just plain fun! Check it out.
 
@@ -152,18 +152,18 @@ Do you see a craft you want to try? Don't you just love making things with your 
 
 ## Related Posts
 
-- [ideas for decorating pine cones](https://diy.allwomenstalk.com/pine-cone-crafts-to-add-a-seasonal-touch-to-your-home/)
-- [how to decorate wooden snowflakes](https://diy.allwomenstalk.com/snowflake-crafts-to-make-this-winter-something-to-remember/)
 - [initial ideas](https://diy.allwomenstalk.com/initial-crafts-to-make-your-mark-with/)
-- [itty bitty advent calendar](https://diy.allwomenstalk.com/ideas-for-your-advent-calendar-this-year/)
 - [popsicle stick turkey craft](https://diy.allwomenstalk.com/festive-thanksgiving-crafts-for-your-family/)
 - [really cool legos](https://parenting.allwomenstalk.com/awesome-lego-creations-to-build-with-your-kids/)
-- [cute diy decorations](https://diy.allwomenstalk.com/cute-diy-christmas-decorations-you-can-make-at-home/)
+- [ideas for decorating pine cones](https://diy.allwomenstalk.com/pine-cone-crafts-to-add-a-seasonal-touch-to-your-home/)
 - [folding paper napkin](https://food.allwomenstalk.com/tutorials-for-how-to-fold-napkins/)
+- [itty bitty advent calendar](https://diy.allwomenstalk.com/ideas-for-your-advent-calendar-this-year/)
+- [cute diy decorations](https://diy.allwomenstalk.com/cute-diy-christmas-decorations-you-can-make-at-home/)
 - [making table runners](https://diy.allwomenstalk.com/table-runners-you-can-make-yourself/)
+- [how to decorate wooden snowflakes](https://diy.allwomenstalk.com/snowflake-crafts-to-make-this-winter-something-to-remember/)
 - [soapstone coasters](https://diy.allwomenstalk.com/awesome-sets-of-coasters-you-can-make-at-home/)
-- [8 Free Craft Items for Kids ...](https://parenting.allwomenstalk.com/8-free-craft-items-for-kids/)
-- [Top 10 Crafts for Your Child ...](https://allwomenstalk.com/top-10-crafts-for-your-child/)
+- [8 Free Craft Items for Kids](https://parenting.allwomenstalk.com/8-free-craft-items-for-kids/)
+- [Top 10 Crafts for Your Child](https://allwomenstalk.com/top-10-crafts-for-your-child/)
 
 ## Site Information
 

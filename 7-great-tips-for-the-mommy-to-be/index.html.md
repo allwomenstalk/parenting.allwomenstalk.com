@@ -1,12 +1,12 @@
 ---
-title: "7 Great Tips for the Mommy-to-Be ..."
-description: "Take It Easy; Exercise; Eat Good; Watch Those Hormones!; Have Fun!"
+title: "7 Great Tips for the Mommy-to-Be"
+description: "Finding out you're expecting a baby can be both exciting and scary at the same time."
 url: "https://parenting.allwomenstalk.com/7-great-tips-for-the-mommy-to-be/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 7 Great Tips for the Mommy\-to\-Be ...
+# 7 Great Tips for the Mommy\-to\-Be
 
 Finding out you're expecting a baby can be both exciting and scary at the same time. One minute, you can't wait until that little bundle of joy is in your arms, and the next, you're wondering why you ever wanted to get pregnant in the first place. Am I right? Sure I am! I just found out I'm expecting my second! There are so many different feelings that these raging hormones love to throw out, so I never know what mood I'll be in for the day. But I do know that when this little blessing is safely in my arms, I'm going to enjoy "him" as much as I am enjoying my little 3-year-old. Since all this is fresh on my mind, I'd like to share with my fellow mommies-to-be a few great tips that will make this journey a bit easier!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [~ Julia Sysoeva ~](https://www.flickr.com/photos/julia_sysoev
 
 ## Related Posts
 
-- [what to pack for baby in hospital](https://parenting.allwomenstalk.com/essential-what-to-pack-for-the-hospital-when-having-a-baby/)
-- [7 Simple Tips on Weaning Your Baby ...](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
-- [7 Things New Moms May Not Know ...](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
-- [8 Things to do before You Head to the Labor Room ....](https://health.allwomenstalk.com/8-things-to-do-before-you-head-to-the-labor-room/)
-- [7 Ways to Cope with a Miscarriage ...](https://health.allwomenstalk.com/7-ways-to-cope-with-a-miscarriage/)
-- [10 Newborn Essentials ...](https://parenting.allwomenstalk.com/newborn-essentials/)
-- [9 Best Babyproofing Tips ...](https://parenting.allwomenstalk.com/best-babyproofing-tips/)
-- [craving coffee meaning](https://parenting.allwomenstalk.com/strangest-pregnancy-cravings/)
-- [7 Things to Remember in Your Diaper Bag ...](https://parenting.allwomenstalk.com/7-things-to-remember-in-your-diaper-bag/)
 - [new mom things to know](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
-- [8 Great Tips for Stay-at-Home Moms ...](https://parenting.allwomenstalk.com/8-great-tips-for-stay-at-home-moms/)
-- [8 Great Books for Pregnant Moms ...](https://parenting.allwomenstalk.com/8-great-books-for-pregnant-moms/)
+- [10 Newborn Essentials](https://parenting.allwomenstalk.com/newborn-essentials/)
+- [what to pack for baby in hospital](https://parenting.allwomenstalk.com/essential-what-to-pack-for-the-hospital-when-having-a-baby/)
+- [craving coffee meaning](https://parenting.allwomenstalk.com/strangest-pregnancy-cravings/)
+- [7 Simple Tips on Weaning Your Baby](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
+- [7 Things New Moms May Not Know](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
+- [9 Best Babyproofing Tips](https://parenting.allwomenstalk.com/best-babyproofing-tips/)
+- [7 Things to Remember in Your Diaper Bag](https://parenting.allwomenstalk.com/7-things-to-remember-in-your-diaper-bag/)
+- [7 Ways to Cope with a Miscarriage](https://health.allwomenstalk.com/7-ways-to-cope-with-a-miscarriage/)
+- [8 Things to do before You Head to the Labor Room](https://health.allwomenstalk.com/8-things-to-do-before-you-head-to-the-labor-room/)
+- [8 Great Tips for Stay-at-Home Moms](https://parenting.allwomenstalk.com/8-great-tips-for-stay-at-home-moms/)
+- [8 Great Books for Pregnant Moms](https://parenting.allwomenstalk.com/8-great-books-for-pregnant-moms/)
 
 ## Site Information
 

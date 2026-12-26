@@ -1,12 +1,12 @@
 ---
-title: "7 Activities That Your Kids Should Wear a Helmet for ..."
-description: "Scootering; Skateboarding; Sledding; Skiing; Horseback Riding"
+title: "7 Activities That Your Kids Should Wear a Helmet for"
+description: "“Wear a helmet,” is a refrain often heard at my house."
 url: "https://parenting.allwomenstalk.com/activities-that-your-kids-should-wear-a-helmet-for/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-03-23"
 ---
 
-# 7 Activities That Your Kids Should Wear a Helmet for ...
+# 7 Activities That Your Kids Should Wear a Helmet for
 
 “Wear a helmet,” is a refrain often heard at my house. With three boys at home, it’s common for at least one to forget to grab his helmet before we go on a bike ride. However, it’s something I never compromise on. Imagine the injuries or worse that could happen if your child was hit by a car or went flying over the handlebars. You probably know that bike riding is an activity that means your child will need to wear a helmet, but you might surprised at all the others.
 
@@ -56,18 +56,18 @@ Do you make your kids wear a helmet? Look for one that fits snugly, but isn’t 
 
 ## Related Posts
 
-- [aspirations for your child](https://parenting.allwomenstalk.com/ways-to-help-your-child-achieve-their-future-goals-and-aspirations/)
-- [teenage daughter problems](https://parenting.allwomenstalk.com/things-to-expect-when-raising-a-teenage-daughter/)
 - [storytelling style](https://parenting.allwomenstalk.com/storytelling-styles-that-kids-enjoy/)
+- [aspirations for your child](https://parenting.allwomenstalk.com/ways-to-help-your-child-achieve-their-future-goals-and-aspirations/)
+- [babysitting kids games](https://teen.allwomenstalk.com/go-to-babysitting-games-to-entertain-the-kids/)
 - [grocery store tantrum](https://parenting.allwomenstalk.com/ways-to-avoid-toddler-tantrums-in-the-grocery-store/)
 - [maximising quality time with your child](https://parenting.allwomenstalk.com/tips-to-maximizing-time-with-your-child-as-a-working-mom/)
-- [7 Things Every Teen Should do with Her Mom ...](https://teen.allwomenstalk.com/things-every-teen-should-do-with-her-mom/)
+- [babysitting activity ideas](https://teen.allwomenstalk.com/fun-ways-to-keep-kids-occupied-when-babysitting/)
+- [teenage daughter problems](https://parenting.allwomenstalk.com/things-to-expect-when-raising-a-teenage-daughter/)
+- [7 Things Every Teen Should do with Her Mom](https://teen.allwomenstalk.com/things-every-teen-should-do-with-her-mom/)
 - [it brings out the kid in you](https://lifestyle.allwomenstalk.com/activities-that-will-bring-out-the-kid-in-you/)
 - [things to do with your teenage daughter](https://parenting.allwomenstalk.com/ways-to-connect-with-your-teenage-daughter-when-you-think-youre-losing-her/)
-- [babysitting kids games](https://teen.allwomenstalk.com/go-to-babysitting-games-to-entertain-the-kids/)
-- [babysitting activity ideas](https://teen.allwomenstalk.com/fun-ways-to-keep-kids-occupied-when-babysitting/)
-- [7 Tips for Travelling with Children ...](https://travel.allwomenstalk.com/tips-for-travelling-with-children/)
-- [7 Healthy Habits to Teach Your Children ...](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
+- [7 Tips for Travelling with Children](https://travel.allwomenstalk.com/tips-for-travelling-with-children/)
+- [7 Healthy Habits to Teach Your Children](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
 
 ## Site Information
 

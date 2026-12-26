@@ -1,12 +1,12 @@
 ---
-title: "8 Free Craft Items for Kids ..."
-description: "Packets; Discarded Paper; Leaflets; Dessert Pots; Fabric Scraps"
+title: "8 Free Craft Items for Kids"
+description: "Most kids love making things, but craft materials can be quite expensive."
 url: "https://parenting.allwomenstalk.com/8-free-craft-items-for-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 8 Free Craft Items for Kids ...
+# 8 Free Craft Items for Kids
 
 Most kids love making things, but craft materials can be quite expensive. So I’ve come up with some ideas for free materials that you can give to your kids to play with. Not only will you save money, but will also reuse things that would otherwise be thrown away. It’s great to be green!
 
@@ -49,17 +49,17 @@ Top Photo Credit: [jaki good](https://www.flickr.com/photos/jakig/542039683/)
 ## Related Posts
 
 - [precious couture](https://parenting.allwomenstalk.com/giveaway-contest-handmade-knit-baby-hat-by-kids-precious-couture/)
+- [7 Tutorials on Making DIY Hair Accessories](https://hair.allwomenstalk.com/tutorials-on-making-diy-hair-accessories/)
 - [uses for bobby pins](https://hair.allwomenstalk.com/things-you-can-do-with-bobby-pins/)
-- [cut bake stamp etsy](https://lifestyle.allwomenstalk.com/giveaway-contest-cupcaketree-handmade-rubber-stamp/)
-- [8 Amazing Fall Craft Ideas ...](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [7 Tutorials on Making DIY Hair Accessories ...](https://hair.allwomenstalk.com/tutorials-on-making-diy-hair-accessories/)
-- [homemade card idea](https://lifestyle.allwomenstalk.com/ideas-for-making-lovely-homemade-cards/)
 - [simply shawna etsy store](https://lifestyle.allwomenstalk.com/things-to-learn-about-etsy-shop-red-marionette/)
-- [christmas giveaway banner](https://lifestyle.allwomenstalk.com/giveaway-contest-handmade-holiday-banner/)
+- [homemade card idea](https://lifestyle.allwomenstalk.com/ideas-for-making-lovely-homemade-cards/)
 - [craft to learn](https://lifestyle.allwomenstalk.com/ways-to-learn-new-craft-skills/)
-- [8 Great Play-Date Crafts ...](https://allwomenstalk.com/8-great-play-date-crafts/)
-- [Top 10 Crafts for Your Child ...](https://allwomenstalk.com/top-10-crafts-for-your-child/)
+- [christmas giveaway banner](https://lifestyle.allwomenstalk.com/giveaway-contest-handmade-holiday-banner/)
+- [8 Amazing Fall Craft Ideas](https://lifestyle.allwomenstalk.com/amazing-fall-craft-ideas/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [cut bake stamp etsy](https://lifestyle.allwomenstalk.com/giveaway-contest-cupcaketree-handmade-rubber-stamp/)
+- [8 Great Play-Date Crafts](https://allwomenstalk.com/8-great-play-date-crafts/)
+- [Top 10 Crafts for Your Child](https://allwomenstalk.com/top-10-crafts-for-your-child/)
 
 ## Site Information
 

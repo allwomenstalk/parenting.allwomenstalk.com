@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Things about Being and Having an Only Child ..."
-description: "Healthy Self-Esteem; Good Companions to Themselves; Strong Bonds; Cooperative and in Control; They Choose Their Families"
+title: "7 Amazing Things about Being and Having an Only Child"
+description: "While I am not an only child, my sister and I both ended up having an only child."
 url: "https://parenting.allwomenstalk.com/amazing-things-about-being-and-having-an-only-child/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Amazing Things about Being and Having an Only Child ...
+# 7 Amazing Things about Being and Having an Only Child
 
 While I am not an only child, my sister and I both ended up having an only child. I turned 40 just a few months after having my son, so I felt blessed to have had the safe and easy pregnancy I did, and honestly was a bit afraid of pushing my luck. Lauren Sandler wrote the book One and Only, and Mom.Me gives us an overview of the great things about being and having an only child.
 
@@ -44,18 +44,18 @@ I think Ms. Sandler lets us know that it’s okay to have an only child and in s
 
 ## Related Posts
 
-- [mom contact](https://parenting.allwomenstalk.com/clever-and-thoughtful-ways-to-connect-with-your-mom/)
-- [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
-- [babysitting tips and tricks](https://money.allwomenstalk.com/fun-and-simple-babysitting-tips-that-will-make-you-a-pro/)
-- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
-- [apps to help kids talk](https://apps.allwomenstalk.com/best-apps-to-teach-your-child-to-read/)
-- [losing a parent you weren't close to quotes](https://inspiration.allwomenstalk.com/ways-to-cope-after-losing-a-parent-at-a-very-young-age/)
-- [babysitter cancelled last minute](https://parenting.allwomenstalk.com/interesting-things-your-babysitter-will-never-tell-you/)
-- [2 year old chores](https://parenting.allwomenstalk.com/chores-your-2-year-old-can-help-with/)
 - [fraternal twins](https://parenting.allwomenstalk.com/tips-for-raising-fraternal-twins/)
+- [apps to help kids talk](https://apps.allwomenstalk.com/best-apps-to-teach-your-child-to-read/)
+- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
+- [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
+- [losing a parent you weren't close to quotes](https://inspiration.allwomenstalk.com/ways-to-cope-after-losing-a-parent-at-a-very-young-age/)
 - [how can i help my community as a kid](https://parenting.allwomenstalk.com/ways-children-can-volunteer-in-their-community/)
-- [8 Reasons Why I Love Being a Mom ...](https://parenting.allwomenstalk.com/8-reasons-why-i-love-being-a-mom/)
-- [7 Advantages of Having Twins ...](https://parenting.allwomenstalk.com/7-advantages-of-having-twins/)
+- [babysitting tips and tricks](https://money.allwomenstalk.com/fun-and-simple-babysitting-tips-that-will-make-you-a-pro/)
+- [mom contact](https://parenting.allwomenstalk.com/clever-and-thoughtful-ways-to-connect-with-your-mom/)
+- [2 year old chores](https://parenting.allwomenstalk.com/chores-your-2-year-old-can-help-with/)
+- [babysitter cancelled last minute](https://parenting.allwomenstalk.com/interesting-things-your-babysitter-will-never-tell-you/)
+- [8 Reasons Why I Love Being a Mom](https://parenting.allwomenstalk.com/8-reasons-why-i-love-being-a-mom/)
+- [7 Advantages of Having Twins](https://parenting.allwomenstalk.com/7-advantages-of-having-twins/)
 
 ## Site Information
 

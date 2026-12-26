@@ -1,12 +1,12 @@
 ---
-title: "11 Fun Things to Put in Children's Easter Baskets This Year ..."
-description: "Coloring Books and Crayons; Bubbles; Jewelry; Nail Polish; Admission Passes to the Museum, Zoo, Etc"
+title: "11 Fun Things to Put in Children's Easter Baskets This Year"
+description: "With Easter just around the corner, you may be racking your mind for things to put in children’s Easter baskets ."
 url: "https://parenting.allwomenstalk.com/fun-things-to-put-in-your-childrens-easter-baskets/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 11 Fun Things to Put in Children's Easter Baskets This Year ...
+# 11 Fun Things to Put in Children's Easter Baskets This Year
 
 With Easter just around the corner, you may be racking your mind for **things to put in children’s Easter baskets**. Easter is such a fun and colorful holiday, and I loved the goodies that I received as a kid…besides candy! Here are some wonderful **things to put in children’s Easter baskets**:
 
@@ -81,17 +81,17 @@ Those were some of my favorite gifts that I used to receive in my Easter basket!
 ## Related Posts
 
 - [gift ideas for long distance relationships](https://love.allwomenstalk.com/gift-ideas-to-survive-a-long-distance-relationship/)
-- [things to put in a food gift basket](https://food.allwomenstalk.com/ideas-for-food-gifts-for-all-occasions/)
-- [nice gifts for new moms](https://parenting.allwomenstalk.com/great-gift-ideas-for-new-moms/)
 - [how to light up someone's mood](https://lifestyle.allwomenstalk.com/gift-ideas-for-a-friend-that-are-sure-to-brighten-her-day/)
-- [how to wrap flowers in paper](https://diy.allwomenstalk.com/fancy-and-unique-gift-wrapping-ideas/)
-- [sorority big little basket ideas](https://teen.allwomenstalk.com/things-to-great-presents-to-include-during-big-little-gift-week/)
+- [twin birthday presents](https://parenting.allwomenstalk.com/practical-gifts-for-twins-on-their-birthday/)
 - [crafts for christmas in july](https://inspiration.allwomenstalk.com/christmas-in-july-ornaments-to-get-you-ready-for-the-season/)
+- [how to wrap flowers in paper](https://diy.allwomenstalk.com/fancy-and-unique-gift-wrapping-ideas/)
+- [nice gifts for new moms](https://parenting.allwomenstalk.com/great-gift-ideas-for-new-moms/)
+- [sorority big little basket ideas](https://teen.allwomenstalk.com/things-to-great-presents-to-include-during-big-little-gift-week/)
+- [things to put in a food gift basket](https://food.allwomenstalk.com/ideas-for-food-gifts-for-all-occasions/)
 - [swimming party favours](https://diy.allwomenstalk.com/outstanding-party-favors-you-can-customize-for-your-next-party/)
 - [nail polish favors](https://parenting.allwomenstalk.com/baby-shower-favors-sure-to-be-a-hit/)
-- [twin birthday presents](https://parenting.allwomenstalk.com/practical-gifts-for-twins-on-their-birthday/)
-- [10 Things for Your Child's Easter Basket ...](https://allwomenstalk.com/10-things-for-your-childs-easter-basket/)
-- [5 Things to Make or Buy for Easter ...](https://allwomenstalk.com/5-things-to-make-or-buy-for-easter/)
+- [10 Things for Your Child's Easter Basket](https://allwomenstalk.com/10-things-for-your-childs-easter-basket/)
+- [5 Things to Make or Buy for Easter](https://allwomenstalk.com/5-things-to-make-or-buy-for-easter/)
 
 ## Site Information
 

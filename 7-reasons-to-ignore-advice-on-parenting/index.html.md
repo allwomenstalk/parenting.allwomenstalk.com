@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Ignore Advice on Parenting ..."
-description: "We Survived; Changes; Confusing; Instincts; Responsibility"
+title: "7 Reasons to Ignore Advice on Parenting"
+description: "Parents – do you ever get tired of being bombarded with advice about how to bring up your children? )."
 url: "https://parenting.allwomenstalk.com/7-reasons-to-ignore-advice-on-parenting/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Reasons to Ignore Advice on Parenting ...
+# 7 Reasons to Ignore Advice on Parenting
 
 Parents – do you ever get tired of being bombarded with advice about how to bring up your children? It seems that no-one ever stops telling you what is best for them, from journalists to ‘experts’ to your inlaws (the older generation are possibly most keen on dispensing their wisdom, because they think they know it all!). Sometimes it’s useful to get an outside perspective, if you want one, but there are many reasons to ignore any advice on how to bring up your family …
 
@@ -44,18 +44,18 @@ Top Photo Credit: [Robert Tilman](https://www.flickr.com/photos/fieldeffect/3980
 
 ## Related Posts
 
-- [7 Reasons Why Celebrities Shouldn't Tweet ...](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
-- [why do i want to get pregnant so bad](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
-- [seeing first love after many years](https://love.allwomenstalk.com/reasons-why-first-love-rarely-works/)
-- [7 Reasons to Avoid Loud Music ...](https://health.allwomenstalk.com/7-reasons-to-avoid-loud-music/)
+- [8 Reasons Not to Fear Major Birthdays](https://lifestyle.allwomenstalk.com/reasons-not-to-fear-major-birthdays/)
 - [teen lie](https://parenting.allwomenstalk.com/7-reasons-never-to-lie-to-your-teen/)
-- [8 Reasons for Reduced under-the-Sheet Action ...](https://love.allwomenstalk.com/8-reasons-for-reduced-under-the-sheet-action/)
-- [7 Good Reasons Not to Be Ashamed of Mental Health ...](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
-- [8 Reasons Not to Fear Major Birthdays ...](https://lifestyle.allwomenstalk.com/reasons-not-to-fear-major-birthdays/)
+- [why do i want to get pregnant so bad](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
+- [7 Reasons Why Celebrities Shouldn't Tweet](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
+- [7 Good Reasons Not to Be Ashamed of Mental Health Problems](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
+- [7 Reasons to Avoid Loud Music](https://health.allwomenstalk.com/7-reasons-to-avoid-loud-music/)
+- [7 Shrewdly Clever Reasons to Avoid a Dating Type](https://love.allwomenstalk.com/shrewdly-clever-reasons-to-avoid-a-dating-type/)
+- [seeing first love after many years](https://love.allwomenstalk.com/reasons-why-first-love-rarely-works/)
 - [good excuse to get out of a date](https://love.allwomenstalk.com/excuses-to-get-out-of-a-date/)
-- [7 Shrewdly Clever Reasons to Avoid a Dating Type ....](https://love.allwomenstalk.com/shrewdly-clever-reasons-to-avoid-a-dating-type/)
-- [8 Reasons to Never Hit Your Kids ...](https://allwomenstalk.com/8-reasons-not-to-hit-your-kids/)
-- [7 Reasons Why Kids Misbehave ...](https://allwomenstalk.com/7-reasons-why-kids-misbehave/)
+- [8 Reasons for Reduced under-the-Sheet Action](https://love.allwomenstalk.com/8-reasons-for-reduced-under-the-sheet-action/)
+- [8 Reasons to Never Hit Your Kids](https://allwomenstalk.com/8-reasons-not-to-hit-your-kids/)
+- [7 Reasons Why Kids Misbehave](https://allwomenstalk.com/7-reasons-why-kids-misbehave/)
 
 ## Site Information
 

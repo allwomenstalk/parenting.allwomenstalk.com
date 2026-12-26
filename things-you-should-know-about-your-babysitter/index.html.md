@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Know about Your Babysitter ..."
-description: "Previous Clients; Full Contact Details; Medical History; Criminal Records; Personal References"
+title: "7 Things You Should Know about Your Babysitter"
+description: "I thought that changing poopy diapers was the scariest thing about motherhood but as it turned out, it’s really about doing your research about things…"
 url: "https://parenting.allwomenstalk.com/things-you-should-know-about-your-babysitter/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things You Should Know about Your Babysitter ...
+# 7 Things You Should Know about Your Babysitter
 
 I thought that changing poopy diapers was the scariest thing about motherhood but as it turned out, it’s really about doing your research about things you should know about your babysitter. Doing this requires the skills of a detective, journalist, and fortune teller. I can still remember the first time I left my twins home with two nannies and I swear I called every 10 minutes to check if they are okay. I asked some friends about things you should know about your babysitter and I compiled them in the list below.
 
@@ -42,18 +42,18 @@ What other things should parents know about their babysitter(s)?
 
 ## Related Posts
 
-- [making vegetables fun for kids](https://parenting.allwomenstalk.com/ways-to-make-veggies-fun-for-your-kids/)
-- [7 Facts of Life That You Should Teach Your Childre...](https://parenting.allwomenstalk.com/facts-of-life-that-you-should-teach-your-children/)
+- [7 Facts of Life That You Should Teach Your Children](https://parenting.allwomenstalk.com/facts-of-life-that-you-should-teach-your-children/)
+- [8 Evergreen Tips for Dealing with Parents](https://parenting.allwomenstalk.com/evergreen-tips-for-dealing-with-parents/)
+- [7 Tips on How to Make Learning Science Fun for Your Kid](https://parenting.allwomenstalk.com/tips-on-how-to-make-learning-science-fun-for-your-kid/)
+- [Is It Time to Give Your Children More Responsibility?](https://parenting.allwomenstalk.com/hints-for-knowing-when-to-give-your-children-more-responsibility/)
+- [7 Creative Educational Activities Your Kids Will Love](https://parenting.allwomenstalk.com/creative-educational-activities-your-kids-will-love/)
+- [Beautiful Video Where One Child Tells the Story of Everything His Mom Does for Him](https://parenting.allwomenstalk.com/touching-short-film-thanks-moms-around-the-world/)
 - [why do babies like crinkle sounds](https://parenting.allwomenstalk.com/engaging-baby-toys-your-little-one-will-love/)
-- [Is It Time to Give Your Children More Responsibili...](https://parenting.allwomenstalk.com/hints-for-knowing-when-to-give-your-children-more-responsibility/)
-- [Are You in Danger of Spoiling Your Kids? ...](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
-- [7 Tips on How to Make Learning Science Fun for You...](https://parenting.allwomenstalk.com/tips-on-how-to-make-learning-science-fun-for-your-kid/)
-- [7 Tips on Raising Bilingual Children ...](https://parenting.allwomenstalk.com/tips-on-raising-bilingual-children/)
-- [8 Evergreen Tips for Dealing with Parents ...](https://parenting.allwomenstalk.com/evergreen-tips-for-dealing-with-parents/)
-- [7 Creative Educational Activities Your Kids Will L...](https://parenting.allwomenstalk.com/creative-educational-activities-your-kids-will-love/)
-- [Beautiful Video Where One Child Tells the Story of...](https://parenting.allwomenstalk.com/touching-short-film-thanks-moms-around-the-world/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
-- [8 Things You Need to Know about Your Teen ...](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
+- [Are You in Danger of Spoiling Your Kids?](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
+- [making vegetables fun for kids](https://parenting.allwomenstalk.com/ways-to-make-veggies-fun-for-your-kids/)
+- [7 Tips on Raising Bilingual Children](https://parenting.allwomenstalk.com/tips-on-raising-bilingual-children/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [8 Things You Need to Know about Your Teen](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
 
 ## Site Information
 

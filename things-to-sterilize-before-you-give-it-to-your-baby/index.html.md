@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Sterilize before You Give It to Your Baby ..."
-description: "Bottles; Nipples; Pacifiers; Teething Toys; Nose Bulbs"
+title: "7 Things to Sterilize before You Give It to Your Baby"
+description: "When you are prepping for a new baby, there are a few things to sterilize before you give it to your bundle of joy for the first time!"
 url: "https://parenting.allwomenstalk.com/things-to-sterilize-before-you-give-it-to-your-baby/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2013-06-20"
 ---
 
-# 7 Things to Sterilize before You Give It to Your Baby ...
+# 7 Things to Sterilize before You Give It to Your Baby
 
 When you are prepping for a new baby, there are a few things to sterilize before you give it to your bundle of joy for the first time! Even if you bought the item brand new, or someone gave it to you as a gift brand new, it’s still a good idea to sterilize items that will be going in or near your baby’s mouth and nose. Read on for my list of things to sterilize for a new infant!
 
@@ -42,18 +42,18 @@ Remember, it’s always a good idea to wash or clean anything before the first u
 
 ## Related Posts
 
-- [baby first pictures ideas](https://parenting.allwomenstalk.com/adorable-newborn-photo-ideas/)
-- [like to play](https://parenting.allwomenstalk.com/things-that-all-babies-love-to-play-with-that-arent-toys/)
-- [tips for baby registry](https://parenting.allwomenstalk.com/tips-for-getting-the-most-out-of-your-baby-registery/)
 - [mom need a break](https://parenting.allwomenstalk.com/things-dads-can-do-to-give-mom-a-break/)
-- [should i be a stay at home mom quiz](https://parenting.allwomenstalk.com/best-and-worst-things-about-being-a-stay-at-home-mom/)
-- [helping out mommy](https://parenting.allwomenstalk.com/fabulous-ideas-for-helping-out-a-new-mom/)
 - [pregnancy complaints](https://parenting.allwomenstalk.com/common-complaints-of-pregnancy-and-how-you-can-combat-them/)
-- [tricked into having a baby](https://parenting.allwomenstalk.com/things-we-really-dont-need-for-a-baby-that-were-tricked-into-thinking-we-do/)
 - [realize baby](https://parenting.allwomenstalk.com/things-you-dont-realize-until-you-have-a-baby/)
+- [baby first pictures ideas](https://parenting.allwomenstalk.com/adorable-newborn-photo-ideas/)
+- [helping out mommy](https://parenting.allwomenstalk.com/fabulous-ideas-for-helping-out-a-new-mom/)
+- [tips for baby registry](https://parenting.allwomenstalk.com/tips-for-getting-the-most-out-of-your-baby-registery/)
+- [tricked into having a baby](https://parenting.allwomenstalk.com/things-we-really-dont-need-for-a-baby-that-were-tricked-into-thinking-we-do/)
 - [scared to be a parent](https://parenting.allwomenstalk.com/ways-to-deal-with-fears-about-parenthood/)
-- [7 Foods to Avoid While Pregnant ...](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
-- [7 Things to Keep in Your Medicine Cabinet ...](https://allwomenstalk.com/7-things-to-keep-in-your-medicine-cabinet/)
+- [should i be a stay at home mom quiz](https://parenting.allwomenstalk.com/best-and-worst-things-about-being-a-stay-at-home-mom/)
+- [like to play](https://parenting.allwomenstalk.com/things-that-all-babies-love-to-play-with-that-arent-toys/)
+- [7 Foods to Avoid While Pregnant](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
+- [7 Things to Keep in Your Medicine Cabinet](https://allwomenstalk.com/7-things-to-keep-in-your-medicine-cabinet/)
 
 ## Site Information
 

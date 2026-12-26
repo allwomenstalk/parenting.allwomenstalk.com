@@ -1,12 +1,12 @@
 ---
-title: "7 Questions to Ask Your Child's Teacher at Open House ..."
-description: "“is Their Year off to a Good Start?”; “do You See Any Areas of Concern?”; “How Can We Best Support Them at Home?”; “What Are Their Strong Points?”"
+title: "7 Questions to Ask Your Child's Teacher at Open House"
+description: "Do you feel like you don’t know the right questions to ask your child’s teacher at open house? That is a common feeling for parents."
 url: "https://parenting.allwomenstalk.com/questions-to-ask-your-childs-teacher-at-open-house/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2014-09-10"
 ---
 
-# 7 Questions to Ask Your Child's Teacher at Open House ...
+# 7 Questions to Ask Your Child's Teacher at Open House
 
 Do you feel like you don’t know the right questions to ask your child’s teacher at open house? That is a common feeling for parents. You want to be a concerned parent but don’t know quite where to begin. These are some good questions to ask your child’s teacher at open house.
 
@@ -42,18 +42,18 @@ Open house is very important to give you insight on how your child's school year
 
 ## Related Posts
 
-- [teenage attitudes](https://parenting.allwomenstalk.com/creative-and-successful-ways-of-dealing-with-teenage-attitude/)
 - [weird name spellings](https://parenting.allwomenstalk.com/reasons-to-be-cautious-about-giving-your-child-an-unusual-name/)
 - [woman with multiple baby fathers](https://parenting.allwomenstalk.com/reasons-not-to-be-ashamed-if-your-children-have-different-fathers/)
 - [7 identical twins](https://parenting.allwomenstalk.com/tips-for-encouraging-individuality-in-twins/)
-- [how to start a babysitting service](https://money.allwomenstalk.com/simple-ways-to-start-your-own-babysitting-business/)
-- [plane carseat](https://travel.allwomenstalk.com/important-reasons-to-take-your-childs-car-seat-on-a-plane/)
 - [why do i hate studying so much](https://parenting.allwomenstalk.com/ways-to-encourage-a-child-who-hates-studying/)
-- [spanking at work](https://parenting.allwomenstalk.com/alternatives-to-spanking-that-work/)
 - [my kids are lazy](https://parenting.allwomenstalk.com/ways-to-deal-when-your-child-is-lazy/)
+- [plane carseat](https://travel.allwomenstalk.com/important-reasons-to-take-your-childs-car-seat-on-a-plane/)
+- [teenage attitudes](https://parenting.allwomenstalk.com/creative-and-successful-ways-of-dealing-with-teenage-attitude/)
 - [spend time with grandparents quotes](https://parenting.allwomenstalk.com/reasons-your-kids-should-spend-time-with-their-grandparents/)
-- [Top 7 Things to Teach Your Children ...](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [7 Tips to Improve Your Kid's Grades ...](https://parenting.allwomenstalk.com/tips-to-improve-your-kids-grades/)
+- [spanking at work](https://parenting.allwomenstalk.com/alternatives-to-spanking-that-work/)
+- [how to start a babysitting service](https://money.allwomenstalk.com/simple-ways-to-start-your-own-babysitting-business/)
+- [Top 7 Things to Teach Your Children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Tips to Improve Your Kid's Grades](https://parenting.allwomenstalk.com/tips-to-improve-your-kids-grades/)
 
 ## Site Information
 

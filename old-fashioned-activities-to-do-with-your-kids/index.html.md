@@ -1,12 +1,12 @@
 ---
-title: "7 Old-Fashioned Activities to do with Your Kids ..."
-description: "Make Homemade Bread & Butter; Do a Bob Ross Painting; Build a Blanket Fort; Play Kickball; Make a Choose Your Own Adventure Book"
+title: "7 Old-Fashioned Activities to do with Your Kids"
+description: "Summer is the perfect time for activities to do with your kids. School is out and my little ones are restless and bored."
 url: "https://parenting.allwomenstalk.com/old-fashioned-activities-to-do-with-your-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Old\-Fashioned Activities to do with Your Kids ...
+# 7 Old\-Fashioned Activities to do with Your Kids
 
 Summer is the perfect time for activities to do with your kids. School is out and my little ones are restless and bored. I can only put them in so many summer programs before moths start flying out of my wallet like in the cartoons, so we make our own low-cost fun! And not just any fun, but the kind of fun I got up to when I was a kid. No video games, or tablets, or computers. Just good old-fashioned homemade fun. Here are 7 activities to do with your kids.
 
@@ -58,16 +58,16 @@ So there you have it, some old-fashioned summer activities to do with your kids.
 
 - [explore dubai on a budget](https://travel.allwomenstalk.com/things-to-do-in-dubai-on-a-budget/)
 - [card group games](https://lifestyle.allwomenstalk.com/card-games-for-maximum-fun/)
-- [things that teens do](https://teen.allwomenstalk.com/typical-teenage-things-worth-doing-at-least-once/)
 - [things to do on your lunch break](https://lifestyle.allwomenstalk.com/things-to-do-while-youre-on-your-lunch-break/)
-- [most boring things to do](https://inspiration.allwomenstalk.com/ways-for-making-boring-tasks-fun/)
-- [fun and enjoyable](https://travel.allwomenstalk.com/fun-ways-to-make-your-commute-more-enjoyable/)
 - [activities for girls to do](https://travel.allwomenstalk.com/awesome-boardwalk-activities-you-cant-resist/)
 - [what to do at the beach without swimming](https://travel.allwomenstalk.com/stellar-seaside-activities-if-you-dont-swim/)
-- [dealer's choice movie](https://parenting.allwomenstalk.com/really-fun-card-games-to-play-with-your-kids-today/)
 - [passion party themes](https://diy.allwomenstalk.com/ideas-for-a-harry-potter-theme-party/)
-- [7 Fun Ways to Keep the Kids Entertained on a Holid...](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
-- [8 Fun Things to do with Your Kids ...](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
+- [things that teens do](https://teen.allwomenstalk.com/typical-teenage-things-worth-doing-at-least-once/)
+- [dealer's choice movie](https://parenting.allwomenstalk.com/really-fun-card-games-to-play-with-your-kids-today/)
+- [fun and enjoyable](https://travel.allwomenstalk.com/fun-ways-to-make-your-commute-more-enjoyable/)
+- [most boring things to do](https://inspiration.allwomenstalk.com/ways-for-making-boring-tasks-fun/)
+- [7 Fun Ways to Keep the Kids Entertained on a Holiday](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
+- [8 Fun Things to do with Your Kids](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
 
 ## Site Information
 

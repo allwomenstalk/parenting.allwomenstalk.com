@@ -1,12 +1,12 @@
 ---
-title: "Do You Have a Narcissistic Parent? Here Are 7 Ways to Deal ..."
-description: "They Have a Problem; Support Elsewhere; Don't Overcompensate; Recognise Their Tactics; Not Always Right"
+title: "Do You Have a Narcissistic Parent? Here Are 7 Ways to Deal"
+description: "Parents should be supportive and loving, and allow their children to grow up to be individuals."
 url: "https://parenting.allwomenstalk.com/do-you-have-a-narcissistic-parent-here-are-ways-to-deal/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2015-03-07"
 ---
 
-# Do You Have a Narcissistic Parent? Here Are 7 Ways to Deal ...
+# Do You Have a Narcissistic Parent? Here Are 7 Ways to Deal
 
 Parents should be supportive and loving, and allow their children to grow up to be individuals. But some parents see their children as extensions of themselves. They are controlling, manipulative, and make everything about them. They're known as narcissistic parents, and can be stifling and difficult. So if you recognise that one of your parents has the characteristics of a narcissist, how can you deal with them? Try these ways to handle a narcissistic parent and survive …
 
@@ -43,17 +43,17 @@ Narcissistic parents can do a lot of damage to their children. They may also tar
 ## Related Posts
 
 - [coworker passive aggressive](https://money.allwomenstalk.com/ways-to-deal-with-passive-aggressive-co-workers/)
-- [How to Make Friends if You're Not the "Popular" Ty...](https://inspiration.allwomenstalk.com/readerknows-how-to-make-friends-if-youre-not-the-popular-type/)
-- [How to Make Peace with the Mean Girls in Your Work...](https://money.allwomenstalk.com/how-to-make-peace-with-the-mean-girls-in-your-workplace/)
-- [7 Ways to Deal with the Chronic Complainer in Your...](https://inspiration.allwomenstalk.com/ways-to-deal-with-the-chronic-complainer-in-your-life/)
-- [7 Ways to Handle Competitive Co-Workers ...](https://money.allwomenstalk.com/ways-to-handle-competitive-co-workers/)
-- [What to do when You're Body Shamed ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
-- [Here's How to Deal with Annoying Co-workers ...](https://money.allwomenstalk.com/heres-how-to-deal-with-annoying-co-workers/)
-- [Here Are the 7 Politest Ways to Break up with Some...](https://love.allwomenstalk.com/here-are-the-politest-ways-to-break-up-with-someone/)
-- [Dealing with Passive, Aggressive Family, Friends a...](https://inspiration.allwomenstalk.com/dealing-with-passive-aggressive-family-friends-and-others/)
-- [10 Worst Ways to Resolve a Fight with Your Girlfri...](https://funny.allwomenstalk.com/worst-ways-to-resolve-a-fight-with-your-girlfriend/)
-- [7 Tips on Dealing with Controlling Parents ...](https://allwomenstalk.com/7-tips-on-dealing-with-controlling-parents/)
-- [7 Ways to Cope when You Can't Get along with Someo...](https://allwomenstalk.com/7-ways-to-cope-when-you-cant-get-along-with-someone/)
+- [7 Ways to Deal with the Chronic Complainer in Your Life](https://inspiration.allwomenstalk.com/ways-to-deal-with-the-chronic-complainer-in-your-life/)
+- [7 Ways to Handle Competitive Co-Workers](https://money.allwomenstalk.com/ways-to-handle-competitive-co-workers/)
+- [Here Are the 7 Politest Ways to Break up with Someone](https://love.allwomenstalk.com/here-are-the-politest-ways-to-break-up-with-someone/)
+- [Here's How to Deal with Annoying Co-workers](https://money.allwomenstalk.com/heres-how-to-deal-with-annoying-co-workers/)
+- [Dealing with Passive, Aggressive Family, Friends and Others](https://inspiration.allwomenstalk.com/dealing-with-passive-aggressive-family-friends-and-others/)
+- [10 Worst Ways to Resolve a Fight with Your Girlfriend](https://funny.allwomenstalk.com/worst-ways-to-resolve-a-fight-with-your-girlfriend/)
+- [How to Make Friends if You're Not the "Popular" Type](https://inspiration.allwomenstalk.com/readerknows-how-to-make-friends-if-youre-not-the-popular-type/)
+- [How to Make Peace with the Mean Girls in Your Workplace](https://money.allwomenstalk.com/how-to-make-peace-with-the-mean-girls-in-your-workplace/)
+- [What to do when You're Body Shamed](https://inspiration.allwomenstalk.com/what-to-do-when-youre-body-shamed/)
+- [7 Tips on Dealing with Controlling Parents](https://allwomenstalk.com/7-tips-on-dealing-with-controlling-parents/)
+- [7 Ways to Cope when You Can't Get along with Someone](https://allwomenstalk.com/7-ways-to-cope-when-you-cant-get-along-with-someone/)
 
 ## Site Information
 

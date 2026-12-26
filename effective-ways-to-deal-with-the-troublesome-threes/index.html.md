@@ -1,12 +1,12 @@
 ---
-title: "7 Effective Ways to Deal with the Troublesome Threes ..."
-description: "Stand Your Ground; Choose Your Battles; Ignore; Redirect; Don’t Yell or Hit"
+title: "7 Effective Ways to Deal with the Troublesome Threes"
+description: "Forget the Terrible Twos; in my house, we are learning how to deal with the Troublesome Threes!"
 url: "https://parenting.allwomenstalk.com/effective-ways-to-deal-with-the-troublesome-threes/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2013-08-01"
 ---
 
-# 7 Effective Ways to Deal with the Troublesome Threes ...
+# 7 Effective Ways to Deal with the Troublesome Threes
 
 Forget the Terrible Twos; in my house, we are learning how to deal with the Troublesome Threes! With a very head-strong personality, a desire to do things on his own, a large vocabulary and, well, a bit of his mother’s stubbornness, my son has been plagued (and so have we!) with the Troublesome Threes. There is at least one moment (though often more) a day when a huge battle ensues between our little guy and us, and it usually has to do with the fact that he wants to be in control. Instead of giving in or screaming, we have learned some effective ways to deal with the Troublesome Threes so that we are all happy.
 
@@ -42,18 +42,18 @@ Do you have a three-year-old that is driving you bonkers? How are you coping wit
 
 ## Related Posts
 
-- [how to deal with a spouse who spends too much mone...](https://money.allwomenstalk.com/ways-to-deal-with-a-partner-who-spends-too-much/)
-- [how to resolve a fight with your partner](https://love.allwomenstalk.com/creative-tips-on-how-to-resolve-an-argument-with-your-partner/)
-- [7 friends group girl](https://inspiration.allwomenstalk.com/successful-ways-to-mix-your-diverse-group-of-friends/)
-- [recognizing manipulation](https://lifestyle.allwomenstalk.com/ways-to-recognize-manipulation/)
-- [friend makes everything about her](https://lifestyle.allwomenstalk.com/tips-on-dealing-with-a-know-it-all-friend/)
-- [why does my boyfriend hate me](https://love.allwomenstalk.com/tips-for-when-you-hate-your-daughters-boyfriend/)
-- [ways to torment someone](https://inspiration.allwomenstalk.com/ways-to-deal-with-people-who-annoy-you/)
+- [when you confront someone and they turn it around on you](https://inspiration.allwomenstalk.com/tips-for-how-to-confront-someone-who-lied-to-you/)
 - [why do guys leave bruises](https://love.allwomenstalk.com/ways-to-deal-with-girls-hitting-on-your-man/)
-- [when you confront someone and they turn it around ...](https://inspiration.allwomenstalk.com/tips-for-how-to-confront-someone-who-lied-to-you/)
+- [why does my boyfriend hate me](https://love.allwomenstalk.com/tips-for-when-you-hate-your-daughters-boyfriend/)
+- [recognizing manipulation](https://lifestyle.allwomenstalk.com/ways-to-recognize-manipulation/)
+- [7 friends group girl](https://inspiration.allwomenstalk.com/successful-ways-to-mix-your-diverse-group-of-friends/)
+- [how to deal with a spouse who spends too much money](https://money.allwomenstalk.com/ways-to-deal-with-a-partner-who-spends-too-much/)
+- [friend makes everything about her](https://lifestyle.allwomenstalk.com/tips-on-dealing-with-a-know-it-all-friend/)
+- [how to resolve a fight with your partner](https://love.allwomenstalk.com/creative-tips-on-how-to-resolve-an-argument-with-your-partner/)
+- [ways to torment someone](https://inspiration.allwomenstalk.com/ways-to-deal-with-people-who-annoy-you/)
 - [overcoming fear of intimacy](https://lifestyle.allwomenstalk.com/tips-for-overcoming-fears-of-intimacy-with-others/)
-- [7 Ways to Keep Toddler Twins out of Trouble ...](https://parenting.allwomenstalk.com/7-ways-to-keep-toddler-twins-out-of-trouble/)
-- [7 Wise Ways to Deal with a Persistent Ex ...](https://love.allwomenstalk.com/wise-ways-to-deal-with-a-persistent-ex/)
+- [7 Ways to Keep Toddler Twins out of Trouble](https://parenting.allwomenstalk.com/7-ways-to-keep-toddler-twins-out-of-trouble/)
+- [7 Wise Ways to Deal with a Persistent Ex](https://love.allwomenstalk.com/wise-ways-to-deal-with-a-persistent-ex/)
 
 ## Site Information
 

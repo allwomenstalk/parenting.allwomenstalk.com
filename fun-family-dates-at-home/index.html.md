@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Family Dates at Home That Everyone Will Enjoy ..."
-description: "Decorate Mugs; Backyard Camping; Game Night; Photo Fun; Themed Dinner and a Movie"
+title: "7 Fun Family Dates at Home That Everyone Will Enjoy"
+description: "While it’s important to take the time out once in a while for you and your partner to have time for yourselves, family dates are incredibly fun and can…"
 url: "https://parenting.allwomenstalk.com/fun-family-dates-at-home/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-05-11"
 ---
 
-# 7 Fun Family Dates at Home That Everyone Will Enjoy ...
+# 7 Fun Family Dates at Home That Everyone Will Enjoy
 
 While it’s important to take the time out once in a while for you and your partner to have time for yourselves, family dates are incredibly fun and can be extremely cheap if you plan them around things you can do at home. These fun family dates are great for kids of all ages and are equally fun for you and your special someone! Kids love feeling included, so start a tradition and hold a family date night once or twice per month, using these ideas to kick things off!
 
@@ -42,18 +42,18 @@ These family dates you can have at home will bring your family closer together a
 
 ## Related Posts
 
-- [how to celebrate independence day](https://lifestyle.allwomenstalk.com/memorable-ways-to-celebrate-the-fourth-of-july/)
-- [how to throw a successful party](https://lifestyle.allwomenstalk.com/ways-to-throw-a-party-that-no-one-will-forget/)
-- [fun games to kill boredom](https://lifestyle.allwomenstalk.com/fun-games-to-kill-time-on-a-road-trip/)
-- [woman turning 30](https://inspiration.allwomenstalk.com/awesome-things-about-turning-30-that-will-get-you-excited/)
-- [hobbies in free time](https://lifestyle.allwomenstalk.com/fun-and-inexpensive-hobbies-to-try-out-in-your-spare-time/)
-- [how to act surprised at a surprise party](https://lifestyle.allwomenstalk.com/things-to-consider-when-planning-a-surprise-party/)
+- [what do you think is the best way to keep in touch with friends](https://lifestyle.allwomenstalk.com/ways-to-keep-in-touch-with-friends/)
 - [wholesome culture clothing](https://lifestyle.allwomenstalk.com/amazing-and-wholesome-ways-to-experience-indian-culture/)
+- [how to act surprised at a surprise party](https://lifestyle.allwomenstalk.com/things-to-consider-when-planning-a-surprise-party/)
+- [how to celebrate independence day](https://lifestyle.allwomenstalk.com/memorable-ways-to-celebrate-the-fourth-of-july/)
+- [fun games to kill boredom](https://lifestyle.allwomenstalk.com/fun-games-to-kill-time-on-a-road-trip/)
 - [indoor fun activities for toddlers](https://parenting.allwomenstalk.com/fun-indoor-activities-that-your-toddler-will-enjoy/)
 - [things you must do when you turn 18](https://lifestyle.allwomenstalk.com/exciting-things-that-you-can-do-once-you-turn-18/)
-- [what do you think is the best way to keep in touch...](https://lifestyle.allwomenstalk.com/ways-to-keep-in-touch-with-friends/)
-- [8 Ideas for a Family Fun Night ...](https://allwomenstalk.com/8-ideas-for-a-family-fun-night/)
-- [8 Ideas for Family Night ...](https://allwomenstalk.com/8-ideas-for-family-night/)
+- [woman turning 30](https://inspiration.allwomenstalk.com/awesome-things-about-turning-30-that-will-get-you-excited/)
+- [hobbies in free time](https://lifestyle.allwomenstalk.com/fun-and-inexpensive-hobbies-to-try-out-in-your-spare-time/)
+- [how to throw a successful party](https://lifestyle.allwomenstalk.com/ways-to-throw-a-party-that-no-one-will-forget/)
+- [8 Ideas for a Family Fun Night](https://allwomenstalk.com/8-ideas-for-a-family-fun-night/)
+- [8 Ideas for Family Night](https://allwomenstalk.com/8-ideas-for-family-night/)
 
 ## Site Information
 

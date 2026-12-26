@@ -1,12 +1,12 @@
 ---
-title: "7 Facts about Pediatric Cancer ..."
-description: "It is the Leading Cause of Death among Children; 75% of Children with Cancer Can Be Cured; Leukemia is the Most Common Form"
+title: "7 Facts about Pediatric Cancer"
+description: "If you knew more facts about pediatric cancer, it might change the way you view cancer as a whole."
 url: "https://parenting.allwomenstalk.com/facts-about-pediatric-cancer/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Facts about Pediatric Cancer ...
+# 7 Facts about Pediatric Cancer
 
 If you knew more facts about pediatric cancer, it might change the way you view cancer as a whole. When most people think about cancer they probably think of an adult with lung cancer or breast cancer, but pediatric cancer is more common and more dangerous than you might think. But thankfully, with innovative research, every day brings us closer to a cure. Here are some inspiring facts about pediatric cancer that you might have known before.
 
@@ -44,18 +44,18 @@ Whether you know a child with cancer or not, these facts are pretty eye-opening 
 
 ## Related Posts
 
-- [7 Myths and Facts about HIV and AIDS ...](https://health.allwomenstalk.com/myths-and-facts-about-hiv-and-aids/)
-- [black shadow in room](https://paranormal.allwomenstalk.com/things-you-need-to-know-about-shadow-people/)
-- [9 Interesting Things to Know about Your Hands ...](https://health.allwomenstalk.com/interesting-things-to-know-about-your-hands/)
+- [which of the following is not one of the "four pillars of mexican cuisine"?](https://travel.allwomenstalk.com/facts-about-the-moon/)
+- [8 Fun Facts about Chocolate](https://eatial.com/fun-facts-about-chocolate/)
+- [20 Bizarre and Interesting Facts](https://lifestyle.allwomenstalk.com/bizarre-and-interesting-facts/)
+- [7 Important Facts about Alcohol](https://health.allwomenstalk.com/important-facts-about-alcohol/)
+- [9 Interesting Things to Know about Your Hands](https://health.allwomenstalk.com/interesting-things-to-know-about-your-hands/)
+- [7 Myths and Facts about HIV and AIDS](https://health.allwomenstalk.com/myths-and-facts-about-hiv-and-aids/)
+- [7 Amazing Things You Didn't Know about Orchids](https://gardening.allwomenstalk.com/amazing-things-you-didnt-know-about-orchids/)
 - [aluminum foil in toilet tank myth](https://travel.allwomenstalk.com/urban-myths-about-flying-debunked-the-truth/)
-- [which of the following is not one of the "four pil...](https://travel.allwomenstalk.com/facts-about-the-moon/)
-- [8 Fun Facts about Chocolate ...](https://eatial.com/fun-facts-about-chocolate/)
-- [20 Bizarre and Interesting Facts ...](https://lifestyle.allwomenstalk.com/bizarre-and-interesting-facts/)
-- [7 Things You Never Knew about Where Your Groceries...](https://food.allwomenstalk.com/things-you-never-knew-about-where-your-groceries-come-from/)
-- [7 Important Facts about Alcohol ...](https://health.allwomenstalk.com/important-facts-about-alcohol/)
-- [7 Amazing Things You Didn't Know about Orchids ...](https://gardening.allwomenstalk.com/amazing-things-you-didnt-know-about-orchids/)
-- [5 Ghost Facts ...](https://twilight.allwomenstalk.com/5-ghost-facts/)
-- [5 Facts on DNA ...](https://twilight.allwomenstalk.com/5-facts-on-dna/)
+- [7 Things You Never Knew about Where Your Groceries Come from](https://food.allwomenstalk.com/things-you-never-knew-about-where-your-groceries-come-from/)
+- [black shadow in room](https://paranormal.allwomenstalk.com/things-you-need-to-know-about-shadow-people/)
+- [5 Ghost Facts](https://twilight.allwomenstalk.com/5-ghost-facts/)
+- [5 Facts on DNA](https://twilight.allwomenstalk.com/5-facts-on-dna/)
 
 ## Site Information
 

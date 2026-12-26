@@ -1,12 +1,12 @@
 ---
-title: "Fab Nightly Rituals to Make Bedtime Fun ..."
-description: "Set the Mood with a Calm Voice; Get Ready for the 4Bs; Create Your Own Story; Give Them a Massage; Tell Those Bedtime Stories"
+title: "Fab Nightly Rituals to Make Bedtime Fun"
+description: "When I was a child, one of my favorite bedtime rituals was when my Mom would announce, \"It's eight! Come on and don't make me wait!\""
 url: "https://parenting.allwomenstalk.com/bedtime-rituals-that-your-kids-will-love/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Fab Nightly Rituals to Make Bedtime Fun ...
+# Fab Nightly Rituals to Make Bedtime Fun
 
 When I was a child, one of my favorite bedtime rituals was when my Mom would announce, "It's eight! Come on and don't make me wait!" My three younger siblings and I would then line up from youngest to oldest and we would eagerly wait for our turn to be bathed by the world's most amazing woman. We didn't have a bath tub so Mom would put us in a big pail, fill it with water, and submerge us down to our shoulders. She would wrap us in big towels and command us to go up our room and wear the clothes she laid for us on the bed. Those were 'activities' I loved and looked forward to as a child. For this post, I am listing some more bedtime rituals that, I think, your kids will love:
 
@@ -42,18 +42,18 @@ Being a stay-at-home Mom takes a lot of energy, so the last thing we need is a b
 
 ## Related Posts
 
-- [had a nightmare](https://health.allwomenstalk.com/reasons-you-had-that-nightmare-last-night/)
-- [ginsmakeup](https://health.allwomenstalk.com/beauty-rest-is-a-real-thing-what-sleep-does-for-your-body/)
-- [best midnight snack](https://food.allwomenstalk.com/tick-tock-the-best-midnight-snacks-to-send-you-back-to-sleep/)
-- [time stealers meaning](https://inspiration.allwomenstalk.com/time-stealers-that-may-be-taking-over-your-day/)
+- [why use satin pillowcase](https://beauty.allwomenstalk.com/beauty-benefits-of-sleeping-on-a-satin-pillowcase/)
 - [boyfriend sleeping on my chest](https://love.allwomenstalk.com/comfiest-ways-to-sleep-in-the-same-bed-as-your-boyfriend/)
 - [what to do with your hair when you sleep](https://hair.allwomenstalk.com/things-to-do-for-better-hair-while-you-sleep/)
-- [easy simple dinner](https://food.allwomenstalk.com/ways-to-not-fall-asleep-during-a-boring-family-dinner/)
-- [recipes using nutri grain](https://food.allwomenstalk.com/tasty-reasons-to-roll-out-of-bed-in-the-morning/)
-- [why use satin pillowcase](https://beauty.allwomenstalk.com/beauty-benefits-of-sleeping-on-a-satin-pillowcase/)
+- [had a nightmare](https://health.allwomenstalk.com/reasons-you-had-that-nightmare-last-night/)
+- [time stealers meaning](https://inspiration.allwomenstalk.com/time-stealers-that-may-be-taking-over-your-day/)
 - [7 effective study habits](https://teen.allwomenstalk.com/weird-study-habits-that-actually-work/)
-- [8 Beauty Routines to Get into ...](https://beauty.allwomenstalk.com/beauty-routines-to-get-into/)
-- [The Key to Looking Beautiful before You Head to Be...](https://beauty.allwomenstalk.com/ways-to-look-good-before-bed/)
+- [easy simple dinner](https://food.allwomenstalk.com/ways-to-not-fall-asleep-during-a-boring-family-dinner/)
+- [ginsmakeup](https://health.allwomenstalk.com/beauty-rest-is-a-real-thing-what-sleep-does-for-your-body/)
+- [recipes using nutri grain](https://food.allwomenstalk.com/tasty-reasons-to-roll-out-of-bed-in-the-morning/)
+- [best midnight snack](https://food.allwomenstalk.com/tick-tock-the-best-midnight-snacks-to-send-you-back-to-sleep/)
+- [8 Beauty Routines to Get into](https://beauty.allwomenstalk.com/beauty-routines-to-get-into/)
+- [The Key to Looking Beautiful before You Head to Bed](https://beauty.allwomenstalk.com/ways-to-look-good-before-bed/)
 
 ## Site Information
 

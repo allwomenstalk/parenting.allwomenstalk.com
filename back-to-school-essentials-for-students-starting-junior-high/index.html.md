@@ -1,12 +1,12 @@
 ---
-title: "7 Back to School Essentials for Students Starting Junior High ..."
-description: "A Planner; A Jump Drive; Combination Lock; Binder Dividers; Highlighters"
+title: "7 Back to School Essentials for Students Starting Junior High"
+description: "My oldest son is starting junior high and it sort of freaks me out, and not only because of the supply list of back to school essentials."
 url: "https://parenting.allwomenstalk.com/back-to-school-essentials-for-students-starting-junior-high/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Back to School Essentials for Students Starting Junior High ...
+# 7 Back to School Essentials for Students Starting Junior High
 
 My oldest son is starting junior high and it sort of freaks me out, and not only because of the supply list of back to school essentials. Moving from 5th to 6th grade is a huge step for kids because the entire structure of being at school changes. The requirements and list of needed materials are other things that might surprise you and your student. Regardless of the school’s required list, there are several back to school essentials that will make your junior high student's life much easier.
 
@@ -44,16 +44,16 @@ Do you remember junior high? I want to make the experience much better for my so
 
 - [websites you need for school](https://teen.allwomenstalk.com/helpful-websites-you-need-to-make-it-through-the-school-year/)
 - [biggest mistakes college students](https://lifestyle.allwomenstalk.com/mistakes-college-students-make-and-why-you-should-avoid-them/)
-- [ivy league bound](https://teen.allwomenstalk.com/tips-for-ivy-league-bound-students/)
-- [how to save money as a highschool student](https://teen.allwomenstalk.com/reasons-to-save-money-in-high-school/)
-- [new educational thoughts](https://teen.allwomenstalk.com/education-quotes-that-will-motivate-you-for-the-new-school-year/)
 - [easy things to go to school for](https://lifestyle.allwomenstalk.com/alternative-things-to-do-instead-of-going-to-college/)
-- [collegekickstart](https://money.allwomenstalk.com/ways-to-kick-start-your-career-while-at-college/)
-- [college freshman vs senior](https://funny.allwomenstalk.com/major-differences-between-freshman-and-seniors/)
+- [new educational thoughts](https://teen.allwomenstalk.com/education-quotes-that-will-motivate-you-for-the-new-school-year/)
 - [biggest college radio stations](https://music.allwomenstalk.com/of-the-hottest-college-radio-stations/)
+- [college freshman vs senior](https://funny.allwomenstalk.com/major-differences-between-freshman-and-seniors/)
 - [how to improve leadership skills as a student](https://teen.allwomenstalk.com/ways-to-develop-leadership-skills-in-high-school/)
-- [7 Ways to Prep for College ...](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
-- [6 Ways to Get Kids Excited about Going Back to Sch...](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
+- [ivy league bound](https://teen.allwomenstalk.com/tips-for-ivy-league-bound-students/)
+- [collegekickstart](https://money.allwomenstalk.com/ways-to-kick-start-your-career-while-at-college/)
+- [how to save money as a highschool student](https://teen.allwomenstalk.com/reasons-to-save-money-in-high-school/)
+- [7 Ways to Prep for College](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [6 Ways to Get Kids Excited about Going Back to School](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
 
 ## Site Information
 

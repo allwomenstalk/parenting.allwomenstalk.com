@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Handle Rude Comments about Being a Stay at Home Mom ..."
-description: "Ignore Them; Tell the Truth; Turn It; Explain Your Heart; Tell Them to Mind Their Own Business"
+title: "7 Ways to Handle Rude Comments about Being a Stay at Home Mom"
+description: "If you have made the choice to stay home and raise your children rather than returning to work, you have more than likely heard your share of rude…"
 url: "https://parenting.allwomenstalk.com/ways-to-handle-rude-comments-about-being-a-stay-at-home-mom/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2013-12-02"
 ---
 
-# 7 Ways to Handle Rude Comments about Being a Stay at Home Mom ...
+# 7 Ways to Handle Rude Comments about Being a Stay at Home Mom
 
 If you have made the choice to stay home and raise your children rather than returning to work, you have more than likely heard your share of rude comments about being a stay at home mom. This article is not about being a stay at home mom or a working mom. I have been both so therefore I see both sides of that coin and know the love of a mother and her care of her children is equal, regardless of whether she chooses to stay at home or work. But I do know that you get a lot of rude comments about being a stay at home mom and I have learned several wise ways of dealing with them that I want to share with you.
 
@@ -42,18 +42,18 @@ Being a stay at home mom is a very personal decision that draws criticism from s
 
 ## Related Posts
 
+- [how to cope with inlaws that don't like you](https://love.allwomenstalk.com/tips-on-how-to-deal-with-in-laws-that-dont-like-you/)
+- [how to apologize when you hurt someone you love](https://lifestyle.allwomenstalk.com/ways-to-apologize-when-you-have-hurt-someone/)
+- [how to react when someone insults you](https://lifestyle.allwomenstalk.com/quick-tips-to-help-you-deal-with-insults/)
 - [how to respond to bullies at work](https://lifestyle.allwomenstalk.com/ways-to-react-to-bullying-in-the-workplace/)
+- [things to do with mother in law](https://lifestyle.allwomenstalk.com/ways-to-bond-with-your-mother-in-law-no-matter-how-difficult-she-may-be/)
+- [my bad meaning](https://lifestyle.allwomenstalk.com/classy-ways-to-respond-to-bad-behavior-towards-you/)
+- [what causes you to "lose your cool"?](https://inspiration.allwomenstalk.com/tips-for-when-you-lose-your-cool/)
 - [be kind on social media](https://inspiration.allwomenstalk.com/ways-to-use-social-media-to-spread-kindness/)
 - [thoughtful vs kind](https://inspiration.allwomenstalk.com/ways-to-be-more-thoughtful-and-kind/)
-- [how to react when someone insults you](https://lifestyle.allwomenstalk.com/quick-tips-to-help-you-deal-with-insults/)
-- [things to do with mother in law](https://lifestyle.allwomenstalk.com/ways-to-bond-with-your-mother-in-law-no-matter-how-difficult-she-may-be/)
-- [what causes you to "lose your cool"?](https://inspiration.allwomenstalk.com/tips-for-when-you-lose-your-cool/)
-- [how to apologize when you hurt someone you love](https://lifestyle.allwomenstalk.com/ways-to-apologize-when-you-have-hurt-someone/)
-- [how to cope with inlaws that don't like you](https://love.allwomenstalk.com/tips-on-how-to-deal-with-in-laws-that-dont-like-you/)
-- [my bad meaning](https://lifestyle.allwomenstalk.com/classy-ways-to-respond-to-bad-behavior-towards-you/)
 - [respect peoples boundaries](https://lifestyle.allwomenstalk.com/helpful-tips-on-how-to-respect-boundaries/)
-- [7 Ways to Deal with a Difficult Daughter-in-Law .....](https://lifestyle.allwomenstalk.com/ways-to-deal-with-a-difficult-daughter-in-law/)
-- [10 Ways to Handle a Horrible Mother-in-Law ...](https://allwomenstalk.com/10-ways-to-handle-a-horrible-mother-in-law/)
+- [7 Ways to Deal with a Difficult Daughter-in-Law](https://lifestyle.allwomenstalk.com/ways-to-deal-with-a-difficult-daughter-in-law/)
+- [10 Ways to Handle a Horrible Mother-in-Law](https://allwomenstalk.com/10-ways-to-handle-a-horrible-mother-in-law/)
 
 ## Site Information
 

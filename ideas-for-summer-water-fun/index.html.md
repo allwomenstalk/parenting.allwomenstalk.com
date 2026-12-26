@@ -1,12 +1,12 @@
 ---
-title: "8 Ideas for Summer Water Fun ..."
-description: "Speedboat Relay; Deluxe Kid Wash; Fill 'Er up; Beach Bowling; Splash & Score"
+title: "8 Ideas for Summer Water Fun"
+description: "I love summertime - especially when there's water around! I am not ashamed to say I get in the kiddie pool with my son and have a blast!"
 url: "https://parenting.allwomenstalk.com/ideas-for-summer-water-fun/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 8 Ideas for Summer Water Fun ...
+# 8 Ideas for Summer Water Fun
 
 I love summertime - especially when there's water around! I am not ashamed to say I get in the kiddie pool with my son and have a blast! These 8 ideas for summer water fun are great for a family of all ages and will assure that no matter where you are, you're going to have fun this summer. All these ideas were found at Disney's [FamilyFun.com](https://goo.gl/3CDO4b) where you can find so many more great summer ideas!
 
@@ -48,18 +48,18 @@ Top Photo Credit: [maria.bozina](https://www.flickr.com/photos/bozina/2672409550
 
 ## Related Posts
 
+- [7 Ideas to Keep Kids Occupied during Summer Break](https://parenting.allwomenstalk.com/7-ideas-to-keep-kids-occupied-during-summer-break/)
+- [8 Ways to Put on Weight in Summer](https://diet.allwomenstalk.com/ways-to-put-on-weight-in-summer/)
+- [10 Yummy Salads to Cool down Your Summer](https://cooking.allwomenstalk.com/10-yummy-salads-to-cool-down-your-summer/)
 - [nicoise salad dressing jamie oliver](https://cooking.allwomenstalk.com/best-summer-salads/)
-- [8 Ways to Put on Weight in Summer ...](https://diet.allwomenstalk.com/ways-to-put-on-weight-in-summer/)
-- [7 Sizzling Summertime Highlights ...](https://hair.allwomenstalk.com/sizzling-summertime-highlights/)
+- [8 Great Summer Diet Snack Foods](https://diet.allwomenstalk.com/great-summer-diet-snack-foods/)
 - [summer soups](https://cooking.allwomenstalk.com/7-awesome-summer-soups-for-the-soul/)
-- [8 Great Summer Diet Snack Foods ...](https://diet.allwomenstalk.com/great-summer-diet-snack-foods/)
-- [10 Yummy Salads to Cool down Your Summer ...](https://cooking.allwomenstalk.com/10-yummy-salads-to-cool-down-your-summer/)
-- [The Best 5 Veggies to Plant in the Summer ...](https://gardening.allwomenstalk.com/the-best-veggies-to-plant-in-the-summer/)
+- [9 Delicious Summertime Foods](https://cooking.allwomenstalk.com/delicious-summertime-foods/)
+- [The Best 5 Veggies to Plant in the Summer](https://gardening.allwomenstalk.com/the-best-veggies-to-plant-in-the-summer/)
 - [summer garden ideas](https://gardening.allwomenstalk.com/7-summer-garden-ideas/)
-- [7 Ideas to Keep Kids Occupied during Summer Break ...](https://parenting.allwomenstalk.com/7-ideas-to-keep-kids-occupied-during-summer-break/)
-- [9 Delicious Summertime Foods ...](https://cooking.allwomenstalk.com/delicious-summertime-foods/)
-- [10 Summer Activities to Keep Cool ...](https://lifestyle.allwomenstalk.com/summer-activities-to-keep-cool/)
-- [8 Great Summer Date Ideas ...](https://allwomenstalk.com/8-great-summer-date-ideas/)
+- [7 Sizzling Summertime Highlights](https://hair.allwomenstalk.com/sizzling-summertime-highlights/)
+- [10 Summer Activities to Keep Cool](https://lifestyle.allwomenstalk.com/summer-activities-to-keep-cool/)
+- [8 Great Summer Date Ideas](https://allwomenstalk.com/8-great-summer-date-ideas/)
 
 ## Site Information
 

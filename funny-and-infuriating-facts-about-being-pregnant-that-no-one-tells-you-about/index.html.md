@@ -1,12 +1,12 @@
 ---
-title: "7 Funny and Infuriating Facts about Being Pregnant That No One Tells You about ..."
-description: "Morning, Noon and Night Sickness; Mega Water Retention in Your Legs and Feet; Acne and Dry/Brittle Hair and Nails; Stretch Marks in Unexpected Places"
+title: "7 Funny and Infuriating Facts about Being Pregnant That No One Tells You about"
+description: "If you've been pregnant or have known someone close to you that shared her pregnancy with you, then I'm sure you know some of the facts about being…"
 url: "https://parenting.allwomenstalk.com/funny-and-infuriating-facts-about-being-pregnant-that-no-one-tells-you-about/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-09-13"
 ---
 
-# 7 Funny and Infuriating Facts about Being Pregnant That No One Tells You about ...
+# 7 Funny and Infuriating Facts about Being Pregnant That No One Tells You about
 
 If you've been pregnant or have known someone close to you that shared her pregnancy with you, then I'm sure you know some of the facts about being pregnant! There are some crazy things that happen during pregnancy that take you by complete surprise! While carrying a child is the most beautiful time in a woman's life, there are some unpleasant and challenging aspects that often aren't expected. Listed below are some funny and infuriating facts about being pregnant!
 
@@ -42,18 +42,18 @@ Pregnancy is such a wonderful, miraculous experience. It's a lot smoother for so
 
 ## Related Posts
 
-- [what is the weirdest pregnancy craving](https://parenting.allwomenstalk.com/strange-pregnancy-cravings-and-what-they-mean/)
-- [dr seuss baby gifts](https://parenting.allwomenstalk.com/whimsical-ways-to-create-a-dr-seuss-baby-shower/)
-- [mommy needs a break](https://parenting.allwomenstalk.com/ways-for-moms-to-get-a-break-without-a-sitter/)
-- [baby chiropractor benefits](https://parenting.allwomenstalk.com/amazing-benefits-of-chiropractic-care-for-newborns/)
 - [moms going back to college](https://lifestyle.allwomenstalk.com/tips-for-moms-going-back-to-school-after-a-break/)
-- [how to make life easier with a newborn](https://parenting.allwomenstalk.com/ways-to-make-life-easier-after-bringing-your-newborn-home/)
-- [how becoming a parent changes you](https://parenting.allwomenstalk.com/positive-and-negative-ways-life-changes-when-you-become-a-parent/)
-- [hospital labor and delivery bag](https://parenting.allwomenstalk.com/things-to-pack-for-childbirth-in-your-hospital-bag/)
+- [dr seuss baby gifts](https://parenting.allwomenstalk.com/whimsical-ways-to-create-a-dr-seuss-baby-shower/)
 - [best things about a baby boy](https://parenting.allwomenstalk.com/good-and-bad-things-about-having-a-baby-boy/)
+- [hospital labor and delivery bag](https://parenting.allwomenstalk.com/things-to-pack-for-childbirth-in-your-hospital-bag/)
+- [how to make life easier with a newborn](https://parenting.allwomenstalk.com/ways-to-make-life-easier-after-bringing-your-newborn-home/)
+- [what is the weirdest pregnancy craving](https://parenting.allwomenstalk.com/strange-pregnancy-cravings-and-what-they-mean/)
+- [mommy needs a break](https://parenting.allwomenstalk.com/ways-for-moms-to-get-a-break-without-a-sitter/)
+- [how becoming a parent changes you](https://parenting.allwomenstalk.com/positive-and-negative-ways-life-changes-when-you-become-a-parent/)
 - [5 qualities of mother](https://parenting.allwomenstalk.com/lovable-qualities-of-a-great-mother/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [7 Things New Moms May Not Know ...](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
+- [baby chiropractor benefits](https://parenting.allwomenstalk.com/amazing-benefits-of-chiropractic-care-for-newborns/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [7 Things New Moms May Not Know](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
 
 ## Site Information
 

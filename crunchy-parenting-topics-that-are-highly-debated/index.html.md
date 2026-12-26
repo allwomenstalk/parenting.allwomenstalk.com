@@ -1,12 +1,12 @@
 ---
-title: "7 Crunchy Parenting Topics That Are Highly Debated ..."
-description: "Breastfeeding versus Bottle-feeding; Homeschooling versus Public Schooling; Co-sleeping versus Crib Sleeping; Vaccinating versus Non-vaccinating"
+title: "7 Crunchy Parenting Topics That Are Highly Debated"
+description: "Do you know what crunchy parenting topics are?"
 url: "https://parenting.allwomenstalk.com/crunchy-parenting-topics-that-are-highly-debated/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Crunchy Parenting Topics That Are Highly Debated ...
+# 7 Crunchy Parenting Topics That Are Highly Debated
 
 Do you know what crunchy parenting topics are? If you have never heard of crunchy parenting, then read on to learn a few of the definitions for crunchy parenting! I’m not here to say whether or not you should employ either of these methods with your baby; that is a personal decision. I would like to throw a few crunchy parenting topics out there for your consideration, as many new parents are ill informed when it comes to their options, and yes, rights, as a parent. Below are my top picks for highly debated crunchy parenting topics!
 
@@ -42,18 +42,18 @@ The great thing about parenting is that there are so many options available, and
 
 ## Related Posts
 
-- [how to stay safe during a shooting](https://parenting.allwomenstalk.com/tips-on-how-to-stay-safe-during-a-school-shooting-to-share-with-your-kids/)
 - [sonic food ideas for birthday party](https://parenting.allwomenstalk.com/ways-to-throw-a-sonic-party-for-your-child/)
-- [disciplining a 6 year old](https://parenting.allwomenstalk.com/guidelines-for-disciplining-your-child-fairly/)
-- [kid pick clothes](https://parenting.allwomenstalk.com/reasons-to-let-your-kids-choose-their-own-clothes/)
 - [why do children bite?](https://parenting.allwomenstalk.com/important-reasons-why-children-bite-and-how-to-deal-with-it/)
-- [why do parents embarrass you in public](https://parenting.allwomenstalk.com/too-cute-ways-your-kids-will-embarrass-you-in-public/)
 - [things to teach](https://parenting.allwomenstalk.com/important-things-to-teach-your-teenage-son/)
-- [childs party](https://parenting.allwomenstalk.com/ways-to-get-through-your-childs-birthday-party-with-your-sanity-intact/)
-- [things to do with your son](https://parenting.allwomenstalk.com/things-to-do-for-your-son-that-he-will-never-forget/)
+- [disciplining a 6 year old](https://parenting.allwomenstalk.com/guidelines-for-disciplining-your-child-fairly/)
+- [why do parents embarrass you in public](https://parenting.allwomenstalk.com/too-cute-ways-your-kids-will-embarrass-you-in-public/)
+- [kid pick clothes](https://parenting.allwomenstalk.com/reasons-to-let-your-kids-choose-their-own-clothes/)
 - [jobs that kids can do](https://lifestyle.allwomenstalk.com/real-work-from-home-jobs-you-can-do-with-kids/)
-- [7 Reasons to Ignore Advice on Parenting ...](https://parenting.allwomenstalk.com/7-reasons-to-ignore-advice-on-parenting/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [how to stay safe during a shooting](https://parenting.allwomenstalk.com/tips-on-how-to-stay-safe-during-a-school-shooting-to-share-with-your-kids/)
+- [things to do with your son](https://parenting.allwomenstalk.com/things-to-do-for-your-son-that-he-will-never-forget/)
+- [childs party](https://parenting.allwomenstalk.com/ways-to-get-through-your-childs-birthday-party-with-your-sanity-intact/)
+- [7 Reasons to Ignore Advice on Parenting](https://parenting.allwomenstalk.com/7-reasons-to-ignore-advice-on-parenting/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
 
 ## Site Information
 

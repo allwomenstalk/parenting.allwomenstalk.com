@@ -1,12 +1,12 @@
 ---
-title: "8 Reasons to Make Time for Family Dinner ..."
-description: "Supper Can Be a Stress Reliever; Put a Little Cash in Your Pocket; Family Dinners Help Kids \"Just Say No\"; You Control the Portions"
+title: "8 Reasons to Make Time for Family Dinner"
+description: "It’s quite sad that you should have to find reasons to have family dinner, don’t you think?"
 url: "https://parenting.allwomenstalk.com/reasons-to-make-time-for-family-dinner/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 8 Reasons to Make Time for Family Dinner ...
+# 8 Reasons to Make Time for Family Dinner
 
 It’s quite sad that you should have to find reasons to have family dinner, don’t you think? At one time it was quite the norm that everyone ate at the same time and nobody needed to look for reasons to have family dinner. With our fast-paced lives we have forgotten how special getting together to eat is and so many families eat on the run or at various times, as they dash from one thing to the next. Those traditional values still hold significance though and there are plenty of good reasons to have family dinner today, if actually, not more than in decades past.
 
@@ -46,18 +46,18 @@ Summing it up, the reasons to have family dinners are that it promotes a cohesiv
 
 ## Related Posts
 
-- [8 Reasons Why You Can Travel the World at Any Age ...](https://travel.allwomenstalk.com/reasons-why-you-can-travel-the-world-at-any-age/)
-- [8 Sound Reasons to Get an Eye Exam ...](https://health.allwomenstalk.com/sound-reasons-to-get-an-eye-exam/)
-- [8 Reasons to Make a Career Plan ...](https://lifestyle.allwomenstalk.com/reasons-to-make-a-career-plan/)
-- [7 Reasons to Run and How It Will Change Your Life ...](https://health.allwomenstalk.com/reasons-to-run-and-how-it-will-change-your-life/)
-- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/reasons-to-drink-more-coffee/)
-- [8 Reasons to Use a Life Coach ...](https://lifestyle.allwomenstalk.com/reasons-to-use-a-life-coach/)
-- [7 Awesome Reasons to Flirt ...](https://love.allwomenstalk.com/awesome-reasons-to-flirt/)
-- [world travel with kids](https://travel.allwomenstalk.com/reasons-to-take-the-kids-on-a-round-the-world-trip/)
+- [7 Reasons Why Not Drinking is Just as Much Fun as Drinking](https://health.allwomenstalk.com/reasons-why-not-drinking-is-just-as-much-fun-as-drinking/)
+- [8 Sound Reasons to Get an Eye Exam](https://health.allwomenstalk.com/sound-reasons-to-get-an-eye-exam/)
 - [college travel europe](https://travel.allwomenstalk.com/great-reasons-to-tour-europe-while-in-college/)
-- [7 Reasons Why Not Drinking is Just as Much Fun as ...](https://health.allwomenstalk.com/reasons-why-not-drinking-is-just-as-much-fun-as-drinking/)
-- [8 Reasons to Have Your Family Later ...](https://parenting.allwomenstalk.com/8-reasons-to-have-your-family-later/)
-- [8 Reasons Why I Love Being a Mom ...](https://parenting.allwomenstalk.com/8-reasons-why-i-love-being-a-mom/)
+- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/reasons-to-drink-more-coffee/)
+- [8 Reasons to Use a Life Coach](https://lifestyle.allwomenstalk.com/reasons-to-use-a-life-coach/)
+- [7 Reasons to Run and How It Will Change Your Life](https://health.allwomenstalk.com/reasons-to-run-and-how-it-will-change-your-life/)
+- [8 Reasons Why You Can Travel the World at Any Age](https://travel.allwomenstalk.com/reasons-why-you-can-travel-the-world-at-any-age/)
+- [8 Reasons to Make a Career Plan](https://lifestyle.allwomenstalk.com/reasons-to-make-a-career-plan/)
+- [7 Awesome Reasons to Flirt](https://love.allwomenstalk.com/awesome-reasons-to-flirt/)
+- [world travel with kids](https://travel.allwomenstalk.com/reasons-to-take-the-kids-on-a-round-the-world-trip/)
+- [8 Reasons to Have Your Family Later](https://parenting.allwomenstalk.com/8-reasons-to-have-your-family-later/)
+- [8 Reasons Why I Love Being a Mom](https://parenting.allwomenstalk.com/8-reasons-why-i-love-being-a-mom/)
 
 ## Site Information
 

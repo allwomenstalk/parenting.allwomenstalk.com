@@ -1,12 +1,12 @@
 ---
-title: "Spanking Alternatives for Child Discipline ..."
-description: "Get Calm; Take Time for Yourself; Be Kind but Firm; Give Choices; Use Logical Consequences"
+title: "Spanking Alternatives for Child Discipline"
+description: "Every parent needs some alternatives to spanking to discipline your child ."
 url: "https://parenting.allwomenstalk.com/alternatives-to-spanking-to-discipline-your-child/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# Spanking Alternatives for Child Discipline ...
+# Spanking Alternatives for Child Discipline
 
 Every parent needs some **alternatives to spanking to discipline your child**. In 47 countries around the world, it is illegal for a parent, teacher, or anyone else to spank a child, and 124 countries prohibit corporal punishment in schools. Yet in all of North America, physical punishment by a parent, as long as it is not severe, is still seen by many as necessary discipline, and condoned, or sadly, even encouraged.
 
@@ -74,18 +74,18 @@ Sources
 
 ## Related Posts
 
+- [potty training japan](https://parenting.allwomenstalk.com/tips-for-potty-training-2/)
+- [overprotective parents in your 20s](https://teen.allwomenstalk.com/how-to-gain-your-freedom-from-overprotective-parents/)
+- [what to do with your mom at home](https://lifestyle.allwomenstalk.com/things-you-should-do-with-your-mom/)
 - [instill in](https://parenting.allwomenstalk.com/life-lessons-to-instill-in-your-children/)
 - [qk kids fashion](https://parenting.allwomenstalk.com/how-to-style-your-childs-look-for-an-important-event/)
-- [responsible online behaviour](https://allwomenstalk.com/childrens-responsible-behavior-online-parental-guide/)
-- [what to do with your mom at home](https://lifestyle.allwomenstalk.com/things-you-should-do-with-your-mom/)
-- [kids go green](https://allwomenstalk.com/kids-can-go-green-too/)
-- [overprotective parents in your 20s](https://teen.allwomenstalk.com/how-to-gain-your-freedom-from-overprotective-parents/)
-- [potty training japan](https://parenting.allwomenstalk.com/tips-for-potty-training-2/)
-- [What do You do when Your Public School Can't Teach...](https://allwomenstalk.com/what-do-you-do-when-your-public-school-cant-teach-your-child/)
-- [3-Step Method to Protecting Your Kids Online ...](https://parenting.allwomenstalk.com/3-step-method-to-protecting-your-kids-online/)
+- [3-Step Method to Protecting Your Kids Online](https://parenting.allwomenstalk.com/3-step-method-to-protecting-your-kids-online/)
 - [kid cudio](https://parenting.allwomenstalk.com/very-important-skills-every-child-should-learn/)
-- [7 Healthy Habits to Teach Your Children ...](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
-- [7 Ways to Exercise with Your Kids ...](https://allwomenstalk.com/7-ways-to-exercise-with-your-kids/)
+- [responsible online behaviour](https://allwomenstalk.com/childrens-responsible-behavior-online-parental-guide/)
+- [What do You do when Your Public School Can't Teach Your Child?](https://allwomenstalk.com/what-do-you-do-when-your-public-school-cant-teach-your-child/)
+- [kids go green](https://allwomenstalk.com/kids-can-go-green-too/)
+- [7 Healthy Habits to Teach Your Children](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
+- [7 Ways to Exercise with Your Kids](https://allwomenstalk.com/7-ways-to-exercise-with-your-kids/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Too-Cute Ways Your Kids Will Embarrass You in Public ..."
-description: "Nose Picking in Public; Picking at Other Places; A New Favorite Word; Repeating What They Hear at Home; They Call Him the Streak"
+title: "7 Too-Cute Ways Your Kids Will Embarrass You in Public"
+description: "Children are adorable and completely unrestricted, so rest assured that there are plenty of ways your kids will embarrass you in public – and every…"
 url: "https://parenting.allwomenstalk.com/too-cute-ways-your-kids-will-embarrass-you-in-public/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Too\-Cute Ways Your Kids Will Embarrass You in Public ...
+# 7 Too\-Cute Ways Your Kids Will Embarrass You in Public
 
 Children are adorable and completely unrestricted, so rest assured that there are plenty of ways your kids will embarrass you in public – and every moment will be cute, even if it doesn't feel that way in the moment. Kids are so free; they don't understand shame and they don't get a handle on appropriate behavior until later in life. By 5 or 6, your child probably shouldn't get caught mining for nose gold in public or anything similar, but during those younger years, all of you parents can definitely look forward to these rather adorable ways your kids will embarrass you.
 
@@ -42,18 +42,18 @@ Just like kids say the darndest things, they do the darndest things as well. You
 
 ## Related Posts
 
-- [communication tips for teens](https://parenting.allwomenstalk.com/tips-on-improving-communication-with-your-teenager/)
-- [jobs that kids can do](https://lifestyle.allwomenstalk.com/real-work-from-home-jobs-you-can-do-with-kids/)
-- [childs party](https://parenting.allwomenstalk.com/ways-to-get-through-your-childs-birthday-party-with-your-sanity-intact/)
-- [protecting your child from cyberbullying](https://parenting.allwomenstalk.com/tips-on-how-to-protect-your-kids-from-cyberbullying/)
-- [how to stay safe during a shooting](https://parenting.allwomenstalk.com/tips-on-how-to-stay-safe-during-a-school-shooting-to-share-with-your-kids/)
-- [how to make christmas magical for 2 year old](https://parenting.allwomenstalk.com/ways-to-make-christmas-magical-for-your-kids/)
 - [kid pick clothes](https://parenting.allwomenstalk.com/reasons-to-let-your-kids-choose-their-own-clothes/)
-- [seasonal holidays meaning](https://parenting.allwomenstalk.com/ways-your-kids-can-appreciate-the-true-meaning-of-the-holiday-season/)
+- [jobs that kids can do](https://lifestyle.allwomenstalk.com/real-work-from-home-jobs-you-can-do-with-kids/)
+- [how to stay safe during a shooting](https://parenting.allwomenstalk.com/tips-on-how-to-stay-safe-during-a-school-shooting-to-share-with-your-kids/)
 - [things to do with your son](https://parenting.allwomenstalk.com/things-to-do-for-your-son-that-he-will-never-forget/)
+- [childs party](https://parenting.allwomenstalk.com/ways-to-get-through-your-childs-birthday-party-with-your-sanity-intact/)
+- [communication tips for teens](https://parenting.allwomenstalk.com/tips-on-improving-communication-with-your-teenager/)
 - [nearest ballet classes](https://parenting.allwomenstalk.com/things-to-think-of-before-considering-ballet-classes-for-your-children/)
-- [Top 7 Things to Teach Your Children ...](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [7 Ways to Raise a Confident Kid ...](https://parenting.allwomenstalk.com/7-ways-to-raise-a-confident-kid/)
+- [seasonal holidays meaning](https://parenting.allwomenstalk.com/ways-your-kids-can-appreciate-the-true-meaning-of-the-holiday-season/)
+- [how to make christmas magical for 2 year old](https://parenting.allwomenstalk.com/ways-to-make-christmas-magical-for-your-kids/)
+- [protecting your child from cyberbullying](https://parenting.allwomenstalk.com/tips-on-how-to-protect-your-kids-from-cyberbullying/)
+- [Top 7 Things to Teach Your Children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Ways to Raise a Confident Kid](https://parenting.allwomenstalk.com/7-ways-to-raise-a-confident-kid/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Things to do in Your Second Trimester ..."
-description: "Start Prenatal Exercise; Shop for Maternity Clothes; Plan Some Adult Time; Start Moisturizing; Financial Planning"
+title: "10 Things to do in Your Second Trimester"
+description: "We're sure all you pregnant mommies in your second trimester could do with a bit of advice. Here is Morgan's informative post on just what you need to do."
 url: "https://parenting.allwomenstalk.com/things-to-do-in-your-second-trimester/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Things to do in Your Second Trimester ...
+# 10 Things to do in Your Second Trimester
 
 We're sure all you pregnant mommies in your second trimester could do with a bit of advice. Here is Morgan's informative post on just what you need to do. Thanks Morgan!
 
@@ -57,18 +57,18 @@ Happy and healthy pregnancies to all!
 
 ## Related Posts
 
-- [8 Tips for Painting when Pregnant ...](https://health.allwomenstalk.com/tips-for-painting-when-pregnant/)
-- [7 Wonderful Benefits of Breastfeeding Your Preciou...](https://parenting.allwomenstalk.com/benefits-of-breastfeeding/)
-- [9 Healthy Eating Tips for Pregnant Mommas ...](https://health.allwomenstalk.com/healthy-eating-tips-for-pregnant-mommas/)
-- [9 Ways Moms Can Pamper Themselves ...](https://parenting.allwomenstalk.com/ways-moms-can-pamper-themselves/)
+- [9 Healthy Eating Tips for Pregnant Mommas](https://health.allwomenstalk.com/healthy-eating-tips-for-pregnant-mommas/)
+- [7 Lessons to Learn from Kim Kardashian's Maternity Style](https://fashion.allwomenstalk.com/lessons-to-learn-from-kim-kardashians-maternity-style/)
+- [7 Ways for New Moms to Work out](https://weightloss.allwomenstalk.com/ways-for-new-moms-to-work-out/)
 - [cloth diaper tips](https://parenting.allwomenstalk.com/tips-for-cloth-diapering/)
-- [7 Lessons to Learn from Kim Kardashian's Maternity...](https://fashion.allwomenstalk.com/lessons-to-learn-from-kim-kardashians-maternity-style/)
-- [7 Ways for New Moms to Work out ...](https://weightloss.allwomenstalk.com/ways-for-new-moms-to-work-out/)
-- [7 Tips for Working out during Pregnancy ...](https://fitness.allwomenstalk.com/tips-for-working-out-during-pregnancy/)
-- [7 Reasons Pregnant Women Shouldn't Smoke ...](https://health.allwomenstalk.com/reasons-pregnant-women-shouldnt-smoke/)
-- [8 Things That Are Okay to do during Pregnancy ...](https://parenting.allwomenstalk.com/things-that-are-okay-to-do-during-pregnancy/)
-- [8 Fun Ways to Announce Your Pregnancy ...](https://love.allwomenstalk.com/fun-ways-to-announce-your-pregnancy/)
-- [10 Ways to Challenge Yourself ...](https://allwomenstalk.com/10-ways-to-challenge-yourself/)
+- [7 Tips for Working out during Pregnancy](https://fitness.allwomenstalk.com/tips-for-working-out-during-pregnancy/)
+- [7 Reasons Pregnant Women Shouldn't Smoke](https://health.allwomenstalk.com/reasons-pregnant-women-shouldnt-smoke/)
+- [8 Things That Are Okay to do during Pregnancy](https://parenting.allwomenstalk.com/things-that-are-okay-to-do-during-pregnancy/)
+- [8 Tips for Painting when Pregnant](https://health.allwomenstalk.com/tips-for-painting-when-pregnant/)
+- [9 Ways Moms Can Pamper Themselves](https://parenting.allwomenstalk.com/ways-moms-can-pamper-themselves/)
+- [7 Wonderful Benefits of Breastfeeding Your Precious Baby](https://parenting.allwomenstalk.com/benefits-of-breastfeeding/)
+- [8 Fun Ways to Announce Your Pregnancy](https://love.allwomenstalk.com/fun-ways-to-announce-your-pregnancy/)
+- [10 Ways to Challenge Yourself](https://allwomenstalk.com/10-ways-to-challenge-yourself/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Celebrate New Year with the Kids ..."
-description: "Have a Family Slumber Party; Throw a Party; Dinner and a Movie (or Two!); Try Some Fun Meals; Borrow a COLOMBIAN Tradition"
+title: "7 Ways to Celebrate New Year with the Kids"
+description: "As a parent you might rue not being able to party all night on December 31, but there are some great ways to celebrate New Year with the kids so you feel…"
 url: "https://parenting.allwomenstalk.com/ways-to-celebrate-new-year-with-the-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-05"
 ---
 
-# 7 Ways to Celebrate New Year with the Kids ...
+# 7 Ways to Celebrate New Year with the Kids
 
 As a parent you might rue not being able to party all night on December 31, but there are some great ways to celebrate New Year with the kids so you feel you’ve still done justice to the holiday. And as much as you might miss raucous adult gatherings with lashings of alcohol, you’ve got responsibilities now – and do you really want the hassle of trying to find a sitter on one of the busiest nights of the year? Instead, embrace the fact you’re a loving, wonderful family and kick off 2015 with style with these ways to celebrate New Year with the kids.
 
@@ -43,17 +43,17 @@ I’d have loved to experience some of these ways to celebrate the New Year when
 ## Related Posts
 
 - [what things to do on christmas eve](https://lifestyle.allwomenstalk.com/simple-cozy-things-to-do-on-christmas-eve/)
-- [funniest online games](https://funny.allwomenstalk.com/free-funny-online-games-to-play-right-away/)
-- [Exciting 🤗 Things to do in New York at Easter ...](https://travel.allwomenstalk.com/theres-nothing-like-easter-weekend-in-new-york/)
-- [11 Awesome Ideas to Add to Your Couple's Bucket Li...](https://love.allwomenstalk.com/awesome-ideas-to-add-to-your-couples-bucket-list/)
-- [things to do with boyfriend](https://love.allwomenstalk.com/things-thatre-more-fun-when-you-do-them-with-your-boyfriend/)
+- [7 Ways to Celebrate the Holidays with Presence Not Presents](https://inspiration.allwomenstalk.com/ways-to-celebrate-the-holidays-with-presence-not-presents/)
+- [7 Fun Winter Break Adventures for You and Your BFF](https://teen.allwomenstalk.com/fun-winter-break-adventures-for-you-and-your-bff/)
+- [7 Themes for the Best Birthday Ever](https://lifestyle.allwomenstalk.com/themes-for-the-best-birthday-ever/)
 - [nail inspro](https://inspiration.allwomenstalk.com/inspro-for-a-rainy-day-things-to-do-instead-of-bitchin-about-the-weather/)
-- [7 Ways to Celebrate the Holidays with Presence Not...](https://inspiration.allwomenstalk.com/ways-to-celebrate-the-holidays-with-presence-not-presents/)
-- [Have an Egg-cellent Easter with These Fun Ideas fo...](https://parenting.allwomenstalk.com/have-an-egg-cellent-easter-with-these-fun-ideas-for-the-family/)
-- [7 Fun Winter Break Adventures for You and Your BFF...](https://teen.allwomenstalk.com/fun-winter-break-adventures-for-you-and-your-bff/)
-- [7 Themes for the Best Birthday Ever ...](https://lifestyle.allwomenstalk.com/themes-for-the-best-birthday-ever/)
-- [7 Fun Ways to Keep the Kids Entertained on a Holid...](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
-- [7 Ways to Entertain Your Kids This Summer ...](https://allwomenstalk.com/7-ways-to-entertain-your-kids-this-summer/)
+- [funniest online games](https://funny.allwomenstalk.com/free-funny-online-games-to-play-right-away/)
+- [Exciting 🤗 Things to do in New York at Easter](https://travel.allwomenstalk.com/theres-nothing-like-easter-weekend-in-new-york/)
+- [Have an Egg-cellent Easter with These Fun Ideas for the Family](https://parenting.allwomenstalk.com/have-an-egg-cellent-easter-with-these-fun-ideas-for-the-family/)
+- [things to do with boyfriend](https://love.allwomenstalk.com/things-thatre-more-fun-when-you-do-them-with-your-boyfriend/)
+- [11 Awesome Ideas to Add to Your Couple's Bucket List](https://love.allwomenstalk.com/awesome-ideas-to-add-to-your-couples-bucket-list/)
+- [7 Fun Ways to Keep the Kids Entertained on a Holiday](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
+- [7 Ways to Entertain Your Kids This Summer](https://allwomenstalk.com/7-ways-to-entertain-your-kids-this-summer/)
 
 ## Site Information
 

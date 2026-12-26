@@ -1,12 +1,12 @@
 ---
-title: "Don't Forget These Fitness Rules when You Get Pregnant ..."
-description: "Listen to Your Body; Hydrate; Eat Ample Calories; Easy on Your Heart Rate; Get It in Early"
+title: "Don't Forget These Fitness Rules when You Get Pregnant"
+description: "When you become pregnant you may forget the rules of fitness because your life is changing dramatically."
 url: "https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Don't Forget These Fitness Rules when You Get Pregnant ...
+# Don't Forget These Fitness Rules when You Get Pregnant
 
 When you become pregnant you may forget the rules of fitness because your life is changing dramatically. But just because you are expecting, it does not mean you should forget the fitness rules that everyone should follow. Simple things you can do like hydrate, eat nutrient dense food, and listen to your body, can help you to maintain great health for both you and your expected arrival. So take a page from my book and I speak from experience; I am expecting my fourth baby in July.
 
@@ -42,18 +42,18 @@ Ok mama make sure you prioritize your health and fitness and keep it going!
 
 ## Related Posts
 
-- [heartburn during 3rd trimester](https://parenting.allwomenstalk.com/life-saving-infographics-for-moms-to-be/)
 - [How Can You Tell if You're Actually Pregnant?](https://parenting.allwomenstalk.com/how-can-you-tell-if-youre-actually-pregnant/)
-- [7 Pregnancy Woes That You Can Turn around ...](https://parenting.allwomenstalk.com/pregnancy-woes-that-you-can-turn-around/)
-- [These Pictures Will Make You Want to Become a Pare...](https://parenting.allwomenstalk.com/these-pictures-will-make-you-want-to-become-a-parent/)
-- [Don't Forget These Fitness Rules, when You Get Pre...](https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant-2/)
-- [7 Ways to Ease Back into Exercising after Giving B...](https://parenting.allwomenstalk.com/ways-to-ease-back-into-exercising-after-giving-birth/)
-- [The Real Truth on the Benefits of Exercising While...](https://parenting.allwomenstalk.com/does-exercising-during-pregnancy-benefit-your-baby/)
-- [Awesome Tips for Mommys to Be 🤰🤰🤰🤰 to Stay Fit...](https://parenting.allwomenstalk.com/how-to-stay-in-shape-if-you-have-a-baby-on-the-way/)
-- [7 Easy Ways to Exercise when You Have a Baby on th...](https://parenting.allwomenstalk.com/easy-ways-to-exercise-when-you-have-a-baby-on-the-way/)
+- [heartburn during 3rd trimester](https://parenting.allwomenstalk.com/life-saving-infographics-for-moms-to-be/)
+- [7 Pregnancy Woes That You Can Turn around](https://parenting.allwomenstalk.com/pregnancy-woes-that-you-can-turn-around/)
+- [These Pictures Will Make You Want to Become a Parent](https://parenting.allwomenstalk.com/these-pictures-will-make-you-want-to-become-a-parent/)
+- [Don't Forget These Fitness Rules, when You Get Pregnant](https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant-2/)
+- [7 Easy Ways to Exercise when You Have a Baby on the Way](https://parenting.allwomenstalk.com/easy-ways-to-exercise-when-you-have-a-baby-on-the-way/)
+- [7 Ways to Ease Back into Exercising after Giving Birth](https://parenting.allwomenstalk.com/ways-to-ease-back-into-exercising-after-giving-birth/)
 - [does pushing a stroller burn more calories](https://parenting.allwomenstalk.com/burn-calories-with-your-baby-and-bond-at-the-same-time/)
-- [7 Tips on Staying Fit during Pregnancy ...](https://allwomenstalk.com/7-tips-on-staying-fit-during-pregnancy/)
-- [8 Smart Ways to Exercise While Pregnant ...](https://parenting.allwomenstalk.com/smart-ways-to-exercise-while-pregnant/)
+- [The Real Truth on the Benefits of Exercising While Pregnant](https://parenting.allwomenstalk.com/does-exercising-during-pregnancy-benefit-your-baby/)
+- [Awesome Tips for Mommys to Be 🤰🤰🤰🤰 to Stay Fit during Pregnancy](https://parenting.allwomenstalk.com/how-to-stay-in-shape-if-you-have-a-baby-on-the-way/)
+- [7 Tips on Staying Fit during Pregnancy](https://allwomenstalk.com/7-tips-on-staying-fit-during-pregnancy/)
+- [8 Smart Ways to Exercise While Pregnant](https://parenting.allwomenstalk.com/smart-ways-to-exercise-while-pregnant/)
 
 ## Site Information
 

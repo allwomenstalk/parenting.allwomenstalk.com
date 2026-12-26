@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Help Your Child through Your Divorce ..."
-description: "Don’t Put Your Kid in the Middle; Answer Question They Might Have; Spend Quality Time Together; Don’t Bad-mouth the Other Parent"
+title: "7 Ways to Help Your Child through Your Divorce"
+description: "If there was a way to prevent divorce from ever occurring, I wish someone would find it. Divorce can be quite an ugly experience for everyone involved."
 url: "https://parenting.allwomenstalk.com/7-ways-to-help-your-child-through-your-divorce/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Ways to Help Your Child through Your Divorce ...
+# 7 Ways to Help Your Child through Your Divorce
 
 If there was a way to prevent divorce from ever occurring, I wish someone would find it. Divorce can be quite an ugly experience for everyone involved. I think kids actually get the worst part of the deal, since they often feel stuck in the middle of the situation. If you have a child and have recently been through a divorce, then these 7 ways to help your child through your divorce might be useful.
 
@@ -45,17 +45,17 @@ Top Photo Credit: [hotes trinkets](https://www.flickr.com/photos/hotestrinkets/4
 ## Related Posts
 
 - [how to raise confident kids](https://parenting.allwomenstalk.com/7-ways-to-raise-a-confident-kid/)
-- [8 Ways to Make More Time for Your Kids ...](https://parenting.allwomenstalk.com/8-ways-to-make-more-time-for-your-kids/)
-- [7 Ways to Organize Your Child's Toys ...](https://parenting.allwomenstalk.com/7-ways-to-organize-your-childs-toys/)
-- [kid rock fur coat](https://parenting.allwomenstalk.com/7-ways-you-can-encourage-kids-to-give/)
+- [7 Ways to Organize Your Child's Toys](https://parenting.allwomenstalk.com/7-ways-to-organize-your-childs-toys/)
 - [motivate your child](https://parenting.allwomenstalk.com/8-ways-to-motivate-your-child/)
-- [the kid has grown up](https://parenting.allwomenstalk.com/8-ways-you-realise-kids-have-grown-up/)
-- [7 Ways to Occupy a Toddler for an Hour ...](https://parenting.allwomenstalk.com/7-ways-to-occupy-a-toddler-for-an-hour/)
-- [7 Creative Things to do with Your Child's Artwork ...](https://parenting.allwomenstalk.com/7-creative-things-to-do-with-your-childs-artwork/)
-- [7 Things to do when Your Kids Won't Nap ...](https://parenting.allwomenstalk.com/7-things-to-do-when-your-kids-wont-nap/)
+- [7 Ways to Occupy a Toddler for an Hour](https://parenting.allwomenstalk.com/7-ways-to-occupy-a-toddler-for-an-hour/)
+- [7 Creative Things to do with Your Child's Artwork](https://parenting.allwomenstalk.com/7-creative-things-to-do-with-your-childs-artwork/)
+- [kid rock fur coat](https://parenting.allwomenstalk.com/7-ways-you-can-encourage-kids-to-give/)
 - [recommence](https://parenting.allwomenstalk.com/7-life-lessons-to-teach-your-son/)
-- [7 Daily Relationship Tips for Your Children ...](https://parenting.allwomenstalk.com/7-daily-relationship-tips-for-your-children/)
-- [7 Ways to Bond with Your Stepchildren ...](https://parenting.allwomenstalk.com/ways-to-bond-with-your-stepchildren/)
+- [7 Things to do when Your Kids Won't Nap](https://parenting.allwomenstalk.com/7-things-to-do-when-your-kids-wont-nap/)
+- [the kid has grown up](https://parenting.allwomenstalk.com/8-ways-you-realise-kids-have-grown-up/)
+- [8 Ways to Make More Time for Your Kids](https://parenting.allwomenstalk.com/8-ways-to-make-more-time-for-your-kids/)
+- [7 Daily Relationship Tips for Your Children](https://parenting.allwomenstalk.com/7-daily-relationship-tips-for-your-children/)
+- [7 Ways to Bond with Your Stepchildren](https://parenting.allwomenstalk.com/ways-to-bond-with-your-stepchildren/)
 
 ## Site Information
 

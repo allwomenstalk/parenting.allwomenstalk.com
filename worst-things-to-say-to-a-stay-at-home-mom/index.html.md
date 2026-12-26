@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Things to Say to a Stay at Home Mom ..."
-description: "What do You do All Day?; It Must Be so Nice to Sit at Home All Day; Don't You Ever Miss Having a REAL Job?; You Look so Tired"
+title: "7 Worst Things to Say to a Stay at Home Mom"
+description: "I have been a stay at home mom on and off for about two years, so believe me when I say I have heard some of the very worst things to say to a stay at…"
 url: "https://parenting.allwomenstalk.com/worst-things-to-say-to-a-stay-at-home-mom/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Worst Things to Say to a Stay at Home Mom ...
+# 7 Worst Things to Say to a Stay at Home Mom
 
 I have been a stay at home mom on and off for about two years, so believe me when I say I have heard some of the very worst things to say to a stay at home mom. I never really let it bother me, since my job is so rewarding and I get to spend each and every day with my beautiful baby boy, but still, other people can be very catty and sometimes even downright mean. So, here is my list of the things you should avoid saying because they are the worst things to say to a stay at home mom.
 
@@ -42,18 +42,18 @@ Well ladies, these are the things that I think are the worst things you can say 
 
 ## Related Posts
 
-- [embarrassing school photos](https://lifestyle.allwomenstalk.com/embarrassing-high-school-situations-you-never-mention-in-your-adult-life/)
-- [which words should not be used in this essay?](https://teen.allwomenstalk.com/words-to-avoid-using-in-essays-to-get-higher-grades/)
-- [stage of crushing](https://funny.allwomenstalk.com/the-absolute-worst-phases-of-having-a-crush/)
-- [lovepanky first date](https://love.allwomenstalk.com/annoying-girlfriend-habits-that-guys-dont-like/)
 - [should you brag in your college essay](https://teen.allwomenstalk.com/things-to-avoid-when-writing-a-college-essay/)
-- [true friends don't](https://lifestyle.allwomenstalk.com/things-true-friends-dont-do/)
 - [what to say to a gurl](https://lifestyle.allwomenstalk.com/worst-things-a-girl-can-say-according-to-guys/)
-- [embarrassing songs in public](https://music.allwomenstalk.com/awkward-songs-you-should-never-sing-in-public/)
+- [lovepanky first date](https://love.allwomenstalk.com/annoying-girlfriend-habits-that-guys-dont-like/)
+- [stage of crushing](https://funny.allwomenstalk.com/the-absolute-worst-phases-of-having-a-crush/)
+- [true friends don't](https://lifestyle.allwomenstalk.com/things-true-friends-dont-do/)
 - [things you should never tolerate in a relationship](https://love.allwomenstalk.com/things-you-should-never-tolerate-in-a-relationship-2/)
+- [which words should not be used in this essay?](https://teen.allwomenstalk.com/words-to-avoid-using-in-essays-to-get-higher-grades/)
+- [embarrassing school photos](https://lifestyle.allwomenstalk.com/embarrassing-high-school-situations-you-never-mention-in-your-adult-life/)
 - [keep people in your life](https://lifestyle.allwomenstalk.com/people-to-keep-out-of-your-life/)
-- [8 Things Mothers like to Say ...](https://parenting.allwomenstalk.com/8-things-mothers-like-to-say/)
-- [7 Things You Should Never Tell Your Kids ...](https://allwomenstalk.com/7-things-you-should-never-tell-your-kids/)
+- [embarrassing songs in public](https://music.allwomenstalk.com/awkward-songs-you-should-never-sing-in-public/)
+- [8 Things Mothers like to Say](https://parenting.allwomenstalk.com/8-things-mothers-like-to-say/)
+- [7 Things You Should Never Tell Your Kids](https://allwomenstalk.com/7-things-you-should-never-tell-your-kids/)
 
 ## Site Information
 

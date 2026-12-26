@@ -1,12 +1,12 @@
 ---
-title: "7 Steps to Battle Postpartum Depression ..."
-description: "Take a Bath or a Shower; Talk to Your Partner; Get out of the House; Consult a Professional; Eat Well"
+title: "7 Steps to Battle Postpartum Depression"
+description: "I was the happiest pregnant woman on earth, so it didn't occur to me that after delivery, I would have to battle postpartum depression."
 url: "https://parenting.allwomenstalk.com/steps-to-battle-postpartum-depression/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Steps to Battle Postpartum Depression ...
+# 7 Steps to Battle Postpartum Depression
 
 I was the happiest pregnant woman on earth, so it didn't occur to me that after delivery, I would have to battle postpartum depression. Sleepless nights of changing diapers, breastfeeding, washing clothes and going to doctor appointments became horrible burdens to me. I was a mess! I did not talk to anyone and I basically gave my husband the cold treatment. One day, he said, "Well, you are unhappy. Do you want me to ask God to take the kids back?" That statement was like cold water in my face, a necessary rude awakening, and from that moment, I knew I needed to battle postpartum depression. Here are seven things I did that helped me overcome PPD.
 
@@ -42,18 +42,18 @@ Battling postpartum depression is a tough challenge; but it is something that ca
 
 ## Related Posts
 
-- [7 Helpful Hints for when You Have Two under Two .....](https://parenting.allwomenstalk.com/helpful-hints-for-when-you-have-two-under-two/)
-- [7 Things You Need to Know about Working out during...](https://parenting.allwomenstalk.com/things-you-need-to-know-about-working-out-during-pregnancy/)
-- [7 Super Encouraging Mentalities to Have While Preg...](https://parenting.allwomenstalk.com/super-encouraging-mentalities-to-have-while-pregnant/)
-- [7 Things Mothers Can do in 60 Minutes ...](https://parenting.allwomenstalk.com/things-mothers-can-do-in-60-minutes/)
-- [7 Hints to Help You Survive Pregnancy in Warm Weat...](https://parenting.allwomenstalk.com/hints-to-help-you-survive-pregnancy-in-warm-weather/)
-- [7 Common Reasons Women Bleed in Pregnancy ...](https://parenting.allwomenstalk.com/common-reasons-women-bleed-in-pregnancy/)
-- [7 Tips for New Moms on How to Look Good after Slee...](https://parenting.allwomenstalk.com/tips-for-new-moms-on-how-to-look-good-after-sleepless-nights/)
-- [7 Tips for Running in Your First Trimester of Preg...](https://running.allwomenstalk.com/tips-for-running-in-your-first-trimester-of-pregnancy/)
-- [7 Awesome Tips for Pregnant Runners ...](https://running.allwomenstalk.com/awesome-tips-for-pregnant-runners/)
-- [9 Beneficial Ways to Adjust to Single Parenthood ....](https://parenting.allwomenstalk.com/beneficial-ways-to-adjust-to-single-parenthood/)
-- [7 Things about Postpartum Depression You Must Know...](https://allwomenstalk.com/7-things-about-postpartum-depression-you-must-know/)
-- [10 Ways to Fight Postpartum Depression ...](https://allwomenstalk.com/10-ways-to-fight-postpartum-depression/)
+- [7 Awesome Tips for Pregnant Runners](https://running.allwomenstalk.com/awesome-tips-for-pregnant-runners/)
+- [7 Tips for Running in Your First Trimester of Pregnancy](https://running.allwomenstalk.com/tips-for-running-in-your-first-trimester-of-pregnancy/)
+- [7 Super Encouraging Mentalities to Have While Pregnant](https://parenting.allwomenstalk.com/super-encouraging-mentalities-to-have-while-pregnant/)
+- [7 Things You Need to Know about Working out during Pregnancy](https://parenting.allwomenstalk.com/things-you-need-to-know-about-working-out-during-pregnancy/)
+- [7 Common Reasons Women Bleed in Pregnancy](https://parenting.allwomenstalk.com/common-reasons-women-bleed-in-pregnancy/)
+- [7 Tips for New Moms on How to Look Good after Sleepless Nights](https://parenting.allwomenstalk.com/tips-for-new-moms-on-how-to-look-good-after-sleepless-nights/)
+- [7 Helpful Hints for when You Have Two under Two](https://parenting.allwomenstalk.com/helpful-hints-for-when-you-have-two-under-two/)
+- [7 Hints to Help You Survive Pregnancy in Warm Weather](https://parenting.allwomenstalk.com/hints-to-help-you-survive-pregnancy-in-warm-weather/)
+- [7 Things Mothers Can do in 60 Minutes](https://parenting.allwomenstalk.com/things-mothers-can-do-in-60-minutes/)
+- [9 Beneficial Ways to Adjust to Single Parenthood](https://parenting.allwomenstalk.com/beneficial-ways-to-adjust-to-single-parenthood/)
+- [7 Things about Postpartum Depression You Must Know](https://allwomenstalk.com/7-things-about-postpartum-depression-you-must-know/)
+- [10 Ways to Fight Postpartum Depression](https://allwomenstalk.com/10-ways-to-fight-postpartum-depression/)
 
 ## Site Information
 

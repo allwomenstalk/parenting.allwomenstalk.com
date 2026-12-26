@@ -1,12 +1,12 @@
 ---
-title: "7 Foods NOT to Eat for Women Who Have Bun in the Oven ..."
-description: "Undercooked Meats; Deli Meats; Fish with High Levels of Mercury; Unpasteurized Beverages; Peanut Butter"
+title: "7 Foods NOT to Eat for Women Who Have Bun in the Oven"
+description: "One of the fun parts of pregnancy is indulging in your cravings. After morning sickness passes, food tastes amazing."
 url: "https://parenting.allwomenstalk.com/foods-pregnant-women-should-avoid-at-all-costs/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Foods NOT to Eat for Women Who Have Bun in the Oven ...
+# 7 Foods NOT to Eat for Women Who Have Bun in the Oven
 
 One of the fun parts of pregnancy is indulging in your cravings. After morning sickness passes, food tastes amazing. But there are some foods that aren’t safe for expectant mothers. It’s good to know what you shouldn’t be eating so that you can give your baby the healthiest start possible.
 
@@ -42,18 +42,18 @@ These are 7 foods that pregnant women should avoid. Which ones were you aware of
 
 ## Related Posts
 
-- [mom style man](https://fashion.allwomenstalk.com/its-time-to-embrace-these-embarrassing-mom-trends/)
-- [what are good jobs for stay at home moms](https://money.allwomenstalk.com/awesome-side-jobs-for-stay-at-home-moms/)
-- [halloween maternity pictures](https://parenting.allwomenstalk.com/pregnant-women-should-try-taking-these-types-of-maternity-photos/)
-- [blast away drink](https://fitness.allwomenstalk.com/blast-away-your-baby-weight-with-these-tips/)
-- [fitmom reviews](https://fitness.allwomenstalk.com/my-top-fit-mom-tips/)
-- [being pregnant is a blessing](https://parenting.allwomenstalk.com/all-of-the-benefits-and-blessings-of-being-pregnant/)
-- [How to Make Your Mom-to-be Body Aches Disappear .....](https://parenting.allwomenstalk.com/how-to-make-your-mom-to-be-body-aches-disappear/)
 - [gift of motherhood](https://parenting.allwomenstalk.com/the-most-rewarding-things-about-being-a-mother/)
+- [being pregnant is a blessing](https://parenting.allwomenstalk.com/all-of-the-benefits-and-blessings-of-being-pregnant/)
+- [halloween maternity pictures](https://parenting.allwomenstalk.com/pregnant-women-should-try-taking-these-types-of-maternity-photos/)
+- [mom style man](https://fashion.allwomenstalk.com/its-time-to-embrace-these-embarrassing-mom-trends/)
 - [things moms do](https://parenting.allwomenstalk.com/daily-things-moms-should-do-for-themselves/)
+- [what are good jobs for stay at home moms](https://money.allwomenstalk.com/awesome-side-jobs-for-stay-at-home-moms/)
+- [blast away drink](https://fitness.allwomenstalk.com/blast-away-your-baby-weight-with-these-tips/)
 - [mom apps to meet other moms](https://parenting.allwomenstalk.com/places-where-youre-guaranteed-to-make-fellow-mom-friends/)
-- [8 Foods to Avoid While Breastfeeding ...](https://parenting.allwomenstalk.com/8-foods-to-avoid-while-breastfeeding/)
-- [7 Foods to Avoid While Pregnant ...](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
+- [How to Make Your Mom-to-be Body Aches Disappear](https://parenting.allwomenstalk.com/how-to-make-your-mom-to-be-body-aches-disappear/)
+- [fitmom reviews](https://fitness.allwomenstalk.com/my-top-fit-mom-tips/)
+- [8 Foods to Avoid While Breastfeeding](https://parenting.allwomenstalk.com/8-foods-to-avoid-while-breastfeeding/)
+- [7 Foods to Avoid While Pregnant](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
 
 ## Site Information
 

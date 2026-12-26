@@ -1,12 +1,12 @@
 ---
-title: "7 Signs That Your Kid is Being Bullied That You Should Watch out for ..."
-description: "Your Child Does Not Want to Go to School; Unexplained Physical Marks; Unexplained Loss of School Supplies; They Are Afraid of Riding the School Bus"
+title: "7 Signs That Your Kid is Being Bullied That You Should Watch out for"
+description: "Bullying is unfortunately still a serious issue in today's world, so if you are worried for your child’s safety, you should definitely pay attention to…"
 url: "https://parenting.allwomenstalk.com/signs-that-your-kid-is-being-bullied-that-you-should-watch-out-for/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Signs That Your Kid is Being Bullied That You Should Watch out for ...
+# 7 Signs That Your Kid is Being Bullied That You Should Watch out for
 
 Bullying is unfortunately still a serious issue in today's world, so if you are worried for your child’s safety, you should definitely pay attention to these next warning signs that your kid is being bullied. Statistics show that 160,000 children skip school every day because they fear being attacked by bullies. Studies also show that nowadays, bullying starts at a younger age and it’s more frequent and aggressive than before. Not all kids who are bullied tell their parents or their teachers about it and in the long term, this phenomenon can erode a child’s self-esteem and emotional health. These kids report high levels of emotional distress, loneliness, anxiety or even depression. Here are a few pretty obvious signs that your kid is being bullied that you should watch out for:
 
@@ -44,18 +44,18 @@ There are a lot of things you can teach your child to do if they are being bulli
 
 ## Related Posts
 
-- [signs of a bad driver](https://funny.allwomenstalk.com/funny-but-real-signs-youre-a-bad-driver/)
-- [signs you should see a therapist](https://health.allwomenstalk.com/sure-signs-you-should-see-a-therapist/)
-- [7 Signs You're a Neat Freak ...](https://funny.allwomenstalk.com/signs-youre-a-neat-freak/)
-- [signage for food trucks](https://food.allwomenstalk.com/sure-signs-that-prove-youre-a-foodie/)
-- [am i wasting my life](https://inspiration.allwomenstalk.com/signs-youre-wasting-your-life-even-if-you-wont-admit-it/)
+- [7 Signs You're a Neat Freak](https://funny.allwomenstalk.com/signs-youre-a-neat-freak/)
 - [signs youre about to get fired](https://lifestyle.allwomenstalk.com/possible-signs-youre-about-to-be-fired/)
-- [how to know if your a picky eater](https://food.allwomenstalk.com/sure-signs-youre-a-picky-eater/)
 - [what is wrong with social media](https://inspiration.allwomenstalk.com/signs-you-may-be-using-social-media-for-the-wrong-reasons/)
-- [signs you're mature](https://inspiration.allwomenstalk.com/signs-that-you-have-matured-that-you-should-consider/)
 - [how to tell if someone is a hater](https://inspiration.allwomenstalk.com/signs-you-might-be-a-hater-and-how-to-break-that-habit/)
-- [7 Tips for Parents of Kids with Special Needs ...](https://parenting.allwomenstalk.com/7-tips-for-parents-of-kids-with-special-needs/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [am i wasting my life](https://inspiration.allwomenstalk.com/signs-youre-wasting-your-life-even-if-you-wont-admit-it/)
+- [signs you should see a therapist](https://health.allwomenstalk.com/sure-signs-you-should-see-a-therapist/)
+- [signs of a bad driver](https://funny.allwomenstalk.com/funny-but-real-signs-youre-a-bad-driver/)
+- [signage for food trucks](https://food.allwomenstalk.com/sure-signs-that-prove-youre-a-foodie/)
+- [how to know if your a picky eater](https://food.allwomenstalk.com/sure-signs-youre-a-picky-eater/)
+- [signs you're mature](https://inspiration.allwomenstalk.com/signs-that-you-have-matured-that-you-should-consider/)
+- [7 Tips for Parents of Kids with Special Needs](https://parenting.allwomenstalk.com/7-tips-for-parents-of-kids-with-special-needs/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
 
 ## Site Information
 

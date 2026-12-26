@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Help Your Child if You Are Worried about Their Weight ..."
-description: "Make It a Family Affair; Be Positive and Encouraging; Rethink Beverages; Set a Schedule; Keep Healthy Foods on Hand"
+title: "7 Ways to Help Your Child if You Are Worried about Their Weight"
+description: "There are ways to help your child if you are worried about their weight besides controlling what they eat."
 url: "https://parenting.allwomenstalk.com/ways-to-help-your-child-if-you-are-worried-about-their-weight/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Help Your Child if You Are Worried about Their Weight ...
+# 7 Ways to Help Your Child if You Are Worried about Their Weight
 
 There are ways to help your child if you are worried about their weight besides controlling what they eat. Since children who are overweight or obese are likely to become overweight adults, it is imperative that healthy habits are instilled in children at a young age. Parents play a huge role in developing these healthy habits in children, and therefore, it is important to help them in any way that we can! Along with increased physical activity, behavioral goals are imperative in successful weight loss and weight maintenance. Here are 7 ways to help your child if you are worried about their weight.
 
@@ -42,18 +42,18 @@ Childhood obesity is nothing to take lightly, and as adults, it is up to us to h
 
 ## Related Posts
 
-- [7 Steps to Being a Good Stepparent ...](https://parenting.allwomenstalk.com/steps-to-being-a-good-stepparent/)
-- [7 Habits of Healthy Families That You Should Follo...](https://parenting.allwomenstalk.com/habits-of-healthy-families-that-you-should-follow/)
-- [7 Lies It's Technically Okay to Tell Your Kids ...](https://parenting.allwomenstalk.com/lies-its-technically-okay-to-tell-your-kids/)
-- [7 Ways to Be a Good Mom when Your Child Plays Spor...](https://parenting.allwomenstalk.com/ways-to-be-a-good-mom-when-your-child-plays-sports/)
-- [7 Ways to Earn Your Parents' Trust ...](https://teen.allwomenstalk.com/ways-to-earn-your-parents-trust/)
-- [7 Ways to Make Healthy Living a Family Affair ...](https://health.allwomenstalk.com/ways-to-make-healthy-living-a-family-affair/)
-- [7 Ways to Give Your Children a Healthy Valentine's...](https://parenting.allwomenstalk.com/ways-to-give-your-children-a-healthy-valentines-day/)
+- [7 Ways to Make Healthy Living a Family Affair](https://health.allwomenstalk.com/ways-to-make-healthy-living-a-family-affair/)
+- [7 Ways to Earn Your Parents' Trust](https://teen.allwomenstalk.com/ways-to-earn-your-parents-trust/)
+- [7 Lies It's Technically Okay to Tell Your Kids](https://parenting.allwomenstalk.com/lies-its-technically-okay-to-tell-your-kids/)
+- [7 Habits of Healthy Families That You Should Follow](https://parenting.allwomenstalk.com/habits-of-healthy-families-that-you-should-follow/)
+- [7 Steps to Being a Good Stepparent](https://parenting.allwomenstalk.com/steps-to-being-a-good-stepparent/)
+- [7 Ways to Be a Good Mom when Your Child Plays Sports](https://parenting.allwomenstalk.com/ways-to-be-a-good-mom-when-your-child-plays-sports/)
+- [7 Ways to Give Your Children a Healthy Valentine's Day](https://parenting.allwomenstalk.com/ways-to-give-your-children-a-healthy-valentines-day/)
+- [7 Ways to Help Your Child Make Friends](https://parenting.allwomenstalk.com/ways-to-help-your-child-make-friends/)
 - [my child's first day at school quotes](https://parenting.allwomenstalk.com/tips-for-coping-when-your-child-starts-school/)
 - [things you want from a relationship](https://teen.allwomenstalk.com/things-you-can-do-to-improve-your-relationship-with-your-parents/)
-- [7 Ways to Help Your Child Make Friends ...](https://parenting.allwomenstalk.com/ways-to-help-your-child-make-friends/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
 
 ## Site Information
 

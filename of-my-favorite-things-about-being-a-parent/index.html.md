@@ -1,12 +1,12 @@
 ---
-title: "7 of My Favorite Things about Being a Parent ..."
-description: "Hugs and Kisses; I Love You; Just Looking at Him is Amazing; The Laughs; The Magic"
+title: "7 of My Favorite Things about Being a Parent"
+description: "While it is true that your life completely changes after you have a baby, the best things about being a parent are what make it all worthwhile (and, of…"
 url: "https://parenting.allwomenstalk.com/of-my-favorite-things-about-being-a-parent/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 of My Favorite Things about Being a Parent ...
+# 7 of My Favorite Things about Being a Parent
 
 While it is true that your life completely changes after you have a baby, the best things about being a parent are what make it all worthwhile (and, of course, that little adorable and sweet face makes it pretty awesome, too). While there are tons of things that I simply adore about being a mom, I want to share with you what I think are the best things about being a parent. So if you’re about to assume the role of a parent, get ready, because you’re in for the ride of your life.
 
@@ -42,18 +42,18 @@ So, now that I’ve gushed over my own child, you can see that I really love bei
 
 ## Related Posts
 
-- [child wants to be vegetarian](https://parenting.allwomenstalk.com/ways-to-cope-with-a-vegetarian-child/)
 - [high energy games for kids](https://parenting.allwomenstalk.com/fun-activities-for-high-energy-kids-that-will-keep-them-healthy-and-calm/)
-- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
-- [i love being an only child](https://parenting.allwomenstalk.com/amazing-things-about-being-and-having-an-only-child/)
-- [what to do when your child is bullying others](https://parenting.allwomenstalk.com/tips-for-when-your-child-is-bullying-other-kids-at-school/)
-- [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
-- [therapy metaphors](https://health.allwomenstalk.com/short-therapeutic-metaphors-for-the-child-within/)
 - [send a ball](https://parenting.allwomenstalk.com/things-to-mail-to-kids/)
+- [child wants to be vegetarian](https://parenting.allwomenstalk.com/ways-to-cope-with-a-vegetarian-child/)
+- [what to do when your child is bullying others](https://parenting.allwomenstalk.com/tips-for-when-your-child-is-bullying-other-kids-at-school/)
+- [therapy metaphors](https://health.allwomenstalk.com/short-therapeutic-metaphors-for-the-child-within/)
+- [i love being an only child](https://parenting.allwomenstalk.com/amazing-things-about-being-and-having-an-only-child/)
 - [fraternal twins](https://parenting.allwomenstalk.com/tips-for-raising-fraternal-twins/)
 - [apps to help kids talk](https://apps.allwomenstalk.com/best-apps-to-teach-your-child-to-read/)
-- [Top 7 Things to Teach Your Children ...](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [7 Times I Feel I'm a Bad Parent ...](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
+- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
+- [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
+- [Top 7 Things to Teach Your Children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Times I Feel I'm a Bad Parent](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
 
 ## Site Information
 

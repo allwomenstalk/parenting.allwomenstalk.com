@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons for Childhood Obesity and How to Combat It ..."
-description: "Skipping Breakfast; Sugar Laden Cereal; Avoiding the Outdoors; Eating Unhealthy Snacks; Not Playing Sports"
+title: "7 Reasons for Childhood Obesity and How to Combat It"
+description: "As a personal trainer and mother of three, I often analyze the reasons for childhood obesity and how to combat this."
 url: "https://parenting.allwomenstalk.com/reasons-for-childhood-obesity-and-how-to-combat-it/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons for Childhood Obesity and How to Combat It ...
+# 7 Reasons for Childhood Obesity and How to Combat It
 
 As a personal trainer and mother of three, I often analyze the reasons for childhood obesity and how to combat this. If it was as simple as cutting out school birthday parties and restructuring the cafeteria lunch, that would be great, but I know it goes far beyond this. Even if your children eat healthy the entire school day, it is more important that you, as parents, are teaching healthy habits outside of school hours. And keeping your children active will help their physical and mental health to help combat obesity. Here are the reasons for childhood obesity and how we can tackle this:
 
@@ -42,18 +42,18 @@ I hope my tips on how you can combat childhood obesity will help you to feed you
 
 ## Related Posts
 
-- [7 Drinks That Hinder Weight Loss and Are Best Avoi...](https://weightloss.allwomenstalk.com/drinks-that-hinder-weight-loss-and-are-best-avoided/)
-- [7 Negative Effects of Weight Loss on Your Mood Whi...](https://weightloss.allwomenstalk.com/negative-effects-of-weight-loss-on-your-mood-while-dieting-and-how-to-fix-it/)
-- [7 Important Reasons You Should Never Skip Breakfas...](https://weightloss.allwomenstalk.com/important-reasons-you-should-never-skip-breakfast/)
-- [7 Weigh Loss Myths You Should Stop Believing ...](https://weightloss.allwomenstalk.com/weigh-loss-myths-you-should-stop-believing/)
-- [7 Scary Dangers of Being Overweight or Obese ...](https://weightloss.allwomenstalk.com/scary-dangers-of-being-overweight-or-obese/)
-- [7 Ways You May Be Sabotaging Your Diet and Weight ...](https://weightloss.allwomenstalk.com/ways-you-may-be-sabotaging-your-diet-and-weight-loss-plan/)
-- [7 Ways Your Hormones Affect Your Eating ...](https://sleep.allwomenstalk.com/ways-your-hormones-affect-your-eating/)
-- [7 Effects of Magnesium on Your Weight to Consider ...](https://health.allwomenstalk.com/effects-of-magnesium-on-your-weight-to-consider-today/)
-- [7 Diet Tricks That Don't Work to Stop Wasting Your...](https://diet.allwomenstalk.com/diet-tricks-that-dont-work-to-stop-wasting-your-time-on/)
-- [7 Reasons to Be Conscious of Your Daily Calorie In...](https://weightloss.allwomenstalk.com/reasons-to-be-conscious-of-your-daily-calorie-intake/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
-- [7 Tips on Preventing Childhood Obesity. ...](https://health.allwomenstalk.com/7-tips-on-preventing-childhood-obesity/)
+- [7 Drinks That Hinder Weight Loss and Are Best Avoided](https://weightloss.allwomenstalk.com/drinks-that-hinder-weight-loss-and-are-best-avoided/)
+- [7 Scary Dangers of Being Overweight or Obese](https://weightloss.allwomenstalk.com/scary-dangers-of-being-overweight-or-obese/)
+- [7 Diet Tricks That Don't Work to Stop Wasting Your Time on](https://diet.allwomenstalk.com/diet-tricks-that-dont-work-to-stop-wasting-your-time-on/)
+- [7 Ways You May Be Sabotaging Your Diet and Weight Loss Plan](https://weightloss.allwomenstalk.com/ways-you-may-be-sabotaging-your-diet-and-weight-loss-plan/)
+- [7 Important Reasons You Should Never Skip Breakfast](https://weightloss.allwomenstalk.com/important-reasons-you-should-never-skip-breakfast/)
+- [7 Reasons to Be Conscious of Your Daily Calorie Intake](https://weightloss.allwomenstalk.com/reasons-to-be-conscious-of-your-daily-calorie-intake/)
+- [7 Negative Effects of Weight Loss on Your Mood While Dieting and How to Fix It](https://weightloss.allwomenstalk.com/negative-effects-of-weight-loss-on-your-mood-while-dieting-and-how-to-fix-it/)
+- [7 Effects of Magnesium on Your Weight to Consider Today](https://health.allwomenstalk.com/effects-of-magnesium-on-your-weight-to-consider-today/)
+- [7 Ways Your Hormones Affect Your Eating](https://sleep.allwomenstalk.com/ways-your-hormones-affect-your-eating/)
+- [7 Weigh Loss Myths You Should Stop Believing](https://weightloss.allwomenstalk.com/weigh-loss-myths-you-should-stop-believing/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [7 Tips on Preventing Childhood Obesity.](https://health.allwomenstalk.com/7-tips-on-preventing-childhood-obesity/)
 
 ## Site Information
 

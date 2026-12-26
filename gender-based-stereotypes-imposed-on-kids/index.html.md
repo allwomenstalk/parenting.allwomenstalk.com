@@ -1,12 +1,12 @@
 ---
-title: "10 Gender Based Stereotypes Imposed on Kids ..."
-description: "Women Stay Home While Men Work; All Men Love Sports; Color Coding; Men Are the Boss; Men Think about Sex All Day (and Women Don’t)"
+title: "10 Gender Based Stereotypes Imposed on Kids"
+description: "There are many gender based stereotypes that come into play in our society today."
 url: "https://parenting.allwomenstalk.com/gender-based-stereotypes-imposed-on-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 10 Gender Based Stereotypes Imposed on Kids ...
+# 10 Gender Based Stereotypes Imposed on Kids
 
 There are many gender based stereotypes that come into play in our society today. Some of them start at birth, but all of them are thrust upon our kids from a very young age. Not all of them are blatantly bad, but they all greatly influence the roles our kids feel they need to play as they get older. These 10 gender based stereotypes are just the tip of the iceberg, there are many more. Now I’m not saying that every parent, teacher or guardian does these things, I’m just saying they are far more common today than they should be and perhaps we should pay a little more attention to how we influence our kids.
 
@@ -75,17 +75,17 @@ I’m not saying don’t dress your little girls in pink and let them play with 
 ## Related Posts
 
 - [how involved](https://parenting.allwomenstalk.com/ways-to-be-involved-in-your-childs-life/)
-- [send a ball](https://parenting.allwomenstalk.com/things-to-mail-to-kids/)
-- [i love being an only child](https://parenting.allwomenstalk.com/amazing-things-about-being-and-having-an-only-child/)
 - [how to teach your child to swim yourself](https://parenting.allwomenstalk.com/tips-for-teaching-your-child-how-to-swim/)
-- [child wants to be vegetarian](https://parenting.allwomenstalk.com/ways-to-cope-with-a-vegetarian-child/)
 - [artificial consequences definition](https://parenting.allwomenstalk.com/techniques-to-teach-your-child-to-behave-acceptably/)
-- [therapy metaphors](https://health.allwomenstalk.com/short-therapeutic-metaphors-for-the-child-within/)
 - [moms favorite things](https://parenting.allwomenstalk.com/of-my-favorite-things-about-being-a-parent/)
-- [what to do when your child is bullying others](https://parenting.allwomenstalk.com/tips-for-when-your-child-is-bullying-other-kids-at-school/)
 - [high energy games for kids](https://parenting.allwomenstalk.com/fun-activities-for-high-energy-kids-that-will-keep-them-healthy-and-calm/)
-- [Top 10 Things Children May Not like ...](https://parenting.allwomenstalk.com/top-10-things-children-may-not-like/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [send a ball](https://parenting.allwomenstalk.com/things-to-mail-to-kids/)
+- [child wants to be vegetarian](https://parenting.allwomenstalk.com/ways-to-cope-with-a-vegetarian-child/)
+- [what to do when your child is bullying others](https://parenting.allwomenstalk.com/tips-for-when-your-child-is-bullying-other-kids-at-school/)
+- [therapy metaphors](https://health.allwomenstalk.com/short-therapeutic-metaphors-for-the-child-within/)
+- [i love being an only child](https://parenting.allwomenstalk.com/amazing-things-about-being-and-having-an-only-child/)
+- [Top 10 Things Children May Not like](https://parenting.allwomenstalk.com/top-10-things-children-may-not-like/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
 
 ## Site Information
 

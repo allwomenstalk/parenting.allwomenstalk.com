@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Show Your Kids Some Love This Week ..."
-description: "Monday; Tuesday; Wednesday; Thursday; Friday"
+title: "7 Ways to Show Your Kids Some Love This Week"
+description: "Finding ways to show your kids love should be at the top of every mother’s priority list!"
 url: "https://parenting.allwomenstalk.com/ways-to-show-your-kids-some-love-this-week/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Show Your Kids Some Love This Week ...
+# 7 Ways to Show Your Kids Some Love This Week
 
 Finding ways to show your kids love should be at the top of every mother’s priority list! Kids need to know that they are loved and accepted, and who better to show them than their own mother? Of course the little things you do for your child every day prove your love to him or her, but how about making it a point to do some extra special things this week to make your child feel as special as they are! Here are 7 ways to show your kids love this week, one for each day of the week!
 
@@ -42,18 +42,18 @@ No one can ever take the place of a mother, and that’s why it’s so important
 
 ## Related Posts
 
-- [8 Tips to Help Your Teen Cope with Peer Pressure ....](https://parenting.allwomenstalk.com/tips-to-help-your-teen-cope-with-peer-pressure/)
-- [8 Tips on How to Teach Your Kids about Money ...](https://money.allwomenstalk.com/tips-on-how-to-teach-your-kids-about-money/)
-- [7 Cute Kid's Birthday Themes That They Will Love ....](https://parenting.allwomenstalk.com/cute-kids-birthday-themes-that-they-will-love/)
-- [7 Causes of Tension in Children That You Should Kn...](https://parenting.allwomenstalk.com/causes-of-tension-in-children-that-you-should-know-about/)
-- [7 Reasons Why It's Important for Kids to Read ...](https://lifestyle.allwomenstalk.com/reasons-why-its-important-for-kids-to-read/)
-- [10 Simple Ways to Have Lots of Fun with Your Kids ...](https://parenting.allwomenstalk.com/simple-ways-to-have-lots-of-fun-with-your-kids/)
+- [10 Simple Ways to Have Lots of Fun with Your Kids](https://parenting.allwomenstalk.com/simple-ways-to-have-lots-of-fun-with-your-kids/)
+- [7 Reasons Why It's Important for Kids to Read](https://lifestyle.allwomenstalk.com/reasons-why-its-important-for-kids-to-read/)
+- [8 Tips on How to Teach Your Kids about Money](https://money.allwomenstalk.com/tips-on-how-to-teach-your-kids-about-money/)
+- [8 Tips to Help Your Teen Cope with Peer Pressure](https://parenting.allwomenstalk.com/tips-to-help-your-teen-cope-with-peer-pressure/)
+- [7 Races for Kids](https://running.allwomenstalk.com/races-for-kids/)
 - [free youth running program](https://running.allwomenstalk.com/great-running-programs-for-kids/)
-- [7 Ways to Get the Most out of the Beach with the K...](https://parenting.allwomenstalk.com/ways-to-get-the-most-out-of-the-beach-with-the-kids/)
-- [8 Important Ways to Childproof Your Home Today ...](https://parenting.allwomenstalk.com/ways-to-childproof-your-home/)
-- [7 Races for Kids ...](https://running.allwomenstalk.com/races-for-kids/)
-- [7 Ways to Make Your Little One Smile ...](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
-- [7 Ways You Can Encourage Kids to Give ...](https://parenting.allwomenstalk.com/7-ways-you-can-encourage-kids-to-give/)
+- [7 Ways to Get the Most out of the Beach with the Kids](https://parenting.allwomenstalk.com/ways-to-get-the-most-out-of-the-beach-with-the-kids/)
+- [8 Important Ways to Childproof Your Home Today](https://parenting.allwomenstalk.com/ways-to-childproof-your-home/)
+- [7 Causes of Tension in Children That You Should Know about](https://parenting.allwomenstalk.com/causes-of-tension-in-children-that-you-should-know-about/)
+- [7 Cute Kid's Birthday Themes That They Will Love](https://parenting.allwomenstalk.com/cute-kids-birthday-themes-that-they-will-love/)
+- [7 Ways to Make Your Little One Smile](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
+- [7 Ways You Can Encourage Kids to Give](https://parenting.allwomenstalk.com/7-ways-you-can-encourage-kids-to-give/)
 
 ## Site Information
 

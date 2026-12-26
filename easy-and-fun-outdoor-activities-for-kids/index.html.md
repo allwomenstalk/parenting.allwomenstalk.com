@@ -1,12 +1,12 @@
 ---
-title: "7 Easy and Fun Outdoor Activities for Kids ..."
-description: "Toss a Ball; Frisbee; Do Some Gardening; Scavenger Hunt; Sandbox Fun"
+title: "7 Easy and Fun Outdoor Activities for Kids"
+description: "After a long, cold winter, I am sure that you and your children are just itching to get outside and start enjoying some outdoor activities for kids."
 url: "https://parenting.allwomenstalk.com/easy-and-fun-outdoor-activities-for-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Easy and Fun Outdoor Activities for Kids ...
+# 7 Easy and Fun Outdoor Activities for Kids
 
 After a long, cold winter, I am sure that you and your children are just itching to get outside and start enjoying some outdoor activities for kids. I know that my son and I are. In fact, he asked if he could go out and play yesterday (still a bit too cold). A lot of parents think that they have to spend a ton of money in order to keep their kids entertained, but that couldn’t be further from the truth. Put away the technology and all of those expensive toys and get back to basics by enjoying these outdoor activities for kids.
 
@@ -42,18 +42,18 @@ Looking forward to spending some time outside with your kids enjoying the warm w
 
 ## Related Posts
 
-- [7 Fun and Free Activities to do with Kids ...](https://parenting.allwomenstalk.com/fun-and-free-activities-to-do-with-kids/)
-- [7 Summer Party Activity Ideas That You Will Love ....](https://lifestyle.allwomenstalk.com/summer-party-activity-ideas/)
-- [7 Ideas for Picnics ...](https://lifestyle.allwomenstalk.com/ideas-for-picnics/)
-- [10 Awesome Ways to Celebrate Easter with the Kids ...](https://parenting.allwomenstalk.com/ways-to-celebrate-easter-with-the-kids/)
-- [8 Family Activities for Earth Day ...](https://lifestyle.allwomenstalk.com/family-activities-for-earth-day/)
-- [7 Fab Spring Date Ideas to Try ...](https://love.allwomenstalk.com/fab-spring-date-ideas-to-try/)
-- [7 Must-have Board Games to Make Game Night a Hit ....](https://lifestyle.allwomenstalk.com/must-have-board-games-to-make-game-night-a-hit/)
-- [7 Free Things to do in New York City ...](https://travel.allwomenstalk.com/free-things-to-do-in-new-york-city/)
-- [9 Things to do in Branson ...](https://travel.allwomenstalk.com/things-to-do-in-branson/)
-- [7 Amazing Ways to Have a Healthy Movie Night ...](https://movies.allwomenstalk.com/amazing-ways-to-have-a-healthy-movie-night/)
-- [5 Fun Garden Activities for Kids ...](https://gardening.allwomenstalk.com/5-fun-garden-activities-for-kids/)
-- [8 Fun Things to do with Your Kids ...](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
+- [9 Things to do in Branson](https://travel.allwomenstalk.com/things-to-do-in-branson/)
+- [7 Fab Spring Date Ideas to Try](https://love.allwomenstalk.com/fab-spring-date-ideas-to-try/)
+- [10 Awesome Ways to Celebrate Easter with the Kids](https://parenting.allwomenstalk.com/ways-to-celebrate-easter-with-the-kids/)
+- [7 Ideas for Picnics](https://lifestyle.allwomenstalk.com/ideas-for-picnics/)
+- [8 Family Activities for Earth Day](https://lifestyle.allwomenstalk.com/family-activities-for-earth-day/)
+- [7 Summer Party Activity Ideas That You Will Love](https://lifestyle.allwomenstalk.com/summer-party-activity-ideas/)
+- [7 Must-have Board Games to Make Game Night a Hit](https://lifestyle.allwomenstalk.com/must-have-board-games-to-make-game-night-a-hit/)
+- [7 Amazing Ways to Have a Healthy Movie Night](https://movies.allwomenstalk.com/amazing-ways-to-have-a-healthy-movie-night/)
+- [7 Fun and Free Activities to do with Kids](https://parenting.allwomenstalk.com/fun-and-free-activities-to-do-with-kids/)
+- [7 Free Things to do in New York City](https://travel.allwomenstalk.com/free-things-to-do-in-new-york-city/)
+- [5 Fun Garden Activities for Kids](https://gardening.allwomenstalk.com/5-fun-garden-activities-for-kids/)
+- [8 Fun Things to do with Your Kids](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Magical Things to do with the Kids on Christmas Eve ..."
-description: "Leave a Santa Key; Feed the Reindeer; Read the \"night before Christmas\"; Bake Cookies; Look at the Lights"
+title: "Magical Things to do with the Kids on Christmas Eve"
+description: "Christmas Eve is a magical time for kids and it can be just as wonderful for parents as you watch your children experience it."
 url: "https://parenting.allwomenstalk.com/magical-things-to-do-with-the-kids-on-christmas-eve/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-24"
 ---
 
-# Magical Things to do with the Kids on Christmas Eve ...
+# Magical Things to do with the Kids on Christmas Eve
 
 Christmas Eve is a magical time for kids and it can be just as wonderful for parents as you watch your children experience it. Looking for something memorable to do this year on Christmas Eve? There are lots of fun ideas that will give you and your little ones something to remember. Try one or more of these fun activities and your kids will be talking about it for the rest of their lives.
 
@@ -115,18 +115,18 @@ What's your Christmas Eve tradition?
 
 ## Related Posts
 
-- [playing in snow gif](https://lifestyle.allwomenstalk.com/ideas-for-having-a-fun-snow-day/)
 - [snowed in date ideas](https://love.allwomenstalk.com/fun-date-ideas-for-snow-days/)
-- [ideas for gatsby themed party](https://diy.allwomenstalk.com/diy-ideas-to-help-you-throw-a-great-gatsby-themed-party/)
-- [favorite holidays](https://lifestyle.allwomenstalk.com/infographics-thatll-teach-you-about-your-favorite-holidays/)
-- [party card tricks](https://lifestyle.allwomenstalk.com/simple-card-tricks-you-can-perform-to-impress-at-parties/)
-- [things to do before your birthday](https://lifestyle.allwomenstalk.com/things-to-do-before-your-21st-birthday/)
-- [spring staycation ideas](https://lifestyle.allwomenstalk.com/what-to-do-if-spring-break-will-be-a-staycation/)
 - [funny charades ideas](https://funny.allwomenstalk.com/funny-ideas-for-charades-to-act-out-at-your-next-party/)
 - [boston to honalulu](https://parenting.allwomenstalk.com/places-you-must-visit-with-your-kids/)
+- [party card tricks](https://lifestyle.allwomenstalk.com/simple-card-tricks-you-can-perform-to-impress-at-parties/)
+- [things to do before your birthday](https://lifestyle.allwomenstalk.com/things-to-do-before-your-21st-birthday/)
+- [playing in snow gif](https://lifestyle.allwomenstalk.com/ideas-for-having-a-fun-snow-day/)
+- [ideas for gatsby themed party](https://diy.allwomenstalk.com/diy-ideas-to-help-you-throw-a-great-gatsby-themed-party/)
 - [bucket list to do with your boyfriend](https://love.allwomenstalk.com/flirty-things-to-put-on-your-bucket-list/)
-- [7 Fun Ways to Keep the Kids Entertained on a Holid...](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
-- [8 Fun Things to do in the Snow with Kids ...](https://parenting.allwomenstalk.com/fun-things-to-do-in-the-snow-with-kids/)
+- [favorite holidays](https://lifestyle.allwomenstalk.com/infographics-thatll-teach-you-about-your-favorite-holidays/)
+- [spring staycation ideas](https://lifestyle.allwomenstalk.com/what-to-do-if-spring-break-will-be-a-staycation/)
+- [7 Fun Ways to Keep the Kids Entertained on a Holiday](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
+- [8 Fun Things to do in the Snow with Kids](https://parenting.allwomenstalk.com/fun-things-to-do-in-the-snow-with-kids/)
 
 ## Site Information
 

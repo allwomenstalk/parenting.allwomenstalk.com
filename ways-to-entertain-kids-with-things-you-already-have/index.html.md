@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Entertain Kids with Things You Already Have ..."
-description: "Give Them a Box; Pull out the Recycle Bin; Hand over a Stack of Blankets; Give Them Some Fabric Scraps; Fill up the Bathtub"
+title: "7 Ways to Entertain Kids with Things You Already Have"
+description: "With three children at home, I’m always looking for new ways to entertain kids."
 url: "https://parenting.allwomenstalk.com/ways-to-entertain-kids-with-things-you-already-have/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Entertain Kids with Things You Already Have ...
+# 7 Ways to Entertain Kids with Things You Already Have
 
 With three children at home, I’m always looking for new ways to entertain kids. I’ve learned over the years that they are much happier with some novel piece of trash you were all set to throw out than they ever are with the latest expensive toy on the store shelves. So, if you’re like me and want to make the kids happy, but don’t have tons of money to spend, post this list where you can see it. Check out these ways to entertain kids with stuff you have lying around and you’ll all be happy.
 
@@ -43,17 +43,17 @@ How do you entertain the kids without having to spend money? Which of these idea
 ## Related Posts
 
 - [your modern family](https://parenting.allwomenstalk.com/ways-to-make-the-best-of-a-real-life-modern-family/)
-- [7 Ways to Make Your Child More Independent ...](https://parenting.allwomenstalk.com/ways-to-make-your-child-more-independent/)
-- [7 Important Things to Learn from Toddlers ...](https://parenting.allwomenstalk.com/important-things-to-learn-from-toddlers/)
+- [7 Important Things to Learn from Toddlers](https://parenting.allwomenstalk.com/important-things-to-learn-from-toddlers/)
 - [loreal color riche stylo timeless spark](https://parenting.allwomenstalk.com/easy-ways-to-show-your-kids-you-love-them/)
-- [7 Things to do after Reacting Badly to Something Y...](https://parenting.allwomenstalk.com/things-to-do-after-reacting-badly-to-something-your-child-did/)
-- [9 Tips on How to Inspire Creativity in Your Kids ....](https://parenting.allwomenstalk.com/tips-on-how-to-inspire-creativity-in-your-kids/)
-- [7 Reasons Manners Are Important in Children ...](https://parenting.allwomenstalk.com/reasons-manners-are-important-in-children/)
-- [7 Ways to Make Time-outs Work with Your Children ....](https://parenting.allwomenstalk.com/ways-to-make-time-outs-work-with-your-children/)
-- [7 Things to Think about before Discussing Kids ...](https://parenting.allwomenstalk.com/things-to-think-about-before-discussing-kids/)
-- [7 Tips for Dealing with Your Child's Motion Sickne...](https://parenting.allwomenstalk.com/tips-for-dealing-with-your-childs-motion-sickness/)
-- [7 Ways to Involve Your Kids with Everything ...](https://parenting.allwomenstalk.com/7-ways-to-involve-your-kids-with-everything/)
-- [7 Fun Ways to Keep the Kids Entertained on a Holid...](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
+- [7 Things to do after Reacting Badly to Something Your Child Did](https://parenting.allwomenstalk.com/things-to-do-after-reacting-badly-to-something-your-child-did/)
+- [7 Reasons Manners Are Important in Children](https://parenting.allwomenstalk.com/reasons-manners-are-important-in-children/)
+- [7 Things to Think about before Discussing Kids](https://parenting.allwomenstalk.com/things-to-think-about-before-discussing-kids/)
+- [7 Ways to Make Time-outs Work with Your Children](https://parenting.allwomenstalk.com/ways-to-make-time-outs-work-with-your-children/)
+- [7 Ways to Make Your Child More Independent](https://parenting.allwomenstalk.com/ways-to-make-your-child-more-independent/)
+- [9 Tips on How to Inspire Creativity in Your Kids](https://parenting.allwomenstalk.com/tips-on-how-to-inspire-creativity-in-your-kids/)
+- [7 Tips for Dealing with Your Child's Motion Sickness](https://parenting.allwomenstalk.com/tips-for-dealing-with-your-childs-motion-sickness/)
+- [7 Ways to Involve Your Kids with Everything](https://parenting.allwomenstalk.com/7-ways-to-involve-your-kids-with-everything/)
+- [7 Fun Ways to Keep the Kids Entertained on a Holiday](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
 
 ## Site Information
 

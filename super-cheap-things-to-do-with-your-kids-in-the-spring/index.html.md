@@ -1,12 +1,12 @@
 ---
-title: "7 Super Cheap Things to do with Your Kids in the Spring ..."
-description: "Study Nature; Hang out by the Water; Have a Picnic; Bird Watch; Grow Something"
+title: "7 Super Cheap Things to do with Your Kids in the Spring"
+description: "Now that the weather is getting warm, finding things to do with your kids in the spring will keep you all entertained and get you out of the house."
 url: "https://parenting.allwomenstalk.com/super-cheap-things-to-do-with-your-kids-in-the-spring/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Super Cheap Things to do with Your Kids in the Spring ...
+# 7 Super Cheap Things to do with Your Kids in the Spring
 
 Now that the weather is getting warm, finding things to do with your kids in the spring will keep you all entertained and get you out of the house. Spring is one of my favorite times of year because the cold takes a vacation, the leaves come out and the air smells good. Kids love spring because they can put on a pair of shorts and play outside. Combine both loves and try out some of these things to do with your kids in the spring.
 
@@ -42,18 +42,18 @@ What’s your favorite spring activity for the kids? Please share because I’m 
 
 ## Related Posts
 
-- [7 Activities to do with Your Kids on Weekends ...](https://parenting.allwomenstalk.com/activities-to-do-with-your-kids-on-weekends/)
-- [7 Summer Activities for Kids That Will Keep Boredo...](https://parenting.allwomenstalk.com/summer-activities-for-kids-that-will-keep-boredom-at-bay/)
-- [7 Essential Things to do in Cape Cod ...](https://travel.allwomenstalk.com/essential-things-to-do-in-cape-cod/)
 - [cheap fun things to do in philly](https://travel.allwomenstalk.com/fun-things-to-do-in-philadelphia/)
-- [7 Unique Ways to Celebrate Your Birthday ...](https://lifestyle.allwomenstalk.com/unique-ways-to-celebrate-your-birthday/)
-- [what to do with a windfall](https://money.allwomenstalk.com/practical-things-to-do-with-a-windfall/)
-- [7 Ways to Entertain Yourself if You're Stuck on Be...](https://health.allwomenstalk.com/ways-to-entertain-yourself-if-youre-stuck-on-bed-rest/)
-- [7 Unusual Holidays to Celebrate in June ...](https://lifestyle.allwomenstalk.com/unusual-holidays-to-celebrate-in-june/)
+- [7 Unique Ways to Celebrate Your Birthday](https://lifestyle.allwomenstalk.com/unique-ways-to-celebrate-your-birthday/)
+- [7 Unusual Holidays to Celebrate in June](https://lifestyle.allwomenstalk.com/unusual-holidays-to-celebrate-in-june/)
 - [fun things to do when retired](https://parenting.allwomenstalk.com/fun-ways-to-spend-time-with-your-retired-parent/)
-- [7 Kid-Friendly Water Activities to Try This Year ....](https://parenting.allwomenstalk.com/kid-friendly-water-activities-to-try-this-year/)
-- [7 Free Days out with the Kids ...](https://parenting.allwomenstalk.com/free-days-out-with-the-kids/)
-- [8 Fun Things to do with Your Kids ...](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
+- [7 Summer Activities for Kids That Will Keep Boredom at Bay](https://parenting.allwomenstalk.com/summer-activities-for-kids-that-will-keep-boredom-at-bay/)
+- [7 Kid-Friendly Water Activities to Try This Year](https://parenting.allwomenstalk.com/kid-friendly-water-activities-to-try-this-year/)
+- [what to do with a windfall](https://money.allwomenstalk.com/practical-things-to-do-with-a-windfall/)
+- [7 Activities to do with Your Kids on Weekends](https://parenting.allwomenstalk.com/activities-to-do-with-your-kids-on-weekends/)
+- [7 Ways to Entertain Yourself if You're Stuck on Bed-rest](https://health.allwomenstalk.com/ways-to-entertain-yourself-if-youre-stuck-on-bed-rest/)
+- [7 Essential Things to do in Cape Cod](https://travel.allwomenstalk.com/essential-things-to-do-in-cape-cod/)
+- [7 Free Days out with the Kids](https://parenting.allwomenstalk.com/free-days-out-with-the-kids/)
+- [8 Fun Things to do with Your Kids](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
 
 ## Site Information
 

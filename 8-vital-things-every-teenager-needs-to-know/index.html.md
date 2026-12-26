@@ -1,12 +1,12 @@
 ---
-title: "8 Vital Things Every Teenager Needs to Know ..."
-description: "How to Clean; How to Change a Tire; How to do Laundry; How to Prioritize; How to Cope"
+title: "8 Vital Things Every Teenager Needs to Know"
+description: "When I think back to my teenage years now, I'm amazed at how ignorant I was."
 url: "https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 8 Vital Things Every Teenager Needs to Know ...
+# 8 Vital Things Every Teenager Needs to Know
 
 When I think back to my teenage years now, I'm amazed at how ignorant I was. My parents tried over and over again to teach me the lessons every [teenager](https://parenting.allwomenstalk.com/teenage-phases-your-daughter-may-go-through/) needs to know, but I refused, persisting in thinking that I knew best and would be much more extraordinary than any of the adults in my life. Said adults called me “precocious” a lot, but I'm of the Stephanie Klein philosophy – I was really just a typical teenage brat who was sure she knew everything already. I now realize that there are many vital things every teenager needs to know, some big, some small, but all important.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [travelstar](https://www.flickr.com/photos/10159709@N07/256678
 
 ## Related Posts
 
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [8 Questions I'd like to Ask God ...](https://paranormal.allwomenstalk.com/8-questions-id-like-to-ask-god/)
-- [7 Things I've Learned from the Jersey Shore ...](https://movies.allwomenstalk.com/things-ive-learned-from-the-jersey-shore/)
-- [apostrophe after z for possessive](https://lifestyle.allwomenstalk.com/dos-and-donts-of-life/)
-- [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
-- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
-- [8 Things I've Learned from Gossip Girl ...](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
-- [8 Things I've Learned from Grey's Anatomy ...](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
-- [8 Small Things to Give up in Order to Beat the Cri...](https://money.allwomenstalk.com/small-things-to-give-up-in-order-to-beat-the-crisis/)
+- [8 Questions I'd like to Ask God](https://paranormal.allwomenstalk.com/8-questions-id-like-to-ask-god/)
+- [8 Small Things to Give up in Order to Beat the Crisis](https://money.allwomenstalk.com/small-things-to-give-up-in-order-to-beat-the-crisis/)
+- [8 Things I've Learned from Grey's Anatomy](https://movies.allwomenstalk.com/things-ive-learned-from-greys-anatomy/)
+- [8 Things I've Learned from Gossip Girl](https://movies.allwomenstalk.com/things-ive-learned-from-gossip-girl/)
+- [7 Things I've Learned from the Jersey Shore](https://movies.allwomenstalk.com/things-ive-learned-from-the-jersey-shore/)
 - [makeup questions and answers](https://makeup.allwomenstalk.com/7-questions-about-foundations/)
-- [8 Things Teenage Boys like to do ...](https://parenting.allwomenstalk.com/8-things-teenage-boys-like-to-do/)
-- [8 Things You Need to Know about Your Teen ...](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
+- [apostrophe after z for possessive](https://lifestyle.allwomenstalk.com/dos-and-donts-of-life/)
+- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
+- [8 Things Teenage Boys like to do](https://parenting.allwomenstalk.com/8-things-teenage-boys-like-to-do/)
+- [8 Things You Need to Know about Your Teen](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
 
 ## Site Information
 

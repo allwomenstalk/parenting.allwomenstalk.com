@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Entertain Kids While Thanksgiving Cooks ..."
-description: "Colorful Tablecloth; Set out a Craft; Let Them Help; Screen a Favorite Movie; Put out Board Games"
+title: "7 Ways to Entertain Kids While Thanksgiving Cooks"
+description: "If you need some ways to entertain kids this year while Thanksgiving dinner is cooking, you are in the right place."
 url: "https://parenting.allwomenstalk.com/ways-to-entertain-kids-while-thanksgiving-cooks/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-11-09"
 ---
 
-# 7 Ways to Entertain Kids While Thanksgiving Cooks ...
+# 7 Ways to Entertain Kids While Thanksgiving Cooks
 
 If you need some ways to entertain kids this year while Thanksgiving dinner is cooking, you are in the right place. I have three kids of my own and a ton of nieces, nephews and cousins that run through the house causing havoc wherever they go. Keeping kids busy helps prevent disaster and keeps you sane while you cook. So, without further ado, here are some fun and easy ways to entertain kids so that you can prepare the meal and the kids can have some fun at the same time.
 
@@ -42,18 +42,18 @@ How do you keep your kids entertained while the food cooks? I love all of these 
 
 ## Related Posts
 
-- [7 Ways to Celebrate the Holidays with Presence Not...](https://inspiration.allwomenstalk.com/ways-to-celebrate-the-holidays-with-presence-not-presents/)
-- [7 Things to do in the Shower Other than Just Wash ...](https://beauty.allwomenstalk.com/things-to-do-in-the-shower-other-than-just-wash/)
-- [things to do during winter break college students](https://lifestyle.allwomenstalk.com/fun-ideas-for-students-stuck-on-campus-during-winter-break/)
-- [Try This if You Need to Get into the Holiday Spiri...](https://inspiration.allwomenstalk.com/ways-to-get-into-the-holiday-spirit-quickly/)
-- [7 Ways to Celebrate New Year with the Kids ...](https://parenting.allwomenstalk.com/ways-to-celebrate-new-year-with-the-kids/)
+- [7 Things to do in the Shower Other than Just Wash](https://beauty.allwomenstalk.com/things-to-do-in-the-shower-other-than-just-wash/)
 - [best infographics ever](https://lifestyle.allwomenstalk.com/best-party-infographics-for-the-best-party-ever/)
+- [7 Christmassy Things to do This December](https://lifestyle.allwomenstalk.com/christmassy-things-to-do-this-december/)
+- [things to do during winter break college students](https://lifestyle.allwomenstalk.com/fun-ideas-for-students-stuck-on-campus-during-winter-break/)
+- [Try This if You Need to Get into the Holiday Spirit Quickly](https://inspiration.allwomenstalk.com/ways-to-get-into-the-holiday-spirit-quickly/)
+- [7 Ways to Celebrate New Year with the Kids](https://parenting.allwomenstalk.com/ways-to-celebrate-new-year-with-the-kids/)
 - [what things to do on christmas eve](https://lifestyle.allwomenstalk.com/simple-cozy-things-to-do-on-christmas-eve/)
-- [7 Themes for the Best Birthday Ever ...](https://lifestyle.allwomenstalk.com/themes-for-the-best-birthday-ever/)
-- [7 Fun Winter Break Adventures for You and Your BFF...](https://teen.allwomenstalk.com/fun-winter-break-adventures-for-you-and-your-bff/)
-- [7 Christmassy Things to do This December ...](https://lifestyle.allwomenstalk.com/christmassy-things-to-do-this-december/)
-- [7 Ideas to Keep Kids Occupied during Summer Break ...](https://parenting.allwomenstalk.com/7-ideas-to-keep-kids-occupied-during-summer-break/)
-- [7 Fun Ways to Keep the Kids Entertained on a Holid...](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
+- [7 Ways to Celebrate the Holidays with Presence Not Presents](https://inspiration.allwomenstalk.com/ways-to-celebrate-the-holidays-with-presence-not-presents/)
+- [7 Fun Winter Break Adventures for You and Your BFF](https://teen.allwomenstalk.com/fun-winter-break-adventures-for-you-and-your-bff/)
+- [7 Themes for the Best Birthday Ever](https://lifestyle.allwomenstalk.com/themes-for-the-best-birthday-ever/)
+- [7 Ideas to Keep Kids Occupied during Summer Break](https://parenting.allwomenstalk.com/7-ideas-to-keep-kids-occupied-during-summer-break/)
+- [7 Fun Ways to Keep the Kids Entertained on a Holiday](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
 
 ## Site Information
 

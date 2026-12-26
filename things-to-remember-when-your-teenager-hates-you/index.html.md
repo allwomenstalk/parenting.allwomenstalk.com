@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Remember when Your Teenager Hates You ..."
-description: "You Are Doing Your Job; They Are Just Angry; They do Love You; You Are Their Safe Place; Keep the Communication Lines Open"
+title: "7 Things to Remember when Your Teenager Hates You"
+description: "There are going to be times in every parent’s life when your teenager hates you."
 url: "https://parenting.allwomenstalk.com/things-to-remember-when-your-teenager-hates-you/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Things to Remember when Your Teenager Hates You ...
+# 7 Things to Remember when Your Teenager Hates You
 
 There are going to be times in every parent’s life when your [teenager](https://parenting.allwomenstalk.com/teenage-phases-your-daughter-may-go-through/) hates you. You can take it to the bank that this can and will happen, probably on a regular basis. How do I know this? I am the parent of a teenager and a pre-teenager that practice this skill with ease. It can be difficult to cope when your teenager hates you, but the following list of things to remember when you are in this situation should make it easier to deal with.
 
@@ -42,18 +42,18 @@ How do you handle the times when it seems your teenager hates you? Do you allow 
 
 ## Related Posts
 
-- [arguing with family](https://lifestyle.allwomenstalk.com/ways-to-deal-with-family-arguments-and-keep-the-peace/)
-- [what does keep you in the loop mean](https://lifestyle.allwomenstalk.com/ways-to-handle-being-out-of-the-loop/)
-- [advice your friend](https://lifestyle.allwomenstalk.com/ways-to-give-better-advice-to-your-friends/)
-- [companion vs friend](https://lifestyle.allwomenstalk.com/useful-tips-when-distancing-yourself-from-a-toxic-friend/)
 - [breaking up with friends](https://love.allwomenstalk.com/ways-to-break-up-with-a-friend/)
 - [how to deal with paranoia in a relationship](https://love.allwomenstalk.com/helpful-tips-for-handling-a-paranoid-partner/)
-- [how to influence a person](https://lifestyle.allwomenstalk.com/ways-to-influence-people/)
-- [how to deal with someone who always criticizes you](https://food.allwomenstalk.com/effective-ways-to-handle-someone-who-criticizes-the-way-you-eat/)
 - [how to recover from a bad first date](https://love.allwomenstalk.com/ways-to-deal-with-a-bad-first-date/)
+- [how to influence a person](https://lifestyle.allwomenstalk.com/ways-to-influence-people/)
+- [what does keep you in the loop mean](https://lifestyle.allwomenstalk.com/ways-to-handle-being-out-of-the-loop/)
+- [arguing with family](https://lifestyle.allwomenstalk.com/ways-to-deal-with-family-arguments-and-keep-the-peace/)
 - [is being nosey a disorder](https://lifestyle.allwomenstalk.com/splendid-ways-to-deal-with-nosy-friends/)
-- [7 Tips on Dealing with Teens …](https://allwomenstalk.com/7-tips-on-dealing-with-teens/)
-- [9 Things to Think about if Your Family Hates Your ...](https://love.allwomenstalk.com/things-to-think-about-if-your-family-hates-your-spouse/)
+- [how to deal with someone who always criticizes you](https://food.allwomenstalk.com/effective-ways-to-handle-someone-who-criticizes-the-way-you-eat/)
+- [companion vs friend](https://lifestyle.allwomenstalk.com/useful-tips-when-distancing-yourself-from-a-toxic-friend/)
+- [advice your friend](https://lifestyle.allwomenstalk.com/ways-to-give-better-advice-to-your-friends/)
+- [7 Tips on Dealing with Teens](https://allwomenstalk.com/7-tips-on-dealing-with-teens/)
+- [9 Things to Think about if Your Family Hates Your Spouse](https://love.allwomenstalk.com/things-to-think-about-if-your-family-hates-your-spouse/)
 
 ## Site Information
 

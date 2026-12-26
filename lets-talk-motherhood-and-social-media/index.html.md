@@ -1,12 +1,12 @@
 ---
-title: "Let's Talk Motherhood and Social Media ..."
-description: "Motherhood is a shock in many ways. People can tell you about being up all night, breastfeeding, and the constant housework that a baby brings into your life…"
+title: "Let's Talk Motherhood and Social Media"
+description: "Motherhood is a shock in many ways."
 url: "https://parenting.allwomenstalk.com/lets-talk-motherhood-and-social-media/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-31"
 ---
 
-# Let's Talk Motherhood and Social Media ...
+# Let's Talk Motherhood and Social Media
 
 Motherhood is a shock in many ways. People can tell you about being up all night, breastfeeding, and the constant housework that a baby brings into your life, but it is not real until you actually experience it. Besides the physical demands of being a mother, having a newborn does something else to you, it can make you feel a little isolated socially.
 
@@ -18,19 +18,19 @@ Social media is a blessing and a curse. It is a source of entertainment and yet 
 
 ## Related Posts
 
-- [What Therapeutic Options Are Available to You when...](https://health.allwomenstalk.com/what-therapeutic-options-are-available-to-you-when-pregnant/)
-- [5 Tips Pregnant Women Should Follow during COVID-1...](https://health.allwomenstalk.com/tips-pregnant-women-should-follow-during-covid-19-pandemic/)
-- [Must-Have Products for First-Time Moms ...](https://parenting.allwomenstalk.com/must-have-products-for-first-time-moms/)
-- [Important Baby Safety Tips for Nap Time That All N...](https://allwomenstalk.com/baby-safety-tips-for-naps/)
-- [Breastfeeding Advice for Women Returning to Work ....](https://parenting.allwomenstalk.com/breastfeeding-advice-for-women-returning-to-work/)
-- [Simple Tips for Making Life Easier for Busy Moms ....](https://parenting.allwomenstalk.com/simple-tips-for-making-life-easier-for-busy-moms/)
-- [My Top 20 Baby Products Regrets: Lessons Learned i...](https://allwomenstalk.com/top-baby-products-regrets/)
-- [13 Things Moms Should Buy before Their Baby Comes ...](https://allwomenstalk.com/things-moms-should-buy-before-baby-comes/)
-- [Mindful Motherhood - 8 Wellness Approaches for New...](https://allwomenstalk.com/mindful-motherhood-wellness-approaches-new-moms/)
-- [A Day in the Life of a Quarantined Mom ...](https://parenting.allwomenstalk.com/a-day-in-the-life-of-a-quarantined-mom/)
+- [A Day in the Life of a Quarantined Mom](https://parenting.allwomenstalk.com/a-day-in-the-life-of-a-quarantined-mom/)
+- [Simple Tips for Making Life Easier for Busy Moms](https://parenting.allwomenstalk.com/simple-tips-for-making-life-easier-for-busy-moms/)
+- [Breastfeeding Advice for Women Returning to Work](https://parenting.allwomenstalk.com/breastfeeding-advice-for-women-returning-to-work/)
+- [Important Baby Safety Tips for Nap Time That All Nannies Need to Know](https://allwomenstalk.com/baby-safety-tips-for-naps/)
+- [Must-Have Products for First-Time Moms](https://parenting.allwomenstalk.com/must-have-products-for-first-time-moms/)
+- [5 Tips Pregnant Women Should Follow during COVID-19 Pandemic](https://health.allwomenstalk.com/tips-pregnant-women-should-follow-during-covid-19-pandemic/)
+- [What Therapeutic Options Are Available to You when Pregnant?](https://health.allwomenstalk.com/what-therapeutic-options-are-available-to-you-when-pregnant/)
+- [13 Things Moms Should Buy before Their Baby Comes into The World ](https://allwomenstalk.com/things-moms-should-buy-before-baby-comes/)
+- [My Top 20 Baby Products Regrets: Lessons Learned in Parenthood](https://allwomenstalk.com/top-baby-products-regrets/)
+- [Mindful Motherhood - 8 Wellness Approaches for New Moms](https://allwomenstalk.com/mindful-motherhood-wellness-approaches-new-moms/)
 - [Maria ShriverWhy I do What I do.  
 
-Every Now and ...](https://allwomenstalk.com/maria-shriverwhy-i-do-what-i-do-every-now-and/)
+Every Now and](https://allwomenstalk.com/maria-shriverwhy-i-do-what-i-do-every-now-and/)
 - [Parenting: Addressing Adults](https://allwomenstalk.com/parenting-addressing-adults/)
 
 ## Site Information

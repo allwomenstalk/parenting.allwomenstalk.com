@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on Improving Communication with Your Teenager ..."
-description: "The Problem is the Problem; Listen; Don’t Compare; Accept Them for Who They Are; Be Firm, but Fair"
+title: "7 Tips on Improving Communication with Your Teenager"
+description: "Of the many difficult challenges faced by parents, improving communication with your teenager may not top the list, but is still an important factor to…"
 url: "https://parenting.allwomenstalk.com/tips-on-improving-communication-with-your-teenager/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-01-12"
 ---
 
-# 7 Tips on Improving Communication with Your Teenager ...
+# 7 Tips on Improving Communication with Your Teenager
 
 Of the many difficult challenges faced by parents, improving communication with your teenager may not top the list, but is still an important factor to consider. Teenagers today are often expected to act like adults but are treated like children, leading to frustration and many unpleasant altercations with the adults around them. But of course, they aren’t quite adults yet and need your influence and input to guide them. From my experience working with teenagers, and a few bridges burnt myself, here are a few hopefully win-win tips I found that open the lines of communication; these are my best tips for improving communication with your teenager.
 
@@ -45,15 +45,15 @@ These tips may not be fool-proof, but I have had some experience with all of the
 - [nearest ballet classes](https://parenting.allwomenstalk.com/things-to-think-of-before-considering-ballet-classes-for-your-children/)
 - [seasonal holidays meaning](https://parenting.allwomenstalk.com/ways-your-kids-can-appreciate-the-true-meaning-of-the-holiday-season/)
 - [how to make christmas magical for 2 year old](https://parenting.allwomenstalk.com/ways-to-make-christmas-magical-for-your-kids/)
+- [protecting your child from cyberbullying](https://parenting.allwomenstalk.com/tips-on-how-to-protect-your-kids-from-cyberbullying/)
 - [how to build a child's self esteem](https://parenting.allwomenstalk.com/tips-on-how-to-help-build-your-childs-self-esteem/)
 - [how to improve creativity in kids](https://parenting.allwomenstalk.com/ways-to-increase-creativity-in-your-kids/)
 - [is it okay to be wrong](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-make-mistakes-as-a-parent/)
-- [protecting your child from cyberbullying](https://parenting.allwomenstalk.com/tips-on-how-to-protect-your-kids-from-cyberbullying/)
-- [websites like starfall](https://parenting.allwomenstalk.com/wonderful-learning-websites-for-kids/)
 - [scary signs around the world](https://parenting.allwomenstalk.com/scary-signs-that-your-child-is-a-bully/)
+- [websites like starfall](https://parenting.allwomenstalk.com/wonderful-learning-websites-for-kids/)
 - [is girl scouts good for my daughter](https://parenting.allwomenstalk.com/important-reasons-why-your-child-should-join-scouts/)
-- [7 Tips on Having a Good Relationship with Your Dau...](https://allwomenstalk.com/7-tips-on-having-a-good-relationship-with-your-daughter/)
-- [7 Tips on Spending Quality Time with Your Kid ...](https://allwomenstalk.com/7-tips-on-spending-quality-time-with-your-kid/)
+- [7 Tips on Having a Good Relationship with Your Daughter](https://allwomenstalk.com/7-tips-on-having-a-good-relationship-with-your-daughter/)
+- [7 Tips on Spending Quality Time with Your Kid](https://allwomenstalk.com/7-tips-on-spending-quality-time-with-your-kid/)
 
 ## Site Information
 

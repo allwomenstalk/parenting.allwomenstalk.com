@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Activities to do with Your Daughter ..."
-description: "Start a Sewing Project; Exercise Together; Go to the Movies; Cook Together; Go out to Dinner"
+title: "7 Fun Activities to do with Your Daughter"
+description: "Have you been looking for some activities to do with your daughter?"
 url: "https://parenting.allwomenstalk.com/fun-activities-to-do-with-your-daughter/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fun Activities to do with Your Daughter ...
+# 7 Fun Activities to do with Your Daughter
 
 Have you been looking for some activities to do with your daughter? My little girl will be 9 soon, so I love finding new activities that we can enjoy together. While the age of your daughter will determine whether or not some activities will work for you, many of them can altered for most age groups. Here are 7 fun activities to do with your daughter that you can enjoy too.
 
@@ -43,17 +43,17 @@ I love getting to share special time with my little girl. How about you? What ar
 ## Related Posts
 
 - [teenager job ideas](https://teen.allwomenstalk.com/great-job-ideas-for-teenagers-that-are-worth-taking-up/)
-- [how to celebrate st patrick's day](https://lifestyle.allwomenstalk.com/ways-to-celebrate-st-patricks-day-if-youre-under-21/)
 - [what to do when snowed in](https://lifestyle.allwomenstalk.com/fun-things-to-do-if-youre-snowed-in/)
 - [legal teenies](https://teen.allwomenstalk.com/legal-things-teens-can-do-for-fun/)
-- [year in new zealand](https://travel.allwomenstalk.com/ways-to-spend-a-year-in-new-zealand/)
-- [i'm not a sporty person](https://fitness.allwomenstalk.com/sports-to-try-even-if-youre-not-sporty/)
 - [spring vacation ideas for families](https://parenting.allwomenstalk.com/activities-or-mini-vacation-ideas-to-do-with-your-kids-on-spring-break/)
 - [be stuck in traffic](https://travel.allwomenstalk.com/things-to-do-while-stuck-in-traffic/)
 - [pi day poems](https://parenting.allwomenstalk.com/fun-ideas-for-celebrating-national-pi-day/)
+- [year in new zealand](https://travel.allwomenstalk.com/ways-to-spend-a-year-in-new-zealand/)
 - [scored it free stuff](https://money.allwomenstalk.com/awesome-ways-to-score-free-stuff/)
-- [8 Fun Things to do with Your Kids ...](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
-- [7 Fun Things to do with Your Sister ...](https://allwomenstalk.com/7-fun-things-to-do-with-your-sister/)
+- [i'm not a sporty person](https://fitness.allwomenstalk.com/sports-to-try-even-if-youre-not-sporty/)
+- [how to celebrate st patrick's day](https://lifestyle.allwomenstalk.com/ways-to-celebrate-st-patricks-day-if-youre-under-21/)
+- [8 Fun Things to do with Your Kids](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
+- [7 Fun Things to do with Your Sister](https://allwomenstalk.com/7-fun-things-to-do-with-your-sister/)
 
 ## Site Information
 

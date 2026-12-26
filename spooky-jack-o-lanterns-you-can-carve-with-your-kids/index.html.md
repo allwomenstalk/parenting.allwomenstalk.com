@@ -1,12 +1,12 @@
 ---
-title: "35 Spooky Jack-O-Lanterns You Can Carve with Your Kids ..."
-description: "White Pumpkins; Wine Bottle Jack-o-Lanterns; Mantel Decor; Favorite Character; Tiny Jack-o-lanterns"
+title: "35 Spooky Jack-O-Lanterns You Can Carve with Your Kids"
+description: "Halloween is approaching and it will be here before we're ready, but you can be prepared with some jack-o-lanterns that your kids will love."
 url: "https://parenting.allwomenstalk.com/spooky-jack-o-lanterns-you-can-carve-with-your-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 35 Spooky Jack\-O\-Lanterns You Can Carve with Your Kids ...
+# 35 Spooky Jack\-O\-Lanterns You Can Carve with Your Kids
 
 Halloween is approaching and it will be here before we're ready, but you can be prepared with some jack-o-lanterns that your kids will love. Carving pumpkin is one of the classic traditions for Halloween and you don't want your little ones to miss out, even if you opt for something that isn't the traditional route. Check out these jack-o-lanterns and you'll have a Halloween you'll never forget.
 
@@ -249,17 +249,17 @@ Do you carve pumpkins for Halloween? It's one of my favorite traditions with my 
 ## Related Posts
 
 - [halloween meals](https://food.allwomenstalk.com/delicious-halloween-food-ideas-for-your-celebration/)
-- [ttyuio](https://movies.allwomenstalk.com/spooky-movies-that-will-get-you-in-the-halloween-spirit/)
-- [cookie monster harry potter](https://funny.allwomenstalk.com/sesame-street-meets-harry-potter-in-new-halloween-parody-clip/)
-- [80s cartoon character costumes](https://fashion.allwomenstalk.com/fun-70s-and-80s-inspired-halloween-costumes/)
 - [scarecrow activities](https://diy.allwomenstalk.com/cute-homemade-scarecrows-for-fall-this-year/)
 - [creative halloween snacks](https://food.allwomenstalk.com/creative-halloween-party-snacks-to-create-this-week/)
-- [halloween cooking quotes](https://inspiration.allwomenstalk.com/halloween-inspired-quotes-about-magic/)
 - [cute sugar skull makeup](https://makeup.allwomenstalk.com/hauntingly-beautiful-sugar-skull-makeup-found-on-pinterest/)
-- [couples costume with cat](https://funny.allwomenstalk.com/hilarious-cats-in-halloween-costumes/)
+- [80s cartoon character costumes](https://fashion.allwomenstalk.com/fun-70s-and-80s-inspired-halloween-costumes/)
+- [ttyuio](https://movies.allwomenstalk.com/spooky-movies-that-will-get-you-in-the-halloween-spirit/)
 - [cookie monster no carve pumpkin](https://diy.allwomenstalk.com/no-carve-pumpkins-for-halloween/)
-- [5 Spooky Pumpkin Designs ...](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
-- [7 Halloween Crafts to do with Your Child ...](https://allwomenstalk.com/7-halloween-crafts-to-do-with-your-child/)
+- [cookie monster harry potter](https://funny.allwomenstalk.com/sesame-street-meets-harry-potter-in-new-halloween-parody-clip/)
+- [halloween cooking quotes](https://inspiration.allwomenstalk.com/halloween-inspired-quotes-about-magic/)
+- [couples costume with cat](https://funny.allwomenstalk.com/hilarious-cats-in-halloween-costumes/)
+- [5 Spooky Pumpkin Designs](https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/)
+- [7 Halloween Crafts to do with Your Child](https://allwomenstalk.com/7-halloween-crafts-to-do-with-your-child/)
 
 ## Site Information
 

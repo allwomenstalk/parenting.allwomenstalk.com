@@ -1,12 +1,12 @@
 ---
-title: "8 of the Worst Reasons to Get Pregnant ..."
-description: "Unconditional Love; To save Your Relationship; Appeasing Relatives; The “Biological Clock” Lecture; To Become Selfless"
+title: "8 of the Worst Reasons to Get Pregnant"
+description: "I want to have children very much, as does the Better Half – but we know we're not ready yet."
 url: "https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2020-12-14"
 ---
 
-# 8 of the Worst Reasons to Get Pregnant ...
+# 8 of the Worst Reasons to Get Pregnant
 
 I want to have children very much, as does the Better Half – but we know we're not ready yet. There are things we want to do, and we are both adamant about making sure that we're in a certain place before we have babies, so that we can take the best possible care of our children. We want children because we love the idea of being parents together, because we know that will make our family complete, and various other reasons about which we've thought long and hard. I know that not everyone has that luxury, and some don't want it. Women get pregnant for a variety of different reasons, but the fact of the matter is that there are some reasons you shouldn't have a baby, which is why I think it's important to take a look at some of the worst reasons to get pregnant.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [buteijn](https://goo.gl/gzjDvc)
 
 ## Related Posts
 
-- [7 Reasons to Avoid Loud Music ...](https://health.allwomenstalk.com/7-reasons-to-avoid-loud-music/)
-- [7 Good Reasons Not to Be Ashamed of Mental Health ...](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
-- [7 Reasons to Not Get Married ...](https://love.allwomenstalk.com/reasons-to-not-get-married/)
-- [7 Reasons Why Celebrities Shouldn't Tweet ...](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
+- [7 Reasons Why Celebrities Shouldn't Tweet](https://celebs.allwomenstalk.com/reasons-why-celebrities-shouldnt-tweet/)
+- [7 Good Reasons Not to Be Ashamed of Mental Health Problems](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
+- [7 Reasons to Avoid Loud Music](https://health.allwomenstalk.com/7-reasons-to-avoid-loud-music/)
+- [7 Shrewdly Clever Reasons to Avoid a Dating Type](https://love.allwomenstalk.com/shrewdly-clever-reasons-to-avoid-a-dating-type/)
 - [seeing first love after many years](https://love.allwomenstalk.com/reasons-why-first-love-rarely-works/)
-- [reasons to seek marriage counseling](https://love.allwomenstalk.com/seriously-obvious-reasons-to-seek-marriage-counseling/)
 - [good excuse to get out of a date](https://love.allwomenstalk.com/excuses-to-get-out-of-a-date/)
-- [7 Shrewdly Clever Reasons to Avoid a Dating Type ....](https://love.allwomenstalk.com/shrewdly-clever-reasons-to-avoid-a-dating-type/)
-- [8 Reasons for Reduced under-the-Sheet Action ...](https://love.allwomenstalk.com/8-reasons-for-reduced-under-the-sheet-action/)
-- [8 Compelling Reasons for Talking on a Cellphone In...](https://lifestyle.allwomenstalk.com/compelling-reasons-for-talking-on-a-cellphone-instead-of-texting/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [8 Things You Should Know before You Get Pregnant ....](https://parenting.allwomenstalk.com/things-you-should-know-before-you-get-pregnant/)
+- [8 Reasons for Reduced under-the-Sheet Action](https://love.allwomenstalk.com/8-reasons-for-reduced-under-the-sheet-action/)
+- [8 Compelling Reasons for Talking on a Cellphone Instead of Texting](https://lifestyle.allwomenstalk.com/compelling-reasons-for-talking-on-a-cellphone-instead-of-texting/)
+- [reasons to seek marriage counseling](https://love.allwomenstalk.com/seriously-obvious-reasons-to-seek-marriage-counseling/)
+- [7 Reasons to Not Get Married](https://love.allwomenstalk.com/reasons-to-not-get-married/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [8 Things You Should Know before You Get Pregnant](https://parenting.allwomenstalk.com/things-you-should-know-before-you-get-pregnant/)
 
 ## Site Information
 

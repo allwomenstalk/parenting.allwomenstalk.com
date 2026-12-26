@@ -1,12 +1,12 @@
 ---
-title: "7 Facts of Life That You Should Teach Your Children ..."
-description: "There Are No Short Cuts; You Will Fail at Something; Have Fun!; Humility is the Best Policy; Crying is Okay"
+title: "7 Facts of Life That You Should Teach Your Children"
+description: "The facts of life you should teach your children are statements we tend to take for granted because we hear them almost every single day."
 url: "https://parenting.allwomenstalk.com/facts-of-life-that-you-should-teach-your-children/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Facts of Life That You Should Teach Your Children ...
+# 7 Facts of Life That You Should Teach Your Children
 
 The facts of life you should teach your children are statements we tend to take for granted because we hear them almost every single day. Growing up, I learned from my parents that there are things that should be repeated again and again for the message to get across the intended receiver. I later learned that it’s called “redundancy” and it could be annoying but nevertheless, helpful. From my parents, I learned the following facts of life you should teach your children:
 
@@ -42,18 +42,18 @@ What other facts about life have you learned from your parents?
 
 ## Related Posts
 
-- [Is It Time to Give Your Children More Responsibili...](https://parenting.allwomenstalk.com/hints-for-knowing-when-to-give-your-children-more-responsibility/)
-- [7 Tips on Raising Bilingual Children ...](https://parenting.allwomenstalk.com/tips-on-raising-bilingual-children/)
+- [8 Evergreen Tips for Dealing with Parents](https://parenting.allwomenstalk.com/evergreen-tips-for-dealing-with-parents/)
+- [7 Tips on How to Make Learning Science Fun for Your Kid](https://parenting.allwomenstalk.com/tips-on-how-to-make-learning-science-fun-for-your-kid/)
+- [Is It Time to Give Your Children More Responsibility?](https://parenting.allwomenstalk.com/hints-for-knowing-when-to-give-your-children-more-responsibility/)
+- [7 Creative Educational Activities Your Kids Will Love](https://parenting.allwomenstalk.com/creative-educational-activities-your-kids-will-love/)
+- [Beautiful Video Where One Child Tells the Story of Everything His Mom Does for Him](https://parenting.allwomenstalk.com/touching-short-film-thanks-moms-around-the-world/)
 - [why do babies like crinkle sounds](https://parenting.allwomenstalk.com/engaging-baby-toys-your-little-one-will-love/)
-- [Are You in Danger of Spoiling Your Kids? ...](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
+- [Are You in Danger of Spoiling Your Kids?](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
 - [making vegetables fun for kids](https://parenting.allwomenstalk.com/ways-to-make-veggies-fun-for-your-kids/)
-- [7 Tips on How to Make Learning Science Fun for You...](https://parenting.allwomenstalk.com/tips-on-how-to-make-learning-science-fun-for-your-kid/)
-- [Beautiful Video Where One Child Tells the Story of...](https://parenting.allwomenstalk.com/touching-short-film-thanks-moms-around-the-world/)
-- [7 Creative Educational Activities Your Kids Will L...](https://parenting.allwomenstalk.com/creative-educational-activities-your-kids-will-love/)
-- [8 Evergreen Tips for Dealing with Parents ...](https://parenting.allwomenstalk.com/evergreen-tips-for-dealing-with-parents/)
-- [7 Ways Video Games Can Educate Children ...](https://parenting.allwomenstalk.com/ways-video-games-can-educate-children/)
-- [Top 7 Things to Teach Your Children ...](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [7 Tips on Raising Bilingual Children](https://parenting.allwomenstalk.com/tips-on-raising-bilingual-children/)
+- [7 Ways Video Games Can Educate Children](https://parenting.allwomenstalk.com/ways-video-games-can-educate-children/)
+- [Top 7 Things to Teach Your Children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
 
 ## Site Information
 

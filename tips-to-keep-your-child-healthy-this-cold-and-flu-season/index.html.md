@@ -1,12 +1,12 @@
 ---
-title: "7 Tips to Keep Your Child Healthy This Cold and Flu Season ..."
-description: "Get Their Flu Shot; Make Sure They Are Getting Plenty of Rest; Exercise Matters for Kids Too; Limit Their Junk Food; Teach Good Hand-washing Techniques"
+title: "7 Tips to Keep Your Child Healthy This Cold and Flu Season"
+description: "Tips to keep your child healthy during cold and flu season are very valuable."
 url: "https://parenting.allwomenstalk.com/tips-to-keep-your-child-healthy-this-cold-and-flu-season/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips to Keep Your Child Healthy This Cold and Flu Season ...
+# 7 Tips to Keep Your Child Healthy This Cold and Flu Season
 
 Tips to keep your child healthy during cold and flu season are very valuable. They can help you miss fewer work days, have fewer pediatrician trips and most of all, have a healthier child. Of course you can’t eliminate all the risks of cold and flu season, but you can lower them significantly by following these tips to keep your child healthy.
 
@@ -42,18 +42,18 @@ These are 7 things that you can do to help keep your child healthy through cold 
 
 ## Related Posts
 
-- [7 Things You Should Know about Your Babysitter ...](https://parenting.allwomenstalk.com/things-you-should-know-about-your-babysitter/)
-- [7 Facts of Life That You Should Teach Your Childre...](https://parenting.allwomenstalk.com/facts-of-life-that-you-should-teach-your-children/)
-- [7 Creative Educational Activities Your Kids Will L...](https://parenting.allwomenstalk.com/creative-educational-activities-your-kids-will-love/)
-- [Are You in Danger of Spoiling Your Kids? ...](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
-- [making vegetables fun for kids](https://parenting.allwomenstalk.com/ways-to-make-veggies-fun-for-your-kids/)
+- [7 Things You Should Know about Your Babysitter](https://parenting.allwomenstalk.com/things-you-should-know-about-your-babysitter/)
+- [7 Facts of Life That You Should Teach Your Children](https://parenting.allwomenstalk.com/facts-of-life-that-you-should-teach-your-children/)
+- [8 Evergreen Tips for Dealing with Parents](https://parenting.allwomenstalk.com/evergreen-tips-for-dealing-with-parents/)
+- [7 Tips on How to Make Learning Science Fun for Your Kid](https://parenting.allwomenstalk.com/tips-on-how-to-make-learning-science-fun-for-your-kid/)
+- [Is It Time to Give Your Children More Responsibility?](https://parenting.allwomenstalk.com/hints-for-knowing-when-to-give-your-children-more-responsibility/)
+- [7 Creative Educational Activities Your Kids Will Love](https://parenting.allwomenstalk.com/creative-educational-activities-your-kids-will-love/)
+- [Beautiful Video Where One Child Tells the Story of Everything His Mom Does for Him](https://parenting.allwomenstalk.com/touching-short-film-thanks-moms-around-the-world/)
 - [why do babies like crinkle sounds](https://parenting.allwomenstalk.com/engaging-baby-toys-your-little-one-will-love/)
-- [Beautiful Video Where One Child Tells the Story of...](https://parenting.allwomenstalk.com/touching-short-film-thanks-moms-around-the-world/)
-- [8 Evergreen Tips for Dealing with Parents ...](https://parenting.allwomenstalk.com/evergreen-tips-for-dealing-with-parents/)
-- [7 Tips on How to Make Learning Science Fun for You...](https://parenting.allwomenstalk.com/tips-on-how-to-make-learning-science-fun-for-your-kid/)
-- [Is It Time to Give Your Children More Responsibili...](https://parenting.allwomenstalk.com/hints-for-knowing-when-to-give-your-children-more-responsibility/)
-- [7 Ways to Help a Sick Child Feel Better ...](https://parenting.allwomenstalk.com/7-ways-to-help-a-sick-child-feel-better/)
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
+- [Are You in Danger of Spoiling Your Kids?](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
+- [making vegetables fun for kids](https://parenting.allwomenstalk.com/ways-to-make-veggies-fun-for-your-kids/)
+- [7 Ways to Help a Sick Child Feel Better](https://parenting.allwomenstalk.com/7-ways-to-help-a-sick-child-feel-better/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
 
 ## Site Information
 

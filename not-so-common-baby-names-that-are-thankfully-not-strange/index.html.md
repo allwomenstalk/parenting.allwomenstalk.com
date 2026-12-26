@@ -1,12 +1,12 @@
 ---
-title: "11 Not-so-common Baby Names That Are Thankfully Not Strange ..."
-description: "Carter; Violet; Joel; Maeve; Jude"
+title: "11 Not-so-common Baby Names That Are Thankfully Not Strange"
+description: "Choosing the name for an expected baby is tons of fun, and if you're like me, you are probably considering not so common baby names."
 url: "https://parenting.allwomenstalk.com/not-so-common-baby-names-that-are-thankfully-not-strange/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-10-04"
 ---
 
-# 11 Not\-so\-common Baby Names That Are Thankfully Not Strange ...
+# 11 Not\-so\-common Baby Names That Are Thankfully Not Strange
 
 Choosing the name for an expected baby is tons of fun, and if you're like me, you are probably considering not so common baby names. Your child will be an individual, so having a name that is common may make him blend in with the crowd a little bit. While choosing a name that isn't heard too often is great, selecting a name that is way out there may cause confusion and well, just sound silly! Instead, consider some of the not so common baby names that aren't too off the wall and you'll score a winner. Here are 11 to consider:
 
@@ -82,18 +82,18 @@ This article was written in collaboration with editor Lydia Sheehan.
 
 ## Related Posts
 
+- [kalology facts](https://lifestyle.allwomenstalk.com/more-words-you-probably-dont-know/)
 - [victorian english words](https://lifestyle.allwomenstalk.com/victorian-words-you-should-add-to-your-vocabulary/)
 - [small boutique ideas](https://lifestyle.allwomenstalk.com/ridiculous-questions-you-hear-as-a-small-boutique-owner/)
-- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
+- [nc romeo and juliet law](https://lifestyle.allwomenstalk.com/weird-laws-in-the-united-states-thatll-make-you-laugh/)
 - [talkers](https://lifestyle.allwomenstalk.com/most-entertaining-types-of-talkers/)
-- [kalology facts](https://lifestyle.allwomenstalk.com/more-words-you-probably-dont-know/)
 - [code name for friends](https://lifestyle.allwomenstalk.com/creative-ways-to-create-nicknames-for-your-friends/)
+- [cliches in writing](https://lifestyle.allwomenstalk.com/overused-cliches-to-avoid-when-writing/)
+- [rare vocabulary words](https://lifestyle.allwomenstalk.com/uncommon-words-to-add-to-your-vocabulary/)
 - [how to pronounce billerica ma](https://travel.allwomenstalk.com/towns-in-massachusetts-youve-been-mispronouncing/)
 - [is mines grammatically correct](https://lifestyle.allwomenstalk.com/worst-grammar-mistakes-that-are-surprisingly-common/)
-- [nc romeo and juliet law](https://lifestyle.allwomenstalk.com/weird-laws-in-the-united-states-thatll-make-you-laugh/)
-- [rare vocabulary words](https://lifestyle.allwomenstalk.com/uncommon-words-to-add-to-your-vocabulary/)
-- [25 Cute Uncommon Baby Names ...](https://parenting.allwomenstalk.com/cute-uncommon-baby-names/)
-- [7 Darling Baby Pictures ...](https://allwomenstalk.com/7-darling-baby-pictures/)
+- [25 Cute Uncommon Baby Names](https://parenting.allwomenstalk.com/cute-uncommon-baby-names/)
+- [7 Darling Baby Pictures](https://allwomenstalk.com/7-darling-baby-pictures/)
 
 ## Site Information
 

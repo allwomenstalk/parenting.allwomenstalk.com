@@ -1,12 +1,12 @@
 ---
-title: "11 Ways to Tell That Your Child Has Entered the Terrible Tweens ..."
-description: "Spoken Communication Ceases; It's All about the Trends; Social Media OD; Selfies, Selfies Everywhere; Privacy is Everything"
+title: "11 Ways to Tell That Your Child Has Entered the Terrible Tweens"
+description: "Ah, the Terrible Tweens. Arguably worse than the Terrible Twos, this transitional period is a nightmare for the kids and the parents."
 url: "https://parenting.allwomenstalk.com/ways-to-tell-that-your-child-has-entered-the-terrible-tweens/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-02-09"
 ---
 
-# 11 Ways to Tell That Your Child Has Entered the Terrible Tweens ...
+# 11 Ways to Tell That Your Child Has Entered the Terrible Tweens
 
 Ah, the Terrible Tweens. Arguably worse than the Terrible Twos, this transitional period is a nightmare for the kids and the parents. In retrospect, I think my parents had it worse than I did, because I probably took at least a small amount of joy in my moody, brooding, snarking journey toward proper puberty. “Tween” is a relatively new term, but kids have been going through the Terrible Tweens for years. Decades. Centuries. Millennia. Juliet? Yeah, that whole thing with Romeo and Paris and the suicide, that was probably a bit of tweendom. During that span between age 9 and age 12, things get a little wonky. Is your child officially a tween?
 
@@ -58,18 +58,18 @@ The best way to get through the Terrible Tweens is to exercise patience – lots
 
 ## Related Posts
 
-- [7 ways to build good relationship with my family](https://teen.allwomenstalk.com/ways-to-bond-with-your-parents/)
-- [anger management skills for kids](https://parenting.allwomenstalk.com/ways-to-teach-your-child-anger-management-skills/)
-- [signs toddlers are ready for potty training](https://parenting.allwomenstalk.com/easy-to-recognize-signs-that-your-toddler-is-ready-to-potty-train/)
-- [kids playing in the playground](https://fitness.allwomenstalk.com/exercises-you-can-do-at-the-playground-while-your-kids-play/)
 - [negotiate with parents](https://teen.allwomenstalk.com/helpful-tips-for-negotiating-with-your-parents/)
-- [how to discipline a child with oppositional defian...](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
-- [are parents responsible for their children's behav...](https://parenting.allwomenstalk.com/reasons-to-stop-blaming-parents-for-a-childs-misbehavior/)
-- [how's your relationship with your parents](https://teen.allwomenstalk.com/ways-to-improve-your-relationship-with-your-parents/)
 - [make difference in the world](https://teen.allwomenstalk.com/ways-teens-can-make-a-difference-in-the-world/)
 - [childhood myths told by parents](https://parenting.allwomenstalk.com/creepy-myths-that-might-be-scaring-your-kids/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
-- [8 Ways You Realise Kids Have Grown up ...](https://parenting.allwomenstalk.com/8-ways-you-realise-kids-have-grown-up/)
+- [how to discipline a child with oppositional defiant disorder](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
+- [are parents responsible for their children's behavior debate](https://parenting.allwomenstalk.com/reasons-to-stop-blaming-parents-for-a-childs-misbehavior/)
+- [signs toddlers are ready for potty training](https://parenting.allwomenstalk.com/easy-to-recognize-signs-that-your-toddler-is-ready-to-potty-train/)
+- [7 ways to build good relationship with my family](https://teen.allwomenstalk.com/ways-to-bond-with-your-parents/)
+- [kids playing in the playground](https://fitness.allwomenstalk.com/exercises-you-can-do-at-the-playground-while-your-kids-play/)
+- [anger management skills for kids](https://parenting.allwomenstalk.com/ways-to-teach-your-child-anger-management-skills/)
+- [how's your relationship with your parents](https://teen.allwomenstalk.com/ways-to-improve-your-relationship-with-your-parents/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [8 Ways You Realise Kids Have Grown up](https://parenting.allwomenstalk.com/8-ways-you-realise-kids-have-grown-up/)
 
 ## Site Information
 

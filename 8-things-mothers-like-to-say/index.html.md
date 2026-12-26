@@ -1,12 +1,12 @@
 ---
-title: "8 Things Mothers like to Say ..."
-description: "Why do You Want to do That?; When Are You Going to Get a Proper Job?; You Should Have Married That Nice Boy; Let Me Show You How"
+title: "8 Things Mothers like to Say"
+description: "Mothers seem to have the greatest difficulty in accepting that their children have grown up."
 url: "https://parenting.allwomenstalk.com/8-things-mothers-like-to-say/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 8 Things Mothers like to Say ...
+# 8 Things Mothers like to Say
 
 Mothers seem to have the greatest difficulty in accepting that their children have grown up. It doesn’t matter if you’re in your 30s or 40s, they are forever convinced that they know best about everything, and like to dispense their wisdom, whether it’s wanted or not. There are some phrases that they invariably come out with …
 
@@ -48,18 +48,18 @@ Top Photo Credit: [seedeebee](https://www.flickr.com/photos/baxyboy/5592415847/)
 
 ## Related Posts
 
-- [hilarious exam answers](https://lifestyle.allwomenstalk.com/funny-exam-answers/)
-- [verb for new](https://lifestyle.allwomenstalk.com/new-verbs-for-the-decade/)
+- [medical tongue twisters](https://lifestyle.allwomenstalk.com/totally-tripping-tongue-twisters/)
 - [verbal mistake](https://lifestyle.allwomenstalk.com/verbal-mistakes-you-make/)
+- [collective nouns hedgehogs](https://lifestyle.allwomenstalk.com/collective-nouns/)
+- [hilarious exam answers](https://lifestyle.allwomenstalk.com/funny-exam-answers/)
 - [double dutch idiom sentence](https://lifestyle.allwomenstalk.com/examples-of-double-dutch-in-the-english-language/)
+- [verb for new](https://lifestyle.allwomenstalk.com/new-verbs-for-the-decade/)
+- [anoying sounds](https://lifestyle.allwomenstalk.com/most-annoying-sounds/)
+- [A Word to You Would Be Fishers (Day 100)](https://allwomenstalk.com/a-word-to-you-would-be-fishers-day-100/)
 - [tease smile](https://love.allwomenstalk.com/teasing-expressions-and-what-they-mean/)
 - [irritating questions](https://love.allwomenstalk.com/smart-answers-to-silly-and-irritating-questions/)
-- [collective nouns hedgehogs](https://lifestyle.allwomenstalk.com/collective-nouns/)
-- [A Word to You Would Be Fishers (Day 100) ...](https://allwomenstalk.com/a-word-to-you-would-be-fishers-day-100/)
-- [anoying sounds](https://lifestyle.allwomenstalk.com/most-annoying-sounds/)
-- [medical tongue twisters](https://lifestyle.allwomenstalk.com/totally-tripping-tongue-twisters/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [7 Things New Moms May Not Know ...](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [7 Things New Moms May Not Know](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons It's Not Selfish to Choose Not to Have Children ..."
-description: "Personal Decision; Unselfish; Children Should Be Wanted; Sensible; Commitment"
+title: "7 Reasons It's Not Selfish to Choose Not to Have Children"
+description: "Children can be lovely, but being a parent is not for everyone. Happily we live in a time when the decision to remain child-free has become more accepted."
 url: "https://parenting.allwomenstalk.com/reasons-its-not-selfish-to-choose-not-to-have-children/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons It's Not Selfish to Choose Not to Have Children ...
+# 7 Reasons It's Not Selfish to Choose Not to Have Children
 
 Children can be lovely, but being a parent is not for everyone. Happily we live in a time when the decision to remain child-free has become more accepted. Yet those who choose not to have children may still be accused of selfishness, when if anything wanting to have children is a 'selfish' decision (you do it because you want them, not to please other people!). Here are some reasons why it's not selfish to choose not to have children …
 
@@ -42,18 +42,18 @@ You shouldn't have to defend your choice to remain child-free, but these are som
 
 ## Related Posts
 
-- [causes of sadness](https://inspiration.allwomenstalk.com/feeling-sad-heres-whats-making-you-feel-that-way/)
 - [how to leave the past in the past](https://inspiration.allwomenstalk.com/reasons-the-past-should-stay-in-the-past/)
-- [no off day](https://inspiration.allwomenstalk.com/having-an-off-day-theres-probably-a-good-reason/)
-- [can't be explained](https://love.allwomenstalk.com/here-is-why-love-is-impossible-to-explain/)
-- [childhood friends are the best](https://lifestyle.allwomenstalk.com/reasons-why-you-should-never-lose-your-childhood-best-friends/)
-- [does age matters in a relationship](https://love.allwomenstalk.com/reasons-an-age-gap-relationship-may-be-right-for-you/)
 - [husband leaving for work](https://love.allwomenstalk.com/perks-of-having-a-husband-who-leaves-town-for-work/)
-- [friend stole my boyfriend](https://love.allwomenstalk.com/why-it-is-seriously-not-cool-to-steal-your-friends-boyfriend/)
+- [no off day](https://inspiration.allwomenstalk.com/having-an-off-day-theres-probably-a-good-reason/)
+- [childhood friends are the best](https://lifestyle.allwomenstalk.com/reasons-why-you-should-never-lose-your-childhood-best-friends/)
 - [pros and cons of wearing your heart on your sleeve](https://love.allwomenstalk.com/why-a-woman-actually-shouldnt-wear-her-heart-on-her-sleeve/)
+- [does age matters in a relationship](https://love.allwomenstalk.com/reasons-an-age-gap-relationship-may-be-right-for-you/)
+- [friend stole my boyfriend](https://love.allwomenstalk.com/why-it-is-seriously-not-cool-to-steal-your-friends-boyfriend/)
+- [can't be explained](https://love.allwomenstalk.com/here-is-why-love-is-impossible-to-explain/)
 - [stay persistent](https://inspiration.allwomenstalk.com/reasons-to-be-persistent-and-not-give-up/)
-- [7 Reasons to Not Get Married ...](https://love.allwomenstalk.com/reasons-to-not-get-married/)
-- [7 Reasons to Not Be Married ...](https://allwomenstalk.com/7-reasons-to-not-be-married/)
+- [causes of sadness](https://inspiration.allwomenstalk.com/feeling-sad-heres-whats-making-you-feel-that-way/)
+- [7 Reasons to Not Get Married](https://love.allwomenstalk.com/reasons-to-not-get-married/)
+- [7 Reasons to Not Be Married](https://allwomenstalk.com/7-reasons-to-not-be-married/)
 
 ## Site Information
 

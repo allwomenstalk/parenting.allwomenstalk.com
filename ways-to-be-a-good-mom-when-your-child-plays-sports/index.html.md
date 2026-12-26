@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Be a Good Mom when Your Child Plays Sports ..."
-description: "Make Sure Your Child is on Time; Make Sure Your Child Has What They Need; Let the Coach Be the Coach; Try to Learn a Little Bit about the Sport"
+title: "7 Ways to Be a Good Mom when Your Child Plays Sports"
+description: "There are certain, specific ways to be a good mom when your child plays sports that are different than ways to be a good mom at other times."
 url: "https://parenting.allwomenstalk.com/ways-to-be-a-good-mom-when-your-child-plays-sports/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2014-02-06"
 ---
 
-# 7 Ways to Be a Good Mom when Your Child Plays Sports ...
+# 7 Ways to Be a Good Mom when Your Child Plays Sports
 
 There are certain, specific ways to be a good mom when your child plays sports that are different than ways to be a good mom at other times. The kind of mom you should be when your child is in sports is pretty clear cut. I do not do this perfectly but these are the goals I do my best to work toward. These are a good guideline for the ways to be a good mom when your child is involved in sports.
 
@@ -42,18 +42,18 @@ Being a good mom when your child plays sports is difficult but these tips should
 
 ## Related Posts
 
-- [7 Ways to Help Your Child Make Friends ...](https://parenting.allwomenstalk.com/ways-to-help-your-child-make-friends/)
-- [7 Innovative Ways to Help Your Child like Bedtime ...](https://parenting.allwomenstalk.com/innovative-ways-to-help-your-child-like-bedtime/)
-- [your modern family](https://parenting.allwomenstalk.com/ways-to-make-the-best-of-a-real-life-modern-family/)
-- [7 Ways to Give Your Children a Healthy Valentine's...](https://parenting.allwomenstalk.com/ways-to-give-your-children-a-healthy-valentines-day/)
+- [7 Ways to Give Your Children a Healthy Valentine's Day](https://parenting.allwomenstalk.com/ways-to-give-your-children-a-healthy-valentines-day/)
+- [7 Ways to Help Your Child Make Friends](https://parenting.allwomenstalk.com/ways-to-help-your-child-make-friends/)
 - [my child's first day at school quotes](https://parenting.allwomenstalk.com/tips-for-coping-when-your-child-starts-school/)
-- [7 Tips on How to Get Your Family to Be More Active...](https://parenting.allwomenstalk.com/tips-on-how-to-get-your-family-to-be-more-active/)
 - [things you want from a relationship](https://teen.allwomenstalk.com/things-you-can-do-to-improve-your-relationship-with-your-parents/)
-- [7 Ways to Entertain Kids with Things You Already H...](https://parenting.allwomenstalk.com/ways-to-entertain-kids-with-things-you-already-have/)
-- [7 Not to Be Ignored Reasons Your Kids Should Play ...](https://parenting.allwomenstalk.com/not-to-be-ignored-reasons-your-kids-should-play-team-sports/)
-- [7 Important Things to Learn from Toddlers ...](https://parenting.allwomenstalk.com/important-things-to-learn-from-toddlers/)
-- [9 Essential Ways to Be a Good Parent ...](https://parenting.allwomenstalk.com/essential-ways-to-be-a-good-parent/)
-- [7 Ways to Be a Good Influence on Your Children ...](https://lifestyle.allwomenstalk.com/ways-to-be-a-good-influence-on-your-children/)
+- [7 Not to Be Ignored Reasons Your Kids Should Play Team Sports](https://parenting.allwomenstalk.com/not-to-be-ignored-reasons-your-kids-should-play-team-sports/)
+- [7 Innovative Ways to Help Your Child like Bedtime](https://parenting.allwomenstalk.com/innovative-ways-to-help-your-child-like-bedtime/)
+- [7 Tips on How to Get Your Family to Be More Active](https://parenting.allwomenstalk.com/tips-on-how-to-get-your-family-to-be-more-active/)
+- [7 Ways to Entertain Kids with Things You Already Have](https://parenting.allwomenstalk.com/ways-to-entertain-kids-with-things-you-already-have/)
+- [your modern family](https://parenting.allwomenstalk.com/ways-to-make-the-best-of-a-real-life-modern-family/)
+- [7 Important Things to Learn from Toddlers](https://parenting.allwomenstalk.com/important-things-to-learn-from-toddlers/)
+- [9 Essential Ways to Be a Good Parent](https://parenting.allwomenstalk.com/essential-ways-to-be-a-good-parent/)
+- [7 Ways to Be a Good Influence on Your Children](https://lifestyle.allwomenstalk.com/ways-to-be-a-good-influence-on-your-children/)
 
 ## Site Information
 

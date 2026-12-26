@@ -1,12 +1,12 @@
 ---
-title: "The Ups and Downs of Parenting Moms and Dads Can Relate to ..."
-description: "If you're a mother, you know very well the ups and downs of parenting . Motherhood came as a shock to me - well not the becoming a mother, that was deeply…"
+title: "The Ups and Downs of Parenting Moms and Dads Can Relate to"
+description: "If you're a mother, you know very well the ups and downs of parenting ."
 url: "https://parenting.allwomenstalk.com/the-ups-and-downs-of-parenting/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-03-03"
 ---
 
-# The Ups and Downs of Parenting Moms and Dads Can Relate to ...
+# The Ups and Downs of Parenting Moms and Dads Can Relate to
 
 If you're a mother, you know very well **the ups and downs of parenting**. Motherhood came as a shock to me - well not the becoming a mother, that was deeply desired and wanted. It was what it entailed that really came as a real shock. For some reason, I thought having children would be easy, that the children would just fit into our lives, no worries. I could not have been more wrong.
 
@@ -18,18 +18,18 @@ The part that makes you so glad you did this. The side that fills your heart. Pa
 
 ## Related Posts
 
-- [Great Ways for How to Teach Your Kids about Gender...](https://parenting.allwomenstalk.com/great-ways-on-how-to-teach-your-kids-about-gender-equality/)
-- [Awesome Parental Advice in Guiding Your Children t...](https://parenting.allwomenstalk.com/how-to-guide-children-to-learn-from-their-mistakes/)
+- [3 Emotional Challenges Stay-at-Home Dads ‍‍ Face](https://parenting.allwomenstalk.com/emotional-challenges-for-stay-at-home-dads/)
+- [Let's Stop Telling Dads They're Not Parents](https://lifestyle.allwomenstalk.com/how-marketing-perpetuates-gender-stereotypes/)
 - [raising a successful child](https://parenting.allwomenstalk.com/key-foundations-of-raising-a-successful-child/)
-- [prepare an infant for daycare](https://parenting.allwomenstalk.com/preparing-your-infant-for-daycare/)
 - [how to be a good role model for your child](https://parenting.allwomenstalk.com/ways-to-be-a-role-model-for-your-child/)
-- [4 Great Ways to Curb Temper Tantrums in Your Child...](https://parenting.allwomenstalk.com/ways-to-curb-temper-tantrums/)
-- [Let's Stop Telling Dads They're Not Parents ...](https://lifestyle.allwomenstalk.com/how-marketing-perpetuates-gender-stereotypes/)
+- [Awesome Parental Advice in Guiding Your Children to Learn from Their Mistakes](https://parenting.allwomenstalk.com/how-to-guide-children-to-learn-from-their-mistakes/)
+- [Great Ways for How to Teach Your Kids about Gender Equality](https://parenting.allwomenstalk.com/great-ways-on-how-to-teach-your-kids-about-gender-equality/)
 - [message to my child](https://inspiration.allwomenstalk.com/a-message-for-my-child/)
-- [3 Emotional Challenges Stay-at-Home Dads ‍‍ Face ....](https://parenting.allwomenstalk.com/emotional-challenges-for-stay-at-home-dads/)
-- [Pro Tips on How to Balance Writing and Parenting ....](https://parenting.allwomenstalk.com/pro-tips-on-how-to-balance-writing-and-parenting/)
-- [7 Secrets of Motherhood ...](https://parenting.allwomenstalk.com/7-secrets-of-motherhood/)
-- [7 Tips on Being a Happier Mom ...](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
+- [prepare an infant for daycare](https://parenting.allwomenstalk.com/preparing-your-infant-for-daycare/)
+- [4 Great Ways to Curb Temper Tantrums in Your Child](https://parenting.allwomenstalk.com/ways-to-curb-temper-tantrums/)
+- [Pro Tips on How to Balance Writing and Parenting](https://parenting.allwomenstalk.com/pro-tips-on-how-to-balance-writing-and-parenting/)
+- [7 Secrets of Motherhood](https://parenting.allwomenstalk.com/7-secrets-of-motherhood/)
+- [7 Tips on Being a Happier Mom](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
 
 ## Site Information
 

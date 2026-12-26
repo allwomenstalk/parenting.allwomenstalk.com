@@ -1,12 +1,12 @@
 ---
-title: "8 Strangest Pregnancy Cravings ..."
-description: "Coffee Grounds; Fruit and Meat Combos; Cream and Other Dairy Products; Mustard or Another Spicy Sauce on Everything; Anything Sugary"
+title: "8 Strangest Pregnancy Cravings"
+description: "I’ve always thought how strange it was that something as marvelous as carrying a child can cause a woman to crave odd substances."
 url: "https://parenting.allwomenstalk.com/strangest-pregnancy-cravings/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 8 Strangest Pregnancy Cravings ...
+# 8 Strangest Pregnancy Cravings
 
 I’ve always thought how strange it was that something as marvelous as carrying a child can cause a woman to crave odd substances. Not only do pregnant women tend to have a strong urge to eat some of the most random concoctions and food combinations, but a few even want to eat inedible items, such as dirt or chalk! Some cravings arise from a lack of a specific vitamin or mineral in the woman’s system, however, a few are caused by the woman’s response to the pregnancy itself. The 8 strangest pregnancy cravings I’ve posted below might not seem like they are all odd, but you have to take into consideration the way some of the cravings are dealt with. Some women go all out and consume massive amounts of their craved foods, while other women create interesting combinations with their cravings.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [jmteeter](https://www.flickr.com/photos/jmteeter/3180391991/)
 
 ## Related Posts
 
-- [Beauty & Health Tips: Stretch Marks and Pregnancy ...](https://allwomenstalk.com/beauty-health-tips-stretch-marks-and-pregnancy/)
-- [7 Ways to Cope with a Miscarriage ...](https://health.allwomenstalk.com/7-ways-to-cope-with-a-miscarriage/)
-- [7 Things New Moms May Not Know ...](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
-- [7 Tips on Being a Happier Mom ...](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
-- [8 Fun Ways to Announce Your Pregnancy ...](https://love.allwomenstalk.com/fun-ways-to-announce-your-pregnancy/)
-- [7 Simple Tips on Weaning Your Baby ...](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
+- [7 Simple Tips on Weaning Your Baby](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
+- [7 Things New Moms May Not Know](https://parenting.allwomenstalk.com/7-things-new-moms-may-not-know/)
+- [9 Best Babyproofing Tips](https://parenting.allwomenstalk.com/best-babyproofing-tips/)
+- [7 Things to Remember in Your Diaper Bag](https://parenting.allwomenstalk.com/7-things-to-remember-in-your-diaper-bag/)
+- [7 Ways to Cope with a Miscarriage](https://health.allwomenstalk.com/7-ways-to-cope-with-a-miscarriage/)
+- [8 Things to do before You Head to the Labor Room](https://health.allwomenstalk.com/8-things-to-do-before-you-head-to-the-labor-room/)
+- [7 Tips on Being a Happier Mom](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
+- [Beauty & Health Tips: Stretch Marks and Pregnancy](https://allwomenstalk.com/beauty-health-tips-stretch-marks-and-pregnancy/)
+- [8 Fun Ways to Announce Your Pregnancy](https://love.allwomenstalk.com/fun-ways-to-announce-your-pregnancy/)
 - [teens love moms](https://love.allwomenstalk.com/7-problems-teen-moms-face/)
-- [9 Best Babyproofing Tips ...](https://parenting.allwomenstalk.com/best-babyproofing-tips/)
-- [8 Things to do before You Head to the Labor Room ....](https://health.allwomenstalk.com/8-things-to-do-before-you-head-to-the-labor-room/)
-- [7 Things to Remember in Your Diaper Bag ...](https://parenting.allwomenstalk.com/7-things-to-remember-in-your-diaper-bag/)
-- [8 Best Finger Foods for Your Baby ...](https://parenting.allwomenstalk.com/best-finger-foods-for-your-baby/)
-- [9 of the Craziest Desserts ...](https://thecrepescafe.com/9-of-the-craziest-desserts/)
+- [8 Best Finger Foods for Your Baby](https://parenting.allwomenstalk.com/best-finger-foods-for-your-baby/)
+- [9 of the Craziest Desserts](https://thecrepescafe.com/9-of-the-craziest-desserts/)
 
 ## Site Information
 

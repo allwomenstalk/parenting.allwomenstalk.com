@@ -1,12 +1,12 @@
 ---
-title: "10 Co-parenting Tips for Divorced Parents ..."
-description: "Don’t Put Kids in the Middle; Don’t Share Personal Issues; Discuss Discipline Together so You Both Agree; Be Consistent; Respect One Another"
+title: "10 Co-parenting Tips for Divorced Parents"
+description: "With the divorce rate being higher than ever comes the need for co-parenting that works."
 url: "https://parenting.allwomenstalk.com/10-co-parenting-tips-for-divorced-parents/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-04-14"
 ---
 
-# 10 Co\-parenting Tips for Divorced Parents ...
+# 10 Co\-parenting Tips for Divorced Parents
 
 With the divorce rate being higher than ever comes the need for co-parenting that works. Just because two people can no longer make their lives work together as one, doesn’t mean their kids should suffer. Being a good parent includes being able to work in conjunction with an ex-spouse. Here are 10 co-parenting tips for divorced parents.
 
@@ -57,15 +57,15 @@ I hope these 10 co-parenting tips for divorced parents come in handy for you or 
 - [what should i know about adoption](https://parenting.allwomenstalk.com/7-things-to-consider-before-adopting-a-child/)
 - [my children have left home](https://parenting.allwomenstalk.com/tips-for-coping-when-a-child-leaves-home/)
 - [hypnotizes](https://movies.allwomenstalk.com/8-shows-that-will-hypnotize-your-kids/)
-- [7 Tips for Moving with Kids ...](https://parenting.allwomenstalk.com/tips-for-moving-with-kids/)
 - [paris le stylo shadow enchanted](https://parenting.allwomenstalk.com/7-ways-to-reduce-the-worry-of-elderly-parents/)
 - [onesmile](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
-- [7 Product Recalls for Your Kid's Safety ...](https://parenting.allwomenstalk.com/product-recalls-for-your-kids-safety/)
-- [8 Things You Need to Know about Your Teen ...](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
 - [shopping with a toddler](https://parenting.allwomenstalk.com/10-ways-to-keep-a-toddler-happy-in-the-grocery-store/)
-- [7 Most Frequent Parenting Mistakes ...](https://parenting.allwomenstalk.com/7-most-frequent-parenting-mistakes/)
-- [7 Ways to Help Your Child through Your Divorce ...](https://parenting.allwomenstalk.com/7-ways-to-help-your-child-through-your-divorce/)
-- [8 Tips for Single Parents ...](https://parenting.allwomenstalk.com/8-tips-for-single-parents/)
+- [7 Most Frequent Parenting Mistakes](https://parenting.allwomenstalk.com/7-most-frequent-parenting-mistakes/)
+- [8 Things You Need to Know about Your Teen](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
+- [7 Tips for Moving with Kids](https://parenting.allwomenstalk.com/tips-for-moving-with-kids/)
+- [7 Product Recalls for Your Kid's Safety](https://parenting.allwomenstalk.com/product-recalls-for-your-kids-safety/)
+- [7 Ways to Help Your Child through Your Divorce](https://parenting.allwomenstalk.com/7-ways-to-help-your-child-through-your-divorce/)
+- [8 Tips for Single Parents](https://parenting.allwomenstalk.com/8-tips-for-single-parents/)
 
 ## Site Information
 

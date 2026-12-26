@@ -1,12 +1,12 @@
 ---
-title: "7 Cute Ways to Throw a Monsters, Inc. Party for Your Kid ..."
-description: "Color Scheme; Banner; Garland; Pin-the-Eye-on-Mike; Feed the Monster"
+title: "7 Cute Ways to Throw a Monsters, Inc. Party for Your Kid"
+description: "My son just celebrated his third birthday (where does the time go?) and his request was to have a Monsters, Inc."
 url: "https://parenting.allwomenstalk.com/cute-ways-to-throw-a-monsters-inc-party-for-your-kid/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Cute Ways to Throw a Monsters, Inc. Party for Your Kid ...
+# 7 Cute Ways to Throw a Monsters, Inc. Party for Your Kid
 
 My son just celebrated his third birthday (where does the time go?) and his request was to have a Monsters, Inc. party. Of course, I obliged. Not only does my son think that those cute and cuddly monsters are hysterical, but so do I! In fact, I think that has to be my favorite children's movie. Needless to say, I had an absolute blast putting it together. If your child has also requested a Monsters, Inc. party, here is what I did to plan an unforgettable - and fun - event for my son.
 
@@ -42,18 +42,18 @@ Not only did my son and all of his friends have a blast at his Monsters, Inc. pa
 
 ## Related Posts
 
-- [costumes homemade](https://parenting.allwomenstalk.com/unique-homemade-halloween-costumes-for-kids/)
-- [cool comic character ideas](https://lifestyle.allwomenstalk.com/characters-to-cosplay-at-comic-con-this-year/)
-- [creepy food for halloween](https://food.allwomenstalk.com/creepy-snacks-to-serve-at-your-halloween-party/)
-- [healthy halloween treats to hand out](https://food.allwomenstalk.com/best-healthy-halloween-treats-for-kids-to-hand-out-this-year/)
-- [skull painting ideas](https://diy.allwomenstalk.com/diy-sugar-skull-crafts-you-can-do-for-halloween/)
-- [should halloween be celebrated in schools](https://lifestyle.allwomenstalk.com/ways-to-celebrate-halloween-in-the-classroom/)
-- [halloween decorations with pumpkins](https://lifestyle.allwomenstalk.com/unique-ways-to-decorate-pumpkins-this-halloween/)
 - [tall horror movie characters](https://diy.allwomenstalk.com/scary-characters-to-dress-up-as-for-halloween-this-year/)
-- [halloween scary things to do](https://lifestyle.allwomenstalk.com/awesome-ways-to-make-your-house-scary-for-halloween/)
+- [cool comic character ideas](https://lifestyle.allwomenstalk.com/characters-to-cosplay-at-comic-con-this-year/)
+- [halloween decorations with pumpkins](https://lifestyle.allwomenstalk.com/unique-ways-to-decorate-pumpkins-this-halloween/)
+- [skull painting ideas](https://diy.allwomenstalk.com/diy-sugar-skull-crafts-you-can-do-for-halloween/)
+- [costumes homemade](https://parenting.allwomenstalk.com/unique-homemade-halloween-costumes-for-kids/)
 - [hilarious costumes for adults](https://lifestyle.allwomenstalk.com/funny-halloween-costumes-for-adults-that-youve-got-to-try-this-year/)
-- [7 Fun Ways to Keep the Kids Entertained on a Holid...](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
-- [8 Fun Things to do with Your Kids ...](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
+- [should halloween be celebrated in schools](https://lifestyle.allwomenstalk.com/ways-to-celebrate-halloween-in-the-classroom/)
+- [halloween scary things to do](https://lifestyle.allwomenstalk.com/awesome-ways-to-make-your-house-scary-for-halloween/)
+- [healthy halloween treats to hand out](https://food.allwomenstalk.com/best-healthy-halloween-treats-for-kids-to-hand-out-this-year/)
+- [creepy food for halloween](https://food.allwomenstalk.com/creepy-snacks-to-serve-at-your-halloween-party/)
+- [7 Fun Ways to Keep the Kids Entertained on a Holiday](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
+- [8 Fun Things to do with Your Kids](https://allwomenstalk.com/8-fun-things-to-do-with-your-kids/)
 
 ## Site Information
 

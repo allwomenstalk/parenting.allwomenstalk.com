@@ -1,12 +1,12 @@
 ---
-title: "7 Items to Pack when Your Child Goes to College ..."
-description: "Clothes for the Entire Season; Sheets; Bathrobe & Washbag; Kitchen Equipment; Home Comforts"
+title: "7 Items to Pack when Your Child Goes to College"
+description: "Many parents will be wondering which items to pack for college, as the new term is beginning."
 url: "https://parenting.allwomenstalk.com/items-to-pack-when-your-child-goes-to-college/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Items to Pack when Your Child Goes to College ...
+# 7 Items to Pack when Your Child Goes to College
 
 Many parents will be wondering which items to pack for college, as the new term is beginning. Waving your child off to their first year at college is both sad and happy, as it reminds you that they've now grown up. But even though they're now adults, they may forget to take useful and important things with them. So here are some of the items to pack for college …
 
@@ -42,18 +42,18 @@ Helping your child pack for college is not only practical; it can also help you 
 
 ## Related Posts
 
-- [7 Crucial and Handy Financial Tips for College Fre...](https://money.allwomenstalk.com/crucial-and-handy-financial-tips-for-college-freshmen/)
-- [study abroad in florence italy tips](https://travel.allwomenstalk.com/useful-tips-for-studying-in-florence/)
+- [7 Crucial and Handy Financial Tips for College Freshmen](https://money.allwomenstalk.com/crucial-and-handy-financial-tips-for-college-freshmen/)
 - [how to choose a credit card for college students](https://money.allwomenstalk.com/simple-tips-to-help-college-students-pick-the-right-credit-card/)
-- [7 Helpful Hints for Combining Work and Study ...](https://lifestyle.allwomenstalk.com/helpful-hints-for-combing-work-and-study/)
-- [7 Ways to Avoid Online Distractions While Doing Ho...](https://lifestyle.allwomenstalk.com/ways-to-avoid-online-distractions-while-doing-homework/)
-- [7 Healthy Things to do Every Day in College This S...](https://health.allwomenstalk.com/healthy-things-to-do-every-day-in-college-this-school-year/)
-- [most interesting degrees](https://lifestyle.allwomenstalk.com/fascinating-degrees-to-consider-majoring-in/)
-- [what should colleges teach](https://lifestyle.allwomenstalk.com/absolutely-important-lessons-colleges-should-teach/)
-- [7 Best Online Resources to Solve Educational Probl...](https://apps.allwomenstalk.com/best-online-resources-to-solve-educational-problems/)
+- [7 Healthy Things to do Every Day in College This School Year](https://health.allwomenstalk.com/healthy-things-to-do-every-day-in-college-this-school-year/)
+- [7 Helpful Hints for Combining Work and Study](https://lifestyle.allwomenstalk.com/helpful-hints-for-combing-work-and-study/)
+- [7 Best Online Resources to Solve Educational Problems](https://apps.allwomenstalk.com/best-online-resources-to-solve-educational-problems/)
 - [what can i do to stand out to colleges](https://lifestyle.allwomenstalk.com/best-things-to-do-in-order-to-stand-out-for-colleges/)
-- [7 Tips for Travelling with Children ...](https://travel.allwomenstalk.com/tips-for-travelling-with-children/)
-- [7 Tips for Traveling with Small Children ...](https://parenting.allwomenstalk.com/tips-for-traveling-with-small-children/)
+- [7 Ways to Avoid Online Distractions While Doing Homework](https://lifestyle.allwomenstalk.com/ways-to-avoid-online-distractions-while-doing-homework/)
+- [study abroad in florence italy tips](https://travel.allwomenstalk.com/useful-tips-for-studying-in-florence/)
+- [what should colleges teach](https://lifestyle.allwomenstalk.com/absolutely-important-lessons-colleges-should-teach/)
+- [most interesting degrees](https://lifestyle.allwomenstalk.com/fascinating-degrees-to-consider-majoring-in/)
+- [7 Tips for Travelling with Children](https://travel.allwomenstalk.com/tips-for-travelling-with-children/)
+- [7 Tips for Traveling with Small Children](https://parenting.allwomenstalk.com/tips-for-traveling-with-small-children/)
 
 ## Site Information
 

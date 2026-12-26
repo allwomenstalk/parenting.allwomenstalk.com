@@ -1,12 +1,12 @@
 ---
-title: "7 Signs Your Kids Are Doing Too Much ..."
-description: "Grades Are Dropping; Your Child is Not Their Usual Happy Self; You No Longer Eat Family Meals; They Don’t See Their Friends as Much Anymore"
+title: "7 Signs Your Kids Are Doing Too Much"
+description: "As a busy parent with a full-on life it’s easy to miss signs your kids are doing too much."
 url: "https://parenting.allwomenstalk.com/signs-your-kids-are-doing-too-much/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Signs Your Kids Are Doing Too Much ...
+# 7 Signs Your Kids Are Doing Too Much
 
 As a busy parent with a full-on life it’s easy to miss signs your kids are doing too much. It’s great knowing that your kids aren’t couch potatoes and don’t spend all their free time glued to a games console or TV, but just as we adults try to cram in as much as possible, kids can also be over-scheduled. If you don’t want to see your offspring burn out, become jaded and too over-tasked to squeeze out every last delight and thrill of childhood, look out for these signs your kids are doing too much.
 
@@ -42,18 +42,18 @@ In these days when we know an active lifestyle is important for our health and w
 
 ## Related Posts
 
-- [not morning person quotes](https://lifestyle.allwomenstalk.com/signs-you-are-not-a-morning-person/)
 - [on the wrong track](https://lifestyle.allwomenstalk.com/warning-signs-you-are-on-the-wrong-track/)
 - [signs you are not valued](https://lifestyle.allwomenstalk.com/signs-you-should-change-careers/)
-- [signature analysis online free](https://inspiration.allwomenstalk.com/revealing-things-your-signature-say-about-you/)
-- [sullivan county pennsylvania](https://travel.allwomenstalk.com/tell-tale-signs-you-know-youre-from-pennsylvania/)
-- [i'm feeling pretty intelligent right now](https://lifestyle.allwomenstalk.com/pretty-clear-signs-that-you-are-emotionally-intelligent/)
-- [i don't have enough free time](https://health.allwomenstalk.com/signs-you-dont-have-enough-free-time/)
 - [party etiquette](https://lifestyle.allwomenstalk.com/definite-signs-you-need-a-new-group-of-friends/)
+- [sullivan county pennsylvania](https://travel.allwomenstalk.com/tell-tale-signs-you-know-youre-from-pennsylvania/)
+- [signature analysis online free](https://inspiration.allwomenstalk.com/revealing-things-your-signature-say-about-you/)
 - [signs people are jealous of you](https://money.allwomenstalk.com/surefire-signs-that-you-are-financially-jealous/)
+- [not morning person quotes](https://lifestyle.allwomenstalk.com/signs-you-are-not-a-morning-person/)
+- [i don't have enough free time](https://health.allwomenstalk.com/signs-you-dont-have-enough-free-time/)
+- [i'm feeling pretty intelligent right now](https://lifestyle.allwomenstalk.com/pretty-clear-signs-that-you-are-emotionally-intelligent/)
 - [signs of being an introvert](https://lifestyle.allwomenstalk.com/absolutely-undeniable-signs-youre-an-introvert/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
-- [7 Most Frequent Parenting Mistakes ...](https://parenting.allwomenstalk.com/7-most-frequent-parenting-mistakes/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [7 Most Frequent Parenting Mistakes](https://parenting.allwomenstalk.com/7-most-frequent-parenting-mistakes/)
 
 ## Site Information
 

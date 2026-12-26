@@ -1,12 +1,12 @@
 ---
-title: "7 Chores Your 2 Year Old Can Help with ..."
-description: "Sweeping the Floor; Putting Things Away; Unloading the Dishwasher; Wiping off the Table; Putting Clothes in the Washing Machine"
+title: "7 Chores Your 2 Year Old Can Help with"
+description: "It’s hard to say no to their sweet faces when they just want to help, and some chores just aren’t toddler friendly, but there are some chores your 2 year…"
 url: "https://parenting.allwomenstalk.com/chores-your-2-year-old-can-help-with/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-03-31"
 ---
 
-# 7 Chores Your 2 Year Old Can Help with ...
+# 7 Chores Your 2 Year Old Can Help with
 
 It’s hard to say no to their sweet faces when they just want to help, and some chores just aren’t toddler friendly, but there are some chores your 2 year old can help with. It can be difficult giving up control and letting your toddler help you with things around the house. Simple tasks may end up taking twice as long and you could even have to do them over later, but finding chores your 2 year old can help with will avoid melt downs and giving you the chance to say yes for a change. It can also be fun!
 
@@ -42,18 +42,18 @@ Chores are not fun for adults, but they can be fun for little ones who just want
 
 ## Related Posts
 
-- [most searched parenting topics](https://parenting.allwomenstalk.com/crunchy-parenting-topics-that-are-highly-debated/)
-- [jobs that kids can do](https://lifestyle.allwomenstalk.com/real-work-from-home-jobs-you-can-do-with-kids/)
 - [babysitter cancelled last minute](https://parenting.allwomenstalk.com/interesting-things-your-babysitter-will-never-tell-you/)
+- [most searched parenting topics](https://parenting.allwomenstalk.com/crunchy-parenting-topics-that-are-highly-debated/)
 - [sonic food ideas for birthday party](https://parenting.allwomenstalk.com/ways-to-throw-a-sonic-party-for-your-child/)
-- [things to teach](https://parenting.allwomenstalk.com/important-things-to-teach-your-teenage-son/)
-- [kid pick clothes](https://parenting.allwomenstalk.com/reasons-to-let-your-kids-choose-their-own-clothes/)
-- [how to stay safe during a shooting](https://parenting.allwomenstalk.com/tips-on-how-to-stay-safe-during-a-school-shooting-to-share-with-your-kids/)
-- [disciplining a 6 year old](https://parenting.allwomenstalk.com/guidelines-for-disciplining-your-child-fairly/)
 - [why do children bite?](https://parenting.allwomenstalk.com/important-reasons-why-children-bite-and-how-to-deal-with-it/)
+- [things to teach](https://parenting.allwomenstalk.com/important-things-to-teach-your-teenage-son/)
+- [disciplining a 6 year old](https://parenting.allwomenstalk.com/guidelines-for-disciplining-your-child-fairly/)
 - [why do parents embarrass you in public](https://parenting.allwomenstalk.com/too-cute-ways-your-kids-will-embarrass-you-in-public/)
-- [7 Ways to Involve Your Kids with Everything ...](https://parenting.allwomenstalk.com/7-ways-to-involve-your-kids-with-everything/)
-- [7 Ways to Make Your Little One Smile ...](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
+- [kid pick clothes](https://parenting.allwomenstalk.com/reasons-to-let-your-kids-choose-their-own-clothes/)
+- [jobs that kids can do](https://lifestyle.allwomenstalk.com/real-work-from-home-jobs-you-can-do-with-kids/)
+- [how to stay safe during a shooting](https://parenting.allwomenstalk.com/tips-on-how-to-stay-safe-during-a-school-shooting-to-share-with-your-kids/)
+- [7 Ways to Involve Your Kids with Everything](https://parenting.allwomenstalk.com/7-ways-to-involve-your-kids-with-everything/)
+- [7 Ways to Make Your Little One Smile](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
 
 ## Site Information
 

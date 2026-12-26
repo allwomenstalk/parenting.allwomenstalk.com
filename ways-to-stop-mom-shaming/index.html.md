@@ -1,12 +1,12 @@
 ---
-title: "Doable Ways to Stop Mom Shaming Because We've All Had Enough ..."
-description: "Telling an Expecting Mother How Big She is; Do NOT Try to Touch the Belly without Permission; Do Not Try to One up Each Other with Birth Stories"
+title: "Doable Ways to Stop Mom Shaming Because We've All Had Enough"
+description: "I think we can all use some ways to stop mom shaming ."
 url: "https://parenting.allwomenstalk.com/ways-to-stop-mom-shaming/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-01-11"
 ---
 
-# Doable Ways to Stop Mom Shaming Because We've All Had Enough ...
+# Doable Ways to Stop Mom Shaming Because We've All Had Enough
 
 I think we can all use some **ways to stop mom shaming**. Being a new mother myself, I have heard and experienced all sorts of unwanted advice, comments, and just plain rude statements regarding my child, my appearance, or gasp, the way I choose to feed him. Unfortunately, these things happen and as much as we would like to avoid them, here are some easy **ways to stop mom shaming**. We have enough to worry about!
 
@@ -26,18 +26,18 @@ These are just a few ways that we can all try to be a little kinder to each othe
 
 ## Related Posts
 
-- [fight fare](https://inspiration.allwomenstalk.com/how-to-fight-fair-and-win/)
-- [how to deal with an argumentative child](https://parenting.allwomenstalk.com/helpful-ways-to-manage-an-argumentative-teen/)
-- [cut negativity](https://inspiration.allwomenstalk.com/how-to-cut-negative-people-from-your-life/)
-- [how to comfort a friend who got rejected](https://teen.allwomenstalk.com/how-to-comfort-a-friend-who-has-received-a-college-rejection-letter/)
 - [arguments at christmas](https://inspiration.allwomenstalk.com/how-to-avoid-causing-family-arguments-at-christmas/)
 - [how to make him stop cheating](https://love.allwomenstalk.com/ways-to-get-a-cheater-to-stop-cheating/)
-- [time to call off the engagement](https://love.allwomenstalk.com/how-to-call-off-an-engagement-with-class/)
-- [turtle syndrome](https://inspiration.allwomenstalk.com/how-to-handle-turtling-syndrome/)
+- [how to deal with an argumentative child](https://parenting.allwomenstalk.com/helpful-ways-to-manage-an-argumentative-teen/)
+- [how to comfort a friend who got rejected](https://teen.allwomenstalk.com/how-to-comfort-a-friend-who-has-received-a-college-rejection-letter/)
+- [fight fare](https://inspiration.allwomenstalk.com/how-to-fight-fair-and-win/)
+- [cut negativity](https://inspiration.allwomenstalk.com/how-to-cut-negative-people-from-your-life/)
 - [what is a bad kisser](https://love.allwomenstalk.com/how-to-deal-with-a-bad-kisser/)
 - [how do you know a fake person](https://inspiration.allwomenstalk.com/ways-to-know-if-a-nice-person-is-fake/)
-- [7 Tips on Being a Happier Mom ...](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
-- [10 Ways to Handle a Horrible Mother-in-Law ...](https://allwomenstalk.com/10-ways-to-handle-a-horrible-mother-in-law/)
+- [time to call off the engagement](https://love.allwomenstalk.com/how-to-call-off-an-engagement-with-class/)
+- [turtle syndrome](https://inspiration.allwomenstalk.com/how-to-handle-turtling-syndrome/)
+- [7 Tips on Being a Happier Mom](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
+- [10 Ways to Handle a Horrible Mother-in-Law](https://allwomenstalk.com/10-ways-to-handle-a-horrible-mother-in-law/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Methods of Birth Control ..."
-description: "Condoms; Oral Contraceptive Pill; Vasectomy; Sterilization; Intrauterine Device"
+title: "10 Methods of Birth Control"
+description: "Did you know that 38% of pregnancies across the world are unintended - approximately 80 million each year and of those 42 million are aborted (thanks to…"
 url: "https://parenting.allwomenstalk.com/methods-of-birth-control/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 10 Methods of Birth Control ...
+# 10 Methods of Birth Control
 
 Did you know that 38% of pregnancies across the world are unintended - approximately 80 million each year and of those 42 million are aborted (thanks to Wikipedia for that information). Admittedly most of these are in the developing world but unwanted pregnancies in the USA and UK are an issue because the vast majority involve teenage mothers – some 800,000 in America annually. This is actually one of the higher average rates globally. AND, they can all have been prevented with one of these 10 methods of birth control.
 
@@ -56,18 +56,18 @@ Top Photo Credit: [Oliwilken](https://www.flickr.com/photos/oliwilken/177745572/
 
 ## Related Posts
 
-- [7 Misconceptions about Birth Control ...](https://parenting.allwomenstalk.com/misconceptions-about-birth-control/)
-- [7 Consequences of Fetal Alcohol Syndrome ...](https://parenting.allwomenstalk.com/7-consequences-of-fetal-alcohol-syndrome/)
-- [8 Myths about ADHD ...](https://parenting.allwomenstalk.com/8-myths-about-adhd/)
-- [7 Pertinent Laser Eye Surgery Points to Consider ....](https://health.allwomenstalk.com/pertinent-laser-eye-surgery-points-to-consider/)
-- [10 Reasons to Get Regular Checkups ...](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
-- [5 Herbs to Take Caution with ...](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
-- [7 Scariest Invasive Surgeries ...](https://health.allwomenstalk.com/7-scariest-invasive-surgeries/)
-- [7 Horrible Diseases ...](https://health.allwomenstalk.com/7-horrible-diseases/)
-- [8 Things to Know about Antioxidants ...](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
-- [7 Prescription Drugs with Strange Side Effects ...](https://health.allwomenstalk.com/prescription-drugs-with-strange-side-effects/)
-- [10 Ways to Get Ready for Your Baby's Arrival ...](https://parenting.allwomenstalk.com/ways-to-get-ready-for-your-babys-arrival/)
-- [10 Ways to Sleep Better ...](https://health.allwomenstalk.com/ways-to-sleep-better/)
+- [7 Misconceptions about Birth Control](https://parenting.allwomenstalk.com/misconceptions-about-birth-control/)
+- [7 Consequences of Fetal Alcohol Syndrome](https://parenting.allwomenstalk.com/7-consequences-of-fetal-alcohol-syndrome/)
+- [8 Myths about ADHD](https://parenting.allwomenstalk.com/8-myths-about-adhd/)
+- [5 Herbs to Take Caution with](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
+- [7 Scariest Invasive Surgeries](https://health.allwomenstalk.com/7-scariest-invasive-surgeries/)
+- [7 Horrible Diseases](https://health.allwomenstalk.com/7-horrible-diseases/)
+- [7 Prescription Drugs with Strange Side Effects](https://health.allwomenstalk.com/prescription-drugs-with-strange-side-effects/)
+- [8 Things to Know about Antioxidants](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
+- [7 Pertinent Laser Eye Surgery Points to Consider](https://health.allwomenstalk.com/pertinent-laser-eye-surgery-points-to-consider/)
+- [10 Reasons to Get Regular Checkups](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
+- [10 Ways to Get Ready for Your Baby's Arrival](https://parenting.allwomenstalk.com/ways-to-get-ready-for-your-babys-arrival/)
+- [10 Ways to Sleep Better](https://health.allwomenstalk.com/ways-to-sleep-better/)
 
 ## Site Information
 

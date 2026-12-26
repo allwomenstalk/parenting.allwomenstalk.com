@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Might Be Finding It Hard to Conceive Your Second Child ..."
-description: "Undiagnosed Problem; Previous Surgery; Age; Your Partner; Weight"
+title: "7 Reasons You Might Be Finding It Hard to Conceive Your Second Child"
+description: "We often hear about the problems of infertility, but there is very little said about secondary infertility."
 url: "https://parenting.allwomenstalk.com/reasons-you-might-be-finding-it-hard-to-conceive-your-second-child/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2015-03-05"
 ---
 
-# 7 Reasons You Might Be Finding It Hard to Conceive Your Second Child ...
+# 7 Reasons You Might Be Finding It Hard to Conceive Your Second Child
 
 We often hear about the problems of infertility, but there is very little said about secondary infertility. This is when you have one child, but have problems getting pregnant second time around. It is both puzzling and upsetting when you may not have had any problems getting pregnant with your first child. But why may you experience secondary infertility? Here are some possible explanations …
 
@@ -42,18 +42,18 @@ Couples who are having problems conceiving their second child often get no sympa
 
 ## Related Posts
 
-- [7 Reasons the Single Life Beats Dating ...](https://love.allwomenstalk.com/reasons-the-single-life-beats-dating/)
+- [Here's Why You Shouldn't Mind Being Single](https://love.allwomenstalk.com/heres-why-you-shouldnt-mind-being-single/)
+- [7 Reasons You Shouldn't Be Afraid of Blushing](https://teen.allwomenstalk.com/reasons-you-shouldnt-be-afraid-of-blushing/)
+- [7 Reasons Not to Sweat the Small Stuff](https://inspiration.allwomenstalk.com/reasons-not-to-sweat-the-small-stuff/)
 - [loreal riche stylo infinite sky](https://lifestyle.allwomenstalk.com/this-is-why-multi-tasking-isnt-all-its-cracked-up-to-be/)
-- [Searching for the Big "O": Why You Aren't Finding ...](https://love.allwomenstalk.com/searching-for-the-big-o-why-you-arent-finding-it/)
-- [Here's Why You Shouldn't Mind Being Single ...](https://love.allwomenstalk.com/heres-why-you-shouldnt-mind-being-single/)
-- [7 Reasons You Shouldn't Be Afraid of Blushing ...](https://teen.allwomenstalk.com/reasons-you-shouldnt-be-afraid-of-blushing/)
-- [Do You Shower Every Day: 7 Compelling Reasons Not ...](https://skincare.allwomenstalk.com/do-you-shower-every-day-compelling-reasons-not-to/)
-- [7 Inexcusable Reasons for Staying in an Unhealthy ...](https://love.allwomenstalk.com/inexcusable-reasons-for-staying-in-an-unhealthy-relationship/)
-- [7 Reasons You Might Not Want a Promotion ...](https://money.allwomenstalk.com/reasons-you-might-not-want-a-promotion/)
-- [7 Reasons Not to Sweat the Small Stuff ...](https://inspiration.allwomenstalk.com/reasons-not-to-sweat-the-small-stuff/)
-- [7 Reasons to Love the Single Life for the Girls Wh...](https://love.allwomenstalk.com/things-to-enjoy-while-youre-still-single/)
-- [8 of the Worst Reasons to Get Pregnant ...](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
-- [7 Reasons Why Contraceptives Sometimes Fail ...](https://allwomenstalk.com/7-reasons-why-contraceptives-sometimes-fail/)
+- [Do You Shower Every Day: 7 Compelling Reasons Not to](https://skincare.allwomenstalk.com/do-you-shower-every-day-compelling-reasons-not-to/)
+- [7 Reasons the Single Life Beats Dating](https://love.allwomenstalk.com/reasons-the-single-life-beats-dating/)
+- [7 Reasons You Might Not Want a Promotion](https://money.allwomenstalk.com/reasons-you-might-not-want-a-promotion/)
+- [7 Inexcusable Reasons for Staying in an Unhealthy Relationship](https://love.allwomenstalk.com/inexcusable-reasons-for-staying-in-an-unhealthy-relationship/)
+- [Searching for the Big "O": Why You Aren't Finding It](https://love.allwomenstalk.com/searching-for-the-big-o-why-you-arent-finding-it/)
+- [7 Reasons to Love the Single Life for the Girls Who Haven't Found Mr. Right Yet](https://love.allwomenstalk.com/things-to-enjoy-while-youre-still-single/)
+- [8 of the Worst Reasons to Get Pregnant](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
+- [7 Reasons Why Contraceptives Sometimes Fail](https://allwomenstalk.com/7-reasons-why-contraceptives-sometimes-fail/)
 
 ## Site Information
 

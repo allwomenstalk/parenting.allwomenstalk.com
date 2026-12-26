@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on How to Stay Safe during a School Shooting to Share with Your Kids ..."
-description: "Report Any Threats; Listen to Adults; Hide; Stay Quiet; Escape"
+title: "7 Tips on How to Stay Safe during a School Shooting to Share with Your Kids"
+description: "Teaching my kids how to stay safe during a school shooting is something I would have never imagined before they were born."
 url: "https://parenting.allwomenstalk.com/tips-on-how-to-stay-safe-during-a-school-shooting-to-share-with-your-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2013-12-11"
 ---
 
-# 7 Tips on How to Stay Safe during a School Shooting to Share with Your Kids ...
+# 7 Tips on How to Stay Safe during a School Shooting to Share with Your Kids
 
 Teaching my kids how to stay safe during a school shooting is something I would have never imagined before they were born. I guess I was naive in thinking that school is the safest place for kids, despite living just minutes from Columbine High School. As it happens more often, I’ve decided that’s it imperative to give my kids these vital tips for how to stay safe during a school shooting.
 
@@ -42,18 +42,18 @@ Do school shootings scare you? It’s enough to make me want to home school my k
 
 ## Related Posts
 
-- [how to make christmas magical for 2 year old](https://parenting.allwomenstalk.com/ways-to-make-christmas-magical-for-your-kids/)
 - [things to do with your son](https://parenting.allwomenstalk.com/things-to-do-for-your-son-that-he-will-never-forget/)
 - [childs party](https://parenting.allwomenstalk.com/ways-to-get-through-your-childs-birthday-party-with-your-sanity-intact/)
-- [is it okay to be wrong](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-make-mistakes-as-a-parent/)
-- [seasonal holidays meaning](https://parenting.allwomenstalk.com/ways-your-kids-can-appreciate-the-true-meaning-of-the-holiday-season/)
-- [how to improve creativity in kids](https://parenting.allwomenstalk.com/ways-to-increase-creativity-in-your-kids/)
-- [protecting your child from cyberbullying](https://parenting.allwomenstalk.com/tips-on-how-to-protect-your-kids-from-cyberbullying/)
-- [how to build a child's self esteem](https://parenting.allwomenstalk.com/tips-on-how-to-help-build-your-childs-self-esteem/)
 - [communication tips for teens](https://parenting.allwomenstalk.com/tips-on-improving-communication-with-your-teenager/)
 - [nearest ballet classes](https://parenting.allwomenstalk.com/things-to-think-of-before-considering-ballet-classes-for-your-children/)
-- [7 Tips on Protecting Your Family ...](https://parenting.allwomenstalk.com/7-tips-on-protecting-your-family/)
-- [7 Tips to See if Your Child is Picked on in School...](https://allwomenstalk.com/7-tips-to-see-if-your-child-is-picked-on-in-school/)
+- [seasonal holidays meaning](https://parenting.allwomenstalk.com/ways-your-kids-can-appreciate-the-true-meaning-of-the-holiday-season/)
+- [how to make christmas magical for 2 year old](https://parenting.allwomenstalk.com/ways-to-make-christmas-magical-for-your-kids/)
+- [protecting your child from cyberbullying](https://parenting.allwomenstalk.com/tips-on-how-to-protect-your-kids-from-cyberbullying/)
+- [how to build a child's self esteem](https://parenting.allwomenstalk.com/tips-on-how-to-help-build-your-childs-self-esteem/)
+- [how to improve creativity in kids](https://parenting.allwomenstalk.com/ways-to-increase-creativity-in-your-kids/)
+- [is it okay to be wrong](https://parenting.allwomenstalk.com/reasons-why-its-okay-to-make-mistakes-as-a-parent/)
+- [7 Tips on Protecting Your Family](https://parenting.allwomenstalk.com/7-tips-on-protecting-your-family/)
+- [7 Tips to See if Your Child is Picked on in School](https://allwomenstalk.com/7-tips-to-see-if-your-child-is-picked-on-in-school/)
 
 ## Site Information
 

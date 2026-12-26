@@ -1,12 +1,12 @@
 ---
-title: "7 Tips to Make Vaccination Days Easier for Both Mom and Baby ..."
-description: "Take along Help; Free up Your Day; Don’t Let Baby Get Stiff; Give a Dose of Tylenol; Plan an Easy Meal That Day"
+title: "7 Tips to Make Vaccination Days Easier for Both Mom and Baby"
+description: "I think every mother would like to know how to make vaccination days easier. It is never any fun when your baby has to have shots."
 url: "https://parenting.allwomenstalk.com/tips-to-make-vaccination-days-easier-for-both-mom-and-baby/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips to Make Vaccination Days Easier for Both Mom and Baby ...
+# 7 Tips to Make Vaccination Days Easier for Both Mom and Baby
 
 I think every mother would like to know how to make vaccination days easier. It is never any fun when your baby has to have shots. You know they need them and you know that you are a good mom for having them done but let’s face it; they make for some hard days! Let these 7 tips help you to make vaccination days easier on both you and your baby.
 
@@ -42,18 +42,18 @@ Vaccination days are not the most fun days you will have but these 7 tips should
 
 ## Related Posts
 
-- [7 Ways to Run through Your Pregnancy Month by Mont...](https://running.allwomenstalk.com/ways-to-run-through-your-pregnancy/)
-- [7 Pregnant Running Stories That Will Inspire You ....](https://running.allwomenstalk.com/pregnant-running-stories-that-will-inspire-you/)
-- [9 Things to Remember if You're a First Time Mom .....](https://parenting.allwomenstalk.com/things-to-remember-if-youre-a-first-time-mom/)
-- [7 Postpartum Exercise Tips to Get the Best Body Po...](https://fitness.allwomenstalk.com/postpartum-exercise-tips-to-get-the-best-body-possible/)
-- [7 Interesting Lessons from a Midwife ...](https://parenting.allwomenstalk.com/interesting-lessons-from-a-midwife/)
-- [7 Ways to Have a Balanced Life as a Stay at Home M...](https://parenting.allwomenstalk.com/ways-to-have-a-balanced-life-as-a-stay-at-home-mom/)
-- [7 Essentials You Need to Have as Part of Your Mate...](https://fashion.allwomenstalk.com/essentials-you-need-to-have-as-part-of-your-maternity-wardrobe/)
 - [preggo selfie](https://parenting.allwomenstalk.com/awesome-reasons-to-take-preggo-selfies/)
-- [7 Tips for Running in Your Second Trimester ...](https://running.allwomenstalk.com/tips-for-running-in-your-second-trimester/)
-- [7 Things You Can do Now to Make Your Labor and Del...](https://parenting.allwomenstalk.com/things-you-can-do-now-to-make-your-labor-and-delivery-easier/)
-- [7 Simple Tips on Weaning Your Baby ...](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
-- [7 Ways to Help a Sick Child Feel Better ...](https://parenting.allwomenstalk.com/7-ways-to-help-a-sick-child-feel-better/)
+- [7 Ways to Run through Your Pregnancy Month by Month](https://running.allwomenstalk.com/ways-to-run-through-your-pregnancy/)
+- [7 Pregnant Running Stories That Will Inspire You](https://running.allwomenstalk.com/pregnant-running-stories-that-will-inspire-you/)
+- [7 Essentials You Need to Have as Part of Your Maternity Wardrobe](https://fashion.allwomenstalk.com/essentials-you-need-to-have-as-part-of-your-maternity-wardrobe/)
+- [7 Postpartum Exercise Tips to Get the Best Body Possible](https://fitness.allwomenstalk.com/postpartum-exercise-tips-to-get-the-best-body-possible/)
+- [9 Things to Remember if You're a First Time Mom](https://parenting.allwomenstalk.com/things-to-remember-if-youre-a-first-time-mom/)
+- [7 Tips for Running in Your Second Trimester](https://running.allwomenstalk.com/tips-for-running-in-your-second-trimester/)
+- [7 Ways to Have a Balanced Life as a Stay at Home Mom](https://parenting.allwomenstalk.com/ways-to-have-a-balanced-life-as-a-stay-at-home-mom/)
+- [7 Things You Can do Now to Make Your Labor and Delivery Easier](https://parenting.allwomenstalk.com/things-you-can-do-now-to-make-your-labor-and-delivery-easier/)
+- [7 Interesting Lessons from a Midwife](https://parenting.allwomenstalk.com/interesting-lessons-from-a-midwife/)
+- [7 Simple Tips on Weaning Your Baby](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
+- [7 Ways to Help a Sick Child Feel Better](https://parenting.allwomenstalk.com/7-ways-to-help-a-sick-child-feel-better/)
 
 ## Site Information
 

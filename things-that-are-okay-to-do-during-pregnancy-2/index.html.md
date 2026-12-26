@@ -1,12 +1,12 @@
 ---
-title: "7 Things That Are Okay to do during Pregnancy ..."
-description: "Exercise; Drink Coffee; Go Away; Eat Cold Cuts; Eat Fish"
+title: "7 Things That Are Okay to do during Pregnancy"
+description: "If you are pregnant, you are probably quite aware of the laundry list of things that you aren't allowed to do over this 9 month period; however, don't…"
 url: "https://parenting.allwomenstalk.com/things-that-are-okay-to-do-during-pregnancy-2/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2013-08-07"
 ---
 
-# 7 Things That Are Okay to do during Pregnancy ...
+# 7 Things That Are Okay to do during Pregnancy
 
 If you are pregnant, you are probably quite aware of the laundry list of things that you aren't allowed to do over this 9 month period; however, don't think that you aren't allowed to enjoy anything, because there are actually several things that are okay to do during pregnancy. While skydiving and eating sushi are things that definitely need to be shelved until post-baby, here's a look at some of the things that are okay to do during pregnancy.
 
@@ -42,18 +42,18 @@ When I was pregnant, I enjoyed all of these things, and my baby was born perfect
 
 ## Related Posts
 
-- [7 Ways to Prepare Your Firstborn for a Sibling ...](https://parenting.allwomenstalk.com/ways-to-prepare-your-firstborn-for-a-sibling/)
-- [7 Important Tips for Weaning That You Should Try ....](https://parenting.allwomenstalk.com/important-tips-for-weaning-that-you-should-try/)
+- [7 Crucial Tips for Getting Intimate after Pregnancy](https://parenting.allwomenstalk.com/tips-for-getting-intimate-after-pregnancy/)
+- [7 Ways You Change after You Have a Baby](https://parenting.allwomenstalk.com/ways-you-change-after-you-have-a-baby/)
+- [7 Ways to Get Back into Shape after Having a Baby](https://parenting.allwomenstalk.com/ways-to-get-back-into-shape-after-having-a-baby/)
+- [7 Ways to Prepare Your Firstborn for a Sibling](https://parenting.allwomenstalk.com/ways-to-prepare-your-firstborn-for-a-sibling/)
+- [7 Important Tips for Weaning That You Should Try](https://parenting.allwomenstalk.com/important-tips-for-weaning-that-you-should-try/)
+- [9 Ways to Prepare for Birth](https://parenting.allwomenstalk.com/ways-to-prepare-for-birth/)
+- [9 Things You Should Be Aware of when Pregnant](https://parenting.allwomenstalk.com/things-you-should-be-aware-of-when-pregnant/)
+- [7 Ways to Be like a Superfit Celebrity Mom](https://fitene.com/ways-to-be-like-a-superfit-celebrity-mom/)
+- [7 Important Reasons to Consider Natural Child Birth](https://parenting.allwomenstalk.com/important-reasons-to-consider-natural-child-birth/)
 - [hot sane single](https://parenting.allwomenstalk.com/things-every-single-mom-needs-to-stay-sane/)
-- [7 Important Reasons to Consider Natural Child Birt...](https://parenting.allwomenstalk.com/important-reasons-to-consider-natural-child-birth/)
-- [7 Ways to Be like a Superfit Celebrity Mom ...](https://fitene.com/ways-to-be-like-a-superfit-celebrity-mom/)
-- [7 Crucial Tips for Getting Intimate after Pregnanc...](https://parenting.allwomenstalk.com/tips-for-getting-intimate-after-pregnancy/)
-- [7 Ways You Change after You Have a Baby ...](https://parenting.allwomenstalk.com/ways-you-change-after-you-have-a-baby/)
-- [7 Ways to Get Back into Shape after Having a Baby ...](https://parenting.allwomenstalk.com/ways-to-get-back-into-shape-after-having-a-baby/)
-- [9 Things You Should Be Aware of when Pregnant ...](https://parenting.allwomenstalk.com/things-you-should-be-aware-of-when-pregnant/)
-- [9 Ways to Prepare for Birth ...](https://parenting.allwomenstalk.com/ways-to-prepare-for-birth/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [7 Great Tips for the Mommy-to-Be ...](https://parenting.allwomenstalk.com/7-great-tips-for-the-mommy-to-be/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [7 Great Tips for the Mommy-to-Be](https://parenting.allwomenstalk.com/7-great-tips-for-the-mommy-to-be/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Creative and Successful Ways of Dealing with Teenage Attitude ..."
-description: "Smile and Speak in a Pleasant Tone of Voice; Turn It Back on Them; Cut the Internet; Try a do-over; Laugh"
+title: "7 Creative and Successful Ways of Dealing with Teenage Attitude"
+description: "As a mother in the trenches of parenting teenagers, I feel I have learned some valuable wisdom in the ways of dealing with teenage attitude."
 url: "https://parenting.allwomenstalk.com/creative-and-successful-ways-of-dealing-with-teenage-attitude/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Creative and Successful Ways of Dealing with Teenage Attitude ...
+# 7 Creative and Successful Ways of Dealing with Teenage Attitude
 
 As a mother in the trenches of parenting teenagers, I feel I have learned some valuable wisdom in the ways of dealing with teenage attitude. I don’t think there is a perfect way to do this. It is a moment by moment, situation by situation thing where you just do your best. But I do hope my years of parenting teenagers can offer you some help in the best ways of dealing with teenage attitude.
 
@@ -42,18 +42,18 @@ Now it’s your turn. Share your secrets with me. How do you deal with teenage a
 
 ## Related Posts
 
-- [characteristics of a little child](https://lifestyle.allwomenstalk.com/characteristics-of-a-controlling-parent/)
-- [myths about parenting](https://parenting.allwomenstalk.com/popular-myths-about-parenting-that-arent-true/)
 - [spend time with grandparents quotes](https://parenting.allwomenstalk.com/reasons-your-kids-should-spend-time-with-their-grandparents/)
 - [spanking at work](https://parenting.allwomenstalk.com/alternatives-to-spanking-that-work/)
-- [what is food production?](https://food.allwomenstalk.com/ways-to-get-your-kids-interested-in-cooking/)
-- [oobleck recipe nz](https://parenting.allwomenstalk.com/gooey-science-experiments-to-do-with-your-kid/)
-- [how to deal with stubborn child](https://parenting.allwomenstalk.com/tips-for-dealing-with-a-stubborn-child/)
 - [how to start a babysitting service](https://money.allwomenstalk.com/simple-ways-to-start-your-own-babysitting-business/)
+- [how to deal with stubborn child](https://parenting.allwomenstalk.com/tips-for-dealing-with-a-stubborn-child/)
+- [oobleck recipe nz](https://parenting.allwomenstalk.com/gooey-science-experiments-to-do-with-your-kid/)
 - [parenting hacks](https://parenting.allwomenstalk.com/gentle-parenting-hacks-that-really-work/)
+- [characteristics of a little child](https://lifestyle.allwomenstalk.com/characteristics-of-a-controlling-parent/)
+- [what is food production?](https://food.allwomenstalk.com/ways-to-get-your-kids-interested-in-cooking/)
 - [why am i jealous of my stepchildren](https://parenting.allwomenstalk.com/tips-for-when-your-partner-is-jealous-of-your-child/)
-- [7 Ways to Be a Friendly Teenager ...](https://allwomenstalk.com/7-ways-to-be-a-friendly-teenager/)
-- [7 Tips on Controlling Your Attitude ...](https://allwomenstalk.com/7-tips-on-controlling-your-attitude/)
+- [myths about parenting](https://parenting.allwomenstalk.com/popular-myths-about-parenting-that-arent-true/)
+- [7 Ways to Be a Friendly Teenager](https://allwomenstalk.com/7-ways-to-be-a-friendly-teenager/)
+- [7 Tips on Controlling Your Attitude](https://allwomenstalk.com/7-tips-on-controlling-your-attitude/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "Is the Digital Age Good for Today's Kids ?"
-description: "Kids today are smarter than ever but…..are they overexposed to the digital age, social media and the like? Is the digital age good for today's kids ? Have you…"
+description: "are they overexposed to the digital age, social media and the like? Is the digital age good for today's kids ?"
 url: "https://parenting.allwomenstalk.com/is-the-digital-age-good-for-todays-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-10-19"
 ---
 
 # Is the Digital Age Good for Today's Kids ?
@@ -33,18 +33,18 @@ So what do you think? **Is the digital age good for today's kids**? In your opin
 
 ## Related Posts
 
-- [is college right for you](https://lifestyle.allwomenstalk.com/is-college-right-for-you/)
-- [Do Women Ever Talk about Premature Ejaculation ?](https://health.allwomenstalk.com/do-women-talk-about-premature-ejaculation/)
-- [what does confident mean](https://inspiration.allwomenstalk.com/what-does-it-mean-to-be-confident/)
-- [what does spring fever mean](https://lifestyle.allwomenstalk.com/do-you-have-spring-fever/)
 - [what do i want to est](https://food.allwomenstalk.com/what-do-you-want-to-eat/)
-- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/breakfast-around-the-world/)
-- [undermine apk](https://inspiration.allwomenstalk.com/do-you-undermine-sisterhood/)
+- [what does spring fever mean](https://lifestyle.allwomenstalk.com/do-you-have-spring-fever/)
+- [what does confident mean](https://inspiration.allwomenstalk.com/what-does-it-mean-to-be-confident/)
+- [Do Women Ever Talk about Premature Ejaculation ?](https://health.allwomenstalk.com/do-women-talk-about-premature-ejaculation/)
+- [is college right for you](https://lifestyle.allwomenstalk.com/is-college-right-for-you/)
 - [how many types jeans](https://fashion.allwomenstalk.com/how-many-types-of-jeans-do-you-own/)
 - [arebts](https://music.allwomenstalk.com/who-are-bts/)
 - [underfat balance](https://fitness.allwomenstalk.com/what-is-your-body-type/)
+- [undermine apk](https://inspiration.allwomenstalk.com/do-you-undermine-sisterhood/)
+- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/breakfast-around-the-world/)
 - [Sleepovers Are More Popular than MySpace?](https://allwomenstalk.com/sleepovers-are-more-popular-than-myspace/)
-- [Is the World a Playground? Finding Freedom for the...](https://allwomenstalk.com/is-the-world-a-playground-finding-freedom-for-the-kids/)
+- [Is the World a Playground? Finding Freedom for the Kids](https://allwomenstalk.com/is-the-world-a-playground-finding-freedom-for-the-kids/)
 
 ## Site Information
 

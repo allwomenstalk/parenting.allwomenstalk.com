@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Help Your Teen Build a Healthy Body Image ..."
-description: "Eat Together as a Family; Communicate; Monkey See Monkey do; Don’t Be Negative; Eat Right"
+title: "7 Ways to Help Your Teen Build a Healthy Body Image"
+description: "Most parents have to help their kids through various perceived crises and in terms of health, and well being, you’ll certainly want to be able to help…"
 url: "https://parenting.allwomenstalk.com/ways-to-help-your-teen-build-a-healthy-body-image/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Help Your Teen Build a Healthy Body Image ...
+# 7 Ways to Help Your Teen Build a Healthy Body Image
 
 Most parents have to help their kids through various perceived crises and in terms of health, and well being, you’ll certainly want to be able to help your teen build a healthy body image. Mass media and the onslaught of celeb mania means our teens are growing up in a world where they have been socialised to believe looks are everything. And while taking care of yourself is a good thing to instil in teens, there is a fine line between being body image conscious and obsession. Here are 7 ways to help your teen build a healthy body image:
 
@@ -42,18 +42,18 @@ It cannot be stressed enough how important the role of a parent is in helping te
 
 ## Related Posts
 
-- [7 Perfect Parenthood Planning Tips for LGBT Famili...](https://parenting.allwomenstalk.com/perfect-parenthood-planning-tips-for-lgbt-families/)
-- [7 Significant and Incredible Ways Music Benefits C...](https://music.allwomenstalk.com/significant-and-incredible-ways-music-benefits-children/)
-- [7 Ways to Get Your Kids Excited about School ...](https://parenting.allwomenstalk.com/ways-to-get-your-kids-excited-about-school/)
-- [9 Tips on How to Get Your Kids to Exercise ...](https://parenting.allwomenstalk.com/tips-on-how-to-get-your-kids-to-exercise/)
-- [7 Tips for Getting Your Kids Ready for the First D...](https://parenting.allwomenstalk.com/tips-for-getting-your-kids-ready-for-the-first-day-of-school/)
-- [how to stand up to your parents](https://lifestyle.allwomenstalk.com/easy-and-effective-ways-to-improve-your-relationship-with-your-parents/)
-- [7 Reasons to Talk about World Affairs with Your Ch...](https://parenting.allwomenstalk.com/reasons-to-talk-about-world-affairs-with-your-child/)
 - [raising healthy kids](https://parenting.allwomenstalk.com/key-tips-to-raising-healthy-kids-in-todays-world/)
-- [7 Quite Surprising Reasons Why Your Kids Lie to Yo...](https://parenting.allwomenstalk.com/quite-surprising-reasons-why-your-kids-lie-to-you/)
-- [while analyzing sonia's features, you noticed that...](https://parenting.allwomenstalk.com/tips-for-how-to-start-a-childcare-share-with-your-friends/)
-- [7 Ways to Improve Your Confidence ...](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
-- [7 Easy Ways to Be a Role Model ...](https://allwomenstalk.com/7-easy-ways-to-be-a-role-model/)
+- [7 Ways to Get Your Kids Excited about School](https://parenting.allwomenstalk.com/ways-to-get-your-kids-excited-about-school/)
+- [how to stand up to your parents](https://lifestyle.allwomenstalk.com/easy-and-effective-ways-to-improve-your-relationship-with-your-parents/)
+- [7 Significant and Incredible Ways Music Benefits Children](https://music.allwomenstalk.com/significant-and-incredible-ways-music-benefits-children/)
+- [7 Reasons to Talk about World Affairs with Your Child](https://parenting.allwomenstalk.com/reasons-to-talk-about-world-affairs-with-your-child/)
+- [7 Quite Surprising Reasons Why Your Kids Lie to You](https://parenting.allwomenstalk.com/quite-surprising-reasons-why-your-kids-lie-to-you/)
+- [while analyzing sonia's features, you noticed that she has a double chin. how can you use makeup to reduce the appearance of her double chin?](https://parenting.allwomenstalk.com/tips-for-how-to-start-a-childcare-share-with-your-friends/)
+- [7 Perfect Parenthood Planning Tips for LGBT Families](https://parenting.allwomenstalk.com/perfect-parenthood-planning-tips-for-lgbt-families/)
+- [7 Tips for Getting Your Kids Ready for the First Day of School](https://parenting.allwomenstalk.com/tips-for-getting-your-kids-ready-for-the-first-day-of-school/)
+- [9 Tips on How to Get Your Kids to Exercise](https://parenting.allwomenstalk.com/tips-on-how-to-get-your-kids-to-exercise/)
+- [7 Ways to Improve Your Confidence](https://allwomenstalk.com/7-ways-to-improve-your-confidence/)
+- [7 Easy Ways to Be a Role Model](https://allwomenstalk.com/7-easy-ways-to-be-a-role-model/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Habits to Teach Your Children ..."
-description: "Dental Hygiene; Exercise; Reading; Eating; Kindness"
+title: "7 Healthy Habits to Teach Your Children"
+description: "We all want our children to be happy and healthy, but how do we encourage that every day?"
 url: "https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Healthy Habits to Teach Your Children ...
+# 7 Healthy Habits to Teach Your Children
 
 We all want our children to be happy and healthy, but how do we encourage that every day? How can we teach our little ones the habits they’ll need to be healthy as they grow? I admit I don’t have it all figured out (who does?) but I do have some hints to share. Here are 7 healthy habits to teach your children… my children… all of our children!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [noam.armonn](https://www.flickr.com/photos/34974972@N04/44210
 
 ## Related Posts
 
-- [parenting questions](https://parenting.allwomenstalk.com/parenting-questions-answered/)
-- [teaching kids responsibility](https://parenting.allwomenstalk.com/7-ways-to-teach-kids-responsibility/)
-- [things we all do](https://parenting.allwomenstalk.com/30-things-many-children-like/)
-- [write any four problems that are faced by a workin...](https://parenting.allwomenstalk.com/8-horrifying-problems-faced-by-children-across-the-world/)
-- [what will you teach your children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [graduation thanks for parents](https://parenting.allwomenstalk.com/7-ways-to-thank-your-parents/)
-- [7 Tips on Planning a Fun Sleepover for Your Kid .....](https://parenting.allwomenstalk.com/7-tips-on-planning-a-fun-sleepover-for-your-kid/)
-- [7 Reasons Kids Need Chores ...](https://parenting.allwomenstalk.com/7-reasons-kids-need-chores/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [write any four problems that are faced by a working child](https://parenting.allwomenstalk.com/8-horrifying-problems-faced-by-children-across-the-world/)
+- [7 Tips on Planning a Fun Sleepover for Your Kid](https://parenting.allwomenstalk.com/7-tips-on-planning-a-fun-sleepover-for-your-kid/)
 - [shine for kids townsville](https://parenting.allwomenstalk.com/9-ways-to-help-your-child-shine-at-school/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
-- [7 Games to Keep Your Children Active ...](https://allwomenstalk.com/7-games-to-keep-your-children-active/)
+- [teaching kids responsibility](https://parenting.allwomenstalk.com/7-ways-to-teach-kids-responsibility/)
+- [graduation thanks for parents](https://parenting.allwomenstalk.com/7-ways-to-thank-your-parents/)
+- [parenting questions](https://parenting.allwomenstalk.com/parenting-questions-answered/)
+- [things we all do](https://parenting.allwomenstalk.com/30-things-many-children-like/)
+- [what will you teach your children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Reasons Kids Need Chores](https://parenting.allwomenstalk.com/7-reasons-kids-need-chores/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
+- [7 Games to Keep Your Children Active](https://allwomenstalk.com/7-games-to-keep-your-children-active/)
 
 ## Site Information
 

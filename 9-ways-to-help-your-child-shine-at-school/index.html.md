@@ -1,12 +1,12 @@
 ---
-title: "9 Ways to Help Your Child Shine at School ..."
-description: "Get the Scoop; Communicate with Their Teacher; Help Them with Homework; Read with Them; Develop Their Confidence"
+title: "9 Ways to Help Your Child Shine at School"
+description: "You are the key to your child’s success at school, much more important than their teacher or tutor or anyone else… while that may sound daunting, it’s…"
 url: "https://parenting.allwomenstalk.com/9-ways-to-help-your-child-shine-at-school/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 9 Ways to Help Your Child Shine at School ...
+# 9 Ways to Help Your Child Shine at School
 
 You are the key to your child’s success at school, much more important than their teacher or tutor or anyone else… while that may sound daunting, it’s doesn’t have to be… it’s an amazing opportunity to make an incredible impact, and it’s not terribly difficult - you just need to invest your time, wisely. Here are 9 ways to help your child shine at school, and not one of them is difficult, even with “new math.”
 
@@ -52,18 +52,18 @@ Top Photo Credit: [Christopher Futcher](https://www.flickr.com/photos/chrisfutch
 
 ## Related Posts
 
-- [topics for women to discuss](https://parenting.allwomenstalk.com/topics-to-discuss-with-your-daughter/)
-- [7 Reasons Kids Need Chores ...](https://parenting.allwomenstalk.com/7-reasons-kids-need-chores/)
-- [Moving a Child from a Booster Seat to Seat Belts.....](https://parenting.allwomenstalk.com/moving-a-child-from-a-booster-seat-to-seat-belts/)
-- [8 Games You Can Play with Your Kids ...](https://parenting.allwomenstalk.com/8-games-you-can-play-with-your-kids/)
 - [teaching kids responsibility](https://parenting.allwomenstalk.com/7-ways-to-teach-kids-responsibility/)
 - [graduation thanks for parents](https://parenting.allwomenstalk.com/7-ways-to-thank-your-parents/)
-- [chores for 9 year old](https://parenting.allwomenstalk.com/9-chores-your-kids-can-help-with/)
 - [parenting questions](https://parenting.allwomenstalk.com/parenting-questions-answered/)
 - [things we all do](https://parenting.allwomenstalk.com/30-things-many-children-like/)
 - [what will you teach your children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [7 Easy Ways to Boost Your Child's Education ...](https://parenting.allwomenstalk.com/7-easy-ways-to-boost-your-childs-education/)
-- [8 Ways to Motivate Your Child ...](https://parenting.allwomenstalk.com/8-ways-to-motivate-your-child/)
+- [7 Reasons Kids Need Chores](https://parenting.allwomenstalk.com/7-reasons-kids-need-chores/)
+- [chores for 9 year old](https://parenting.allwomenstalk.com/9-chores-your-kids-can-help-with/)
+- [topics for women to discuss](https://parenting.allwomenstalk.com/topics-to-discuss-with-your-daughter/)
+- [Moving a Child from a Booster Seat to Seat Belts](https://parenting.allwomenstalk.com/moving-a-child-from-a-booster-seat-to-seat-belts/)
+- [8 Games You Can Play with Your Kids](https://parenting.allwomenstalk.com/8-games-you-can-play-with-your-kids/)
+- [7 Easy Ways to Boost Your Child's Education](https://parenting.allwomenstalk.com/7-easy-ways-to-boost-your-childs-education/)
+- [8 Ways to Motivate Your Child](https://parenting.allwomenstalk.com/8-ways-to-motivate-your-child/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Are You Sexually Active? Lesser-Known Signs of Pregnancy You Should Know about ..."
-description: "Tiredness; Changes in Your Breasts; Spotting; Hyper Sensitive to Smells; Vivid Dreams"
+title: "Are You Sexually Active? Lesser-Known Signs of Pregnancy You Should Know about"
+description: "Everybody knows the main signs that you might be pregnant, but there are some other, less well-known indications as well."
 url: "https://parenting.allwomenstalk.com/are-you-sexually-active-lesser-known-signs-of-pregnancy-you-should-know-about/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Are You Sexually Active? Lesser\-Known Signs of Pregnancy You Should Know about ...
+# Are You Sexually Active? Lesser\-Known Signs of Pregnancy You Should Know about
 
 Everybody knows the main signs that you might be pregnant, but there are some other, less well-known indications as well. It's wise to know as early as possible that you might be pregnant, as you should stop taking certain medications, for example. Plus of course you will need to stop smoking and drinking alcohol. Here are some lesser-known signs of pregnancy that you should know about …
 
@@ -42,18 +42,18 @@ There are other symptoms of pregnancy, but every woman (and indeed, every pregna
 
 ## Related Posts
 
-- [Wise Words for 2️⃣0️⃣ Year Olds regarding Smart Se...](https://love.allwomenstalk.com/wise-words-about-sex-for-women-in-their-20s/)
 - [If You Started Having a Low Libido, Read This!](https://health.allwomenstalk.com/if-you-started-having-a-low-libido-read-this/)
-- [Natural Ways to Boost ⏫ Your Sex Drive , for when ...](https://love.allwomenstalk.com/natural-ways-to-boost-your-sex-life/)
-- [Classic Lies You've Been Told about Losing Your Vi...](https://health.allwomenstalk.com/classic-lies-youve-been-told-about-losing-your-virginity/)
-- [13 Libido Boosting Foods That'll Improve Your Sex ...](https://food.allwomenstalk.com/libido-boosting-foods-thatll-improve-your-sex-life/)
+- [Classic Lies You've Been Told about Losing Your Virginity](https://health.allwomenstalk.com/classic-lies-youve-been-told-about-losing-your-virginity/)
 - [safe sex facts](https://health.allwomenstalk.com/safe-sex-facts-about-condoms/)
-- [7 Ways Sex Isn't the Same after Having a Baby ...](https://parenting.allwomenstalk.com/ways-sex-changes-after-giving-birth/)
-- [Surefire Effective Tips for an Instant ⏱ Boost in ...](https://love.allwomenstalk.com/how-to-increase-your-sex-appeal/)
-- [7 Things You Don't Realize Are Ruining Your Sex Li...](https://love.allwomenstalk.com/things-that-are-ruining-your-sex-life/)
-- [Effective Ways to Avoid UTIs and STDs Every Sexual...](https://health.allwomenstalk.com/sex-precautions-thatll-save-you-from-utis-and-stds/)
-- [7 Things That Affect Your Sex Drive ...](https://health.allwomenstalk.com/7-things-that-affect-your-sex-drive/)
-- [9 Unexpected Things They Don't Tell You about Sex ...](https://love.allwomenstalk.com/unexpected-things-they-dont-tell-you-about-sex/)
+- [Effective Ways to Avoid UTIs and STDs Every Sexually Active Women Should Know](https://health.allwomenstalk.com/sex-precautions-thatll-save-you-from-utis-and-stds/)
+- [Surefire Effective Tips for an Instant ⏱ Boost in Sex Appeal](https://love.allwomenstalk.com/how-to-increase-your-sex-appeal/)
+- [Wise Words for 2️⃣0️⃣ Year Olds regarding Smart Sex 🤓](https://love.allwomenstalk.com/wise-words-about-sex-for-women-in-their-20s/)
+- [7 Things You Don't Realize Are Ruining Your Sex Life](https://love.allwomenstalk.com/things-that-are-ruining-your-sex-life/)
+- [Natural Ways to Boost ⏫ Your Sex Drive , for when You're Not "in the Mood" Too Often](https://love.allwomenstalk.com/natural-ways-to-boost-your-sex-life/)
+- [7 Ways Sex Isn't the Same after Having a Baby](https://parenting.allwomenstalk.com/ways-sex-changes-after-giving-birth/)
+- [13 Libido Boosting Foods That'll Improve Your Sex Life](https://food.allwomenstalk.com/libido-boosting-foods-thatll-improve-your-sex-life/)
+- [7 Things That Affect Your Sex Drive](https://health.allwomenstalk.com/7-things-that-affect-your-sex-drive/)
+- [9 Unexpected Things They Don't Tell You about Sex](https://love.allwomenstalk.com/unexpected-things-they-dont-tell-you-about-sex/)
 
 ## Site Information
 

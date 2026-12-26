@@ -1,12 +1,12 @@
 ---
-title: "7 Things My Parents Did That Made Me Who I Am ..."
-description: "Always Open; Family Dinners; Let Us Make Our Own Mistakes; Always There to Help; Financial Planning"
+title: "7 Things My Parents Did That Made Me Who I Am"
+description: "I am the oldest of four kids and while we may not have always gotten along with my parents, there are certain things my parents did that shaped us into…"
 url: "https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-03-23"
 ---
 
-# 7 Things My Parents Did That Made Me Who I Am ...
+# 7 Things My Parents Did That Made Me Who I Am
 
 I am the oldest of four kids and while we may not have always gotten along with my parents, there are certain things my parents did that shaped us into well-rounded individuals. The four of us are all incredibly different. My parents were always very encouraging when we were interested in certain activities such as sports, music, and writing. They made it easy to reach our full potential in whatever endeavor we chose. Whether we succeeded or failed, they were always there for us. Here are just a few of the things my parents did that I am extremely thankful for.
 
@@ -44,18 +44,18 @@ My parents have taught me a lot through the years and helped me grow into the pe
 
 ## Related Posts
 
-- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
-- [how to appreciate the small things in life](https://inspiration.allwomenstalk.com/little-things-in-life-to-appreciate/)
-- [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
-- [victorian etiquette for gentlemen](https://lifestyle.allwomenstalk.com/rules-of-victorian-etiquette-we-should-still-observe/)
-- [question about decision making](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
-- [secrets of happy people](https://lifestyle.allwomenstalk.com/new-secrets-of-happy-people/)
-- [someone who is always right](https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/)
 - [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
+- [secrets of happy people](https://lifestyle.allwomenstalk.com/new-secrets-of-happy-people/)
+- [victorian etiquette for gentlemen](https://lifestyle.allwomenstalk.com/rules-of-victorian-etiquette-we-should-still-observe/)
+- [how to appreciate the small things in life](https://inspiration.allwomenstalk.com/little-things-in-life-to-appreciate/)
 - [geeky glasses meaning](https://lifestyle.allwomenstalk.com/perks-of-being-a-nerd/)
+- [question about decision making](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
+- [someone who is always right](https://parenting.allwomenstalk.com/things-my-dad-is-always-right-about/)
 - [never take for granted quotes](https://inspiration.allwomenstalk.com/things-you-should-never-take-for-granted/)
-- [7 Things Being a Parent Has Taught Me ...](https://allwomenstalk.com/7-things-being-a-parent-has-taught-me/)
-- [10 Things That Make Me Happy ...](https://allwomenstalk.com/10-things-that-make-me-happy/)
+- [how to restore your faith in humanity](https://inspiration.allwomenstalk.com/things-that-will-restore-your-faith-in-humanity/)
+- [movies like clueless](https://movies.allwomenstalk.com/lessons-clueless-taught-me/)
+- [7 Things Being a Parent Has Taught Me](https://allwomenstalk.com/7-things-being-a-parent-has-taught-me/)
+- [10 Things That Make Me Happy](https://allwomenstalk.com/10-things-that-make-me-happy/)
 
 ## Site Information
 

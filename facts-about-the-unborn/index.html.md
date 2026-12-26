@@ -1,12 +1,12 @@
 ---
-title: "7 Facts about the Unborn ..."
-description: "Unborn Babies Can Experience Pain at 12 Weeks; At 20 Weeks, a Baby Can Recognize Mommy's Voice; Baby \"Breaths\" in the Womb; Unborn Babies Can Taste"
+title: "7 Facts about the Unborn"
+description: "I'm amongst the group of those that believe that from the moment a baby is conceived, it is a human being."
 url: "https://parenting.allwomenstalk.com/facts-about-the-unborn/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-21"
 ---
 
-# 7 Facts about the Unborn ...
+# 7 Facts about the Unborn
 
 I'm amongst the group of those that believe that from the moment a baby is conceived, it is a human being. And I really do not like it when people refer to an unborn child as a "fetus" rather than a "baby." For one, in just a matter of days, 22 to be exact, the baby's heart is already beating, and in a few weeks, it already looks like a tiny human. The development of a tiny baby within it's mother has always amazed me, how something practically microscopic can from a perfectly beautiful baby. It's utterly amazing! In this article, you will read 7 facts about the unborn that I think everyone should know! (I know for some, they may find I'm "biased" when it comes to pro-life, and indeed, that's probably the case. You have the freedom to take it or leave it.)
 
@@ -44,18 +44,18 @@ Top Photo Credit: [sparky05](https://www.flickr.com/photos/sparkys_joint/2233203
 
 ## Related Posts
 
-- [7 Facts about Cats ...](https://paranormal.allwomenstalk.com/7-facts-about-cats/)
-- [midwife facts](https://parenting.allwomenstalk.com/facts-about-midwifery/)
-- [5 Paranormal Definitions You Should Know …](https://paranormal.allwomenstalk.com/5-paranormal-definitions-you-should-know/)
-- [anole marriage](https://gardening.allwomenstalk.com/5-cool-facts-on-anoles/)
-- [10 Interesting Fruit Facts to Know ...](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
-- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
-- [7 Weird Pregnancy Facts ...](https://parenting.allwomenstalk.com/7-weird-pregnancy-facts/)
-- [is salvia the same as sage](https://gardening.allwomenstalk.com/5-facts-on-salvia/)
-- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
 - [theories about ghosts](https://paranormal.allwomenstalk.com/8-interesting-theories-about-ghosts/)
-- [5 Facts on Vampires ...](https://twilight.allwomenstalk.com/5-facts-on-vampires/)
-- [7 Facts on the United States ...](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
+- [7 Weird Pregnancy Facts](https://parenting.allwomenstalk.com/7-weird-pregnancy-facts/)
+- [midwife facts](https://parenting.allwomenstalk.com/facts-about-midwifery/)
+- [7 Facts about Cats](https://paranormal.allwomenstalk.com/7-facts-about-cats/)
+- [5 Paranormal Definitions You Should Know](https://paranormal.allwomenstalk.com/5-paranormal-definitions-you-should-know/)
+- [anole marriage](https://gardening.allwomenstalk.com/5-cool-facts-on-anoles/)
+- [is salvia the same as sage](https://gardening.allwomenstalk.com/5-facts-on-salvia/)
+- [10 Interesting Fruit Facts to Know](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
+- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
+- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
+- [5 Facts on Vampires](https://twilight.allwomenstalk.com/5-facts-on-vampires/)
+- [7 Facts on the United States](https://travel.allwomenstalk.com/7-facts-on-the-united-states/)
 
 ## Site Information
 

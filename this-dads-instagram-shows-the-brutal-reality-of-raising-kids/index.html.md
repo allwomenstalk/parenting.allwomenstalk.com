@@ -1,12 +1,12 @@
 ---
-title: "This Dad's Instagram Shows the Brutal Reality of Raising 4 Kids ..."
-description: "And Simon Hooper Doesn't Shy Away from Just How Infuriating Daddyhood Can Be"
+title: "This Dad's Instagram Shows the Brutal Reality of Raising 4 Kids"
+description: "I love being a dad, but that doesn't mean it doesn't have its difficulties."
 url: "https://parenting.allwomenstalk.com/this-dads-instagram-shows-the-brutal-reality-of-raising-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-31"
 ---
 
-# This Dad's Instagram Shows the Brutal Reality of Raising 4 Kids ...
+# This Dad's Instagram Shows the Brutal Reality of Raising 4 Kids
 
 I love being a dad, but that doesn't mean it doesn't have its difficulties. Like when my son comes into my bed after having a bad dream and I have to worry about him rolling off the side somehow. Or his need to take whatever food I give him and mush it into the carpet, or try and drink whatever scalding hot beverage I'm sipping on.
 
@@ -74,18 +74,18 @@ Source: [distractify.com](https://www.distractify.com/humor/2016/11/18/Z19O2Ky/d
 
 ## Related Posts
 
-- [mariano di vaio wedding](https://love.allwomenstalk.com/all-of-our-couplesgoals-can-be-fulfilled-when-you-check-out-the-photos-on-this-instagram/)
-- [how to become internet famous on instagram](https://celebs.allwomenstalk.com/this-is-how-to-become-famous-on-instagram/)
-- [fit body girl](https://fitness.allwomenstalk.com/hottest-fit-girls-that-will-have-you-motivated-af/)
-- [stylo eye conquest](https://makeup.allwomenstalk.com/fabulous-holiday-makeup-looks-on-instagram/)
-- [goddess hair dress](https://hair.allwomenstalk.com/the-ultimate-golden-goddess-to-check-out-on-instagram/)
-- [unicorn noodles](https://food.allwomenstalk.com/colorful-and-healthy-unicorn-noodles-on-ig-for-fit-and-fun-girls/)
-- [group christmas picture ideas](https://lifestyle.allwomenstalk.com/best-christmas-photo-ideas-for-your-insta/)
 - [jaw on the floor](https://beauty.allwomenstalk.com/this-photographer-will-have-your-jaw-on-the-floor-when-you-see-how-he-captures-beauty/)
+- [group christmas picture ideas](https://lifestyle.allwomenstalk.com/best-christmas-photo-ideas-for-your-insta/)
+- [fit body girl](https://fitness.allwomenstalk.com/hottest-fit-girls-that-will-have-you-motivated-af/)
+- [mariano di vaio wedding](https://love.allwomenstalk.com/all-of-our-couplesgoals-can-be-fulfilled-when-you-check-out-the-photos-on-this-instagram/)
+- [goddess hair dress](https://hair.allwomenstalk.com/the-ultimate-golden-goddess-to-check-out-on-instagram/)
+- [how to become internet famous on instagram](https://celebs.allwomenstalk.com/this-is-how-to-become-famous-on-instagram/)
 - [couplesgoals](https://parenting.allwomenstalk.com/that-beautiful-moment-when-your-couplesgoals-become-famgoals/)
-- [5 Facts on Scene Kids ...](https://twilight.allwomenstalk.com/5-facts-on-scene-kids/)
-- [6 Things Celebrity Parents Tweet about ...](https://parenting.allwomenstalk.com/things-celebrity-parents-tweet-about/)
-- [7 Ways Reality TV Ruins Relationships ...](https://love.allwomenstalk.com/ways-reality-tv-ruins-relationships/)
+- [unicorn noodles](https://food.allwomenstalk.com/colorful-and-healthy-unicorn-noodles-on-ig-for-fit-and-fun-girls/)
+- [stylo eye conquest](https://makeup.allwomenstalk.com/fabulous-holiday-makeup-looks-on-instagram/)
+- [5 Facts on Scene Kids](https://twilight.allwomenstalk.com/5-facts-on-scene-kids/)
+- [6 Things Celebrity Parents Tweet about](https://parenting.allwomenstalk.com/things-celebrity-parents-tweet-about/)
+- [7 Ways Reality TV Ruins Relationships](https://love.allwomenstalk.com/ways-reality-tv-ruins-relationships/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Tips for Real Teen Moms ..."
-description: "Stay in School; Don’t Be Afraid to Ask for Help; Get Legal; Get Medical Attention; Take It One Day, or One Hour, at a Time"
+title: "9 Tips for Real Teen Moms"
+description: "Having been a teen mom myself, I know how hard it can be."
 url: "https://parenting.allwomenstalk.com/9-tips-for-real-teen-moms/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 9 Tips for Real Teen Moms ...
+# 9 Tips for Real Teen Moms
 
 Having been a teen mom myself, I know how hard it can be. But while I often wish I could have done things differently for my daughters, I wouldn’t change it for the world. I loathe the way reality shows make teen motherhood look - it’s not realistic at all! - so I’ve decided to do something that is a little more useful and supportive. Here are 9 tips for real teen moms.
 
@@ -52,18 +52,18 @@ Top Photo Credit: [Chantel Baggley](https://www.flickr.com/photos/29175012@N03/5
 
 ## Related Posts
 
-- [7 Things a Pregnant Woman Needs in Her Diet ...](https://parenting.allwomenstalk.com/things-a-pregnant-woman-needs-in-her-diet/)
-- [mommy tips](https://parenting.allwomenstalk.com/7-great-tips-for-the-mommy-to-be/)
 - [when to buy a crib](https://parenting.allwomenstalk.com/7-things-to-consider-before-buying-a-baby-crib/)
-- [10 Newborn Essentials ...](https://parenting.allwomenstalk.com/newborn-essentials/)
-- [new mom things to know](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
-- [7 Most Popular Pregnancy Myths ...](https://parenting.allwomenstalk.com/7-most-popular-pregnancy-myths/)
-- [tricks to get pregnant fast](https://parenting.allwomenstalk.com/tried-ways-to-get-pregnant-fast/)
-- [how to introduce avocado to baby](https://parenting.allwomenstalk.com/easy-ways-to-use-avocados-as-babys-first-food/)
-- [best books on pregnancy and parenting](https://parenting.allwomenstalk.com/8-great-books-for-pregnant-moms/)
 - [10 facts about breastfeeding](https://parenting.allwomenstalk.com/10-facts-on-breast-feeding/)
-- [7 Secrets of Motherhood ...](https://parenting.allwomenstalk.com/7-secrets-of-motherhood/)
-- [8 Things You Need to Know about Your Teen ...](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
+- [7 Most Popular Pregnancy Myths](https://parenting.allwomenstalk.com/7-most-popular-pregnancy-myths/)
+- [best books on pregnancy and parenting](https://parenting.allwomenstalk.com/8-great-books-for-pregnant-moms/)
+- [how to introduce avocado to baby](https://parenting.allwomenstalk.com/easy-ways-to-use-avocados-as-babys-first-food/)
+- [7 Things a Pregnant Woman Needs in Her Diet](https://parenting.allwomenstalk.com/things-a-pregnant-woman-needs-in-her-diet/)
+- [tricks to get pregnant fast](https://parenting.allwomenstalk.com/tried-ways-to-get-pregnant-fast/)
+- [mommy tips](https://parenting.allwomenstalk.com/7-great-tips-for-the-mommy-to-be/)
+- [new mom things to know](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
+- [10 Newborn Essentials](https://parenting.allwomenstalk.com/newborn-essentials/)
+- [7 Secrets of Motherhood](https://parenting.allwomenstalk.com/7-secrets-of-motherhood/)
+- [8 Things You Need to Know about Your Teen](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
 
 ## Site Information
 

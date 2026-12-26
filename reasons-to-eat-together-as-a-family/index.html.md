@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Eat Together as a Family ..."
-description: "Family Time; Talking; Manners; Better Food; Relaxed Meals"
+title: "7 Reasons to Eat Together as a Family"
+description: "What are the reasons to eat together as a family?"
 url: "https://parenting.allwomenstalk.com/reasons-to-eat-together-as-a-family/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-14"
 ---
 
-# 7 Reasons to Eat Together as a Family ...
+# 7 Reasons to Eat Together as a Family
 
 What are the reasons to eat together as a family? Family meals seem to be out of fashion these days, with the differing timetables that many family members have. But it's worth organising your schedule so that you can eat together as a family at least some of the time. Here are some of the reasons to eat together as a family …
 
@@ -42,17 +42,17 @@ Sitting down to eat as a family is sometimes seen as an old-fashioned habit. But
 
 ## Related Posts
 
-- [cultural exchange programs](https://travel.allwomenstalk.com/reasons-to-participate-in-an-exchange-program/)
-- [looking forward to new year](https://inspiration.allwomenstalk.com/reasons-to-look-forward-to-january/)
 - [wedding](https://wedding.allwomenstalk.com/reasons-to-get-married-in-december/)
-- [benefits of small town living](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-small-city/)
 - [christmas fireworks hong kong](https://travel.allwomenstalk.com/reasons-to-visit-hong-kong-disneyland-at-christmas/)
-- [early december meaning](https://lifestyle.allwomenstalk.com/reasons-december-is-the-best-month-of-the-year/)
 - [is technology a blessing or curse](https://lifestyle.allwomenstalk.com/reasons-technology-is-both-a-blessing-and-a-curse/)
-- [guest experience lead](https://money.allwomenstalk.com/reasons-to-take-a-lower-paying-job/)
+- [early december meaning](https://lifestyle.allwomenstalk.com/reasons-december-is-the-best-month-of-the-year/)
+- [cultural exchange programs](https://travel.allwomenstalk.com/reasons-to-participate-in-an-exchange-program/)
+- [benefits of small town living](https://lifestyle.allwomenstalk.com/benefits-of-living-in-a-small-city/)
+- [looking forward to new year](https://inspiration.allwomenstalk.com/reasons-to-look-forward-to-january/)
 - [should i have a personal website](https://apps.allwomenstalk.com/reasons-to-have-a-personal-website/)
 - [house party new years](https://lifestyle.allwomenstalk.com/reasons-to-have-a-house-party-on-new-years-eve/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [guest experience lead](https://money.allwomenstalk.com/reasons-to-take-a-lower-paying-job/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
 - [The Importance of Eating as a Family](https://allwomenstalk.com/the-importance-of-eating-as-a-family/)
 
 ## Site Information

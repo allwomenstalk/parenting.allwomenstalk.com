@@ -1,12 +1,12 @@
 ---
-title: "8 Tips on How to Cope with a Moody Teen ..."
-description: "Passing Phase; Remember What It Was like!; Hormones; Ignore; Find out if There's a Problem"
+title: "8 Tips on How to Cope with a Moody Teen"
+description: "Every parent will need to know how to cope with a moody teen. It's an inevitable phase of growing up."
 url: "https://parenting.allwomenstalk.com/tips-on-how-to-cope-with-a-moody-teen/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Tips on How to Cope with a Moody Teen ...
+# 8 Tips on How to Cope with a Moody Teen
 
 Every parent will need to know how to cope with a moody teen. It's an inevitable phase of growing up. Fortunately it does pass, even if it seems as though your delightful little cherub has mutated into the spawn of the devil. So here are some tips on how to cope with a moody teen and still keep your sanity …
 
@@ -46,18 +46,18 @@ By the time you are old enough to be the parent of a teen, it is easy to forget 
 
 ## Related Posts
 
-- [8 Tips for Shopping with Kids ...](https://parenting.allwomenstalk.com/tips-for-shopping-with-kids/)
-- [9 Ways to Have a Better Relationship with Your Tee...](https://parenting.allwomenstalk.com/ways-to-have-a-better-relationship-with-your-teenager/)
-- [how to bond with your stepfamily](https://parenting.allwomenstalk.com/steps-to-building-a-bond-with-step-children/)
-- [8 Tips on How to Teach Your Kids about Money ...](https://money.allwomenstalk.com/tips-on-how-to-teach-your-kids-about-money/)
-- [7 Reasons Why It's Important for Kids to Read ...](https://lifestyle.allwomenstalk.com/reasons-why-its-important-for-kids-to-read/)
 - [how to teach preschoolers the alphabet](https://parenting.allwomenstalk.com/ways-to-teach-preschoolers-the-alphabet/)
-- [10 Simple Ways to Have Lots of Fun with Your Kids ...](https://parenting.allwomenstalk.com/simple-ways-to-have-lots-of-fun-with-your-kids/)
-- [Hotlines for Teenagers Needing Help ...](https://health.allwomenstalk.com/places-that-help-teenagers/)
-- [7 Ways to Show Your Kids Some Love This Week ...](https://parenting.allwomenstalk.com/ways-to-show-your-kids-some-love-this-week/)
+- [Hotlines for Teenagers Needing Help](https://health.allwomenstalk.com/places-that-help-teenagers/)
+- [8 Tips for Shopping with Kids](https://parenting.allwomenstalk.com/tips-for-shopping-with-kids/)
 - [why do kids throw tantrums](https://parenting.allwomenstalk.com/ways-to-teach-your-children-not-to-throw-tantrums/)
-- [8 Tips for Taking Control of Your Life ...](https://lifestyle.allwomenstalk.com/tips-for-taking-control-of-your-life/)
-- [8 Tips on How to Fix a Relationship ...](https://love.allwomenstalk.com/tips-on-how-to-fix-a-relationship/)
+- [9 Ways to Have a Better Relationship with Your Teenager](https://parenting.allwomenstalk.com/ways-to-have-a-better-relationship-with-your-teenager/)
+- [how to bond with your stepfamily](https://parenting.allwomenstalk.com/steps-to-building-a-bond-with-step-children/)
+- [7 Ways to Show Your Kids Some Love This Week](https://parenting.allwomenstalk.com/ways-to-show-your-kids-some-love-this-week/)
+- [10 Simple Ways to Have Lots of Fun with Your Kids](https://parenting.allwomenstalk.com/simple-ways-to-have-lots-of-fun-with-your-kids/)
+- [7 Reasons Why It's Important for Kids to Read](https://lifestyle.allwomenstalk.com/reasons-why-its-important-for-kids-to-read/)
+- [8 Tips on How to Teach Your Kids about Money](https://money.allwomenstalk.com/tips-on-how-to-teach-your-kids-about-money/)
+- [8 Tips for Taking Control of Your Life](https://lifestyle.allwomenstalk.com/tips-for-taking-control-of-your-life/)
+- [8 Tips on How to Fix a Relationship](https://love.allwomenstalk.com/tips-on-how-to-fix-a-relationship/)
 
 ## Site Information
 

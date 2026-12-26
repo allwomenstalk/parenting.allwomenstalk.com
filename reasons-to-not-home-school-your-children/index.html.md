@@ -1,12 +1,12 @@
 ---
-title: "8 Reasons to Not Home School Your Children ..."
-description: "Structure, Discipline and Time Management; What Qualifies a Parent to Be a Teacher?; Objective and Practical Application; Assessing the Student"
+title: "8 Reasons to Not Home School Your Children"
+description: "I thought it was only right that I present the reasons for not home schooling given that I had already written reasons in its favor."
 url: "https://parenting.allwomenstalk.com/reasons-to-not-home-school-your-children/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2012-12-18"
 ---
 
-# 8 Reasons to Not Home School Your Children ...
+# 8 Reasons to Not Home School Your Children
 
 I thought it was only right that I present the reasons for not home schooling given that I had already written reasons in its favor. There are disadvantages of home schooling that need to be considered alongside the positive arguments expressed in the earlier article. Let’s take a look at some of the main reasons for not home schooling your children.
 
@@ -46,18 +46,18 @@ I believe the above reasons for not home schooling are far from comprehensive, b
 
 ## Related Posts
 
-- [7 Reasons Why Settling down Can Wait ...](https://love.allwomenstalk.com/reasons-why-settling-down-can-wait/)
+- [8 Solid Reasons Not to Feel Guilty](https://lifestyle.allwomenstalk.com/solid-reasons-not-to-feel-guilty/)
 - [worst reasons to get married](https://wedding.allwomenstalk.com/worst-reasons-to-get-married/)
-- [7 Reasons Not to Drink as a Teen ...](https://health.allwomenstalk.com/reasons-not-to-drink-as-a-teen/)
-- [7 Reasons to Wait to Say I Love You ...](https://love.allwomenstalk.com/reasons-to-wait-to-say-i-love-you/)
-- [8 Solid Reasons Not to Feel Guilty ...](https://lifestyle.allwomenstalk.com/solid-reasons-not-to-feel-guilty/)
-- [7 Reasons Why Your Mortgage Application Was Denied...](https://money.allwomenstalk.com/reasons-why-your-mortgage-application-was-denied/)
-- [7 Top Causes of Road Rage ...](https://travel.allwomenstalk.com/top-causes-of-road-rage/)
-- [7 Reasons Why You Are Attracting Mr. Wrong ...](https://love.allwomenstalk.com/reasons-why-you-are-attracting-mr-wrong/)
+- [7 Reasons Why Your Mortgage Application Was Denied](https://money.allwomenstalk.com/reasons-why-your-mortgage-application-was-denied/)
+- [7 Reasons to Wait to Say I Love You](https://love.allwomenstalk.com/reasons-to-wait-to-say-i-love-you/)
+- [7 Top Causes of Road Rage](https://travel.allwomenstalk.com/top-causes-of-road-rage/)
 - [single and awesome](https://love.allwomenstalk.com/reasons-why-being-single-is-awesome/)
-- [8 Reasons to Avoid Drinking Too Much Coffee ...](https://health.allwomenstalk.com/reasons-to-avoid-drinking-too-much-coffee/)
-- [7 Reasons Children do Not Want to Go to School ...](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
-- [7 Reasons to Ignore Advice on Parenting ...](https://parenting.allwomenstalk.com/7-reasons-to-ignore-advice-on-parenting/)
+- [8 Reasons to Avoid Drinking Too Much Coffee](https://health.allwomenstalk.com/reasons-to-avoid-drinking-too-much-coffee/)
+- [7 Reasons Not to Drink as a Teen](https://health.allwomenstalk.com/reasons-not-to-drink-as-a-teen/)
+- [7 Reasons Why You Are Attracting Mr. Wrong](https://love.allwomenstalk.com/reasons-why-you-are-attracting-mr-wrong/)
+- [7 Reasons Why Settling down Can Wait](https://love.allwomenstalk.com/reasons-why-settling-down-can-wait/)
+- [7 Reasons Children do Not Want to Go to School](https://parenting.allwomenstalk.com/7-reasons-children-do-not-want-to-go-to-school/)
+- [7 Reasons to Ignore Advice on Parenting](https://parenting.allwomenstalk.com/7-reasons-to-ignore-advice-on-parenting/)
 
 ## Site Information
 

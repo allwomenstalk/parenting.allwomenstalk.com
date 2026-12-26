@@ -1,12 +1,12 @@
 ---
-title: "7 Weird Pregnancy Facts ..."
-description: "The Uterus Stretches up to 500 Times Its Normal Size; Your Feet Can Expand a Whole Shoe Size; Eating Fish Can Give Your Baby a Mental Head Start"
+title: "7 Weird Pregnancy Facts"
+description: "Pregnancy is a strange thing in itself, in the way it can completely alter a woman's body."
 url: "https://parenting.allwomenstalk.com/7-weird-pregnancy-facts/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Weird Pregnancy Facts ...
+# 7 Weird Pregnancy Facts
 
 Pregnancy is a strange thing in itself, in the way it can completely alter a woman's body. Physical and emotional changes can be subtle or off the wall, depending on the woman going through the pregnancy. Here are 7 weird pregnancy facts I came across. I hope you find them entertaining and informative at the same time.
 
@@ -44,18 +44,18 @@ Top Photo Credit: _marjanhols_
 
 ## Related Posts
 
-- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
-- [7 Facts about Cats ...](https://paranormal.allwomenstalk.com/7-facts-about-cats/)
-- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
-- [is salvia the same as sage](https://gardening.allwomenstalk.com/5-facts-on-salvia/)
-- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
-- [10 Interesting Fruit Facts to Know ...](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
 - [midwife facts](https://parenting.allwomenstalk.com/facts-about-midwifery/)
-- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
-- [5 Paranormal Definitions You Should Know …](https://paranormal.allwomenstalk.com/5-paranormal-definitions-you-should-know/)
+- [7 Facts about Cats](https://paranormal.allwomenstalk.com/7-facts-about-cats/)
+- [5 Paranormal Definitions You Should Know](https://paranormal.allwomenstalk.com/5-paranormal-definitions-you-should-know/)
 - [anole marriage](https://gardening.allwomenstalk.com/5-cool-facts-on-anoles/)
-- [7 Most Popular Pregnancy Myths ...](https://parenting.allwomenstalk.com/7-most-popular-pregnancy-myths/)
-- [7 Pregnancy Facts You Should Know ...](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
+- [is salvia the same as sage](https://gardening.allwomenstalk.com/5-facts-on-salvia/)
+- [10 Interesting Fruit Facts to Know](https://diet.allwomenstalk.com/interesting-fruit-facts-to-know/)
+- [interesting facts about christmas trees](https://gardening.allwomenstalk.com/5-facts-on-the-christmas-tree/)
+- [adrienne frantz](https://celebs.allwomenstalk.com/7-facts-on-adrienne-frantz/)
+- [fun facts about pasta](https://food.allwomenstalk.com/absolutely-surprising-pasta-facts-you-might-not-know/)
+- [blue tongue skink birth](https://gardening.allwomenstalk.com/5-cool-facts-on-the-blue-tongued-skink/)
+- [7 Most Popular Pregnancy Myths](https://parenting.allwomenstalk.com/7-most-popular-pregnancy-myths/)
+- [7 Pregnancy Facts You Should Know](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
 
 ## Site Information
 

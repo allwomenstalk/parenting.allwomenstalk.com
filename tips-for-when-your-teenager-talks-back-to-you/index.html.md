@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for when Your Teenager Talks Back to You ..."
-description: "Prevent It by Having Rules in Place; Understand That They Are Upset; Breathe through It; Make Them Rephrase Their Words; Give Consequences"
+title: "7 Tips for when Your Teenager Talks Back to You"
+description: "It is difficult to know what to do when your teenager talks back to you."
 url: "https://parenting.allwomenstalk.com/tips-for-when-your-teenager-talks-back-to-you/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for when Your Teenager Talks Back to You ...
+# 7 Tips for when Your Teenager Talks Back to You
 
 It is difficult to know what to do when your [teenager](https://parenting.allwomenstalk.com/teenage-phases-your-daughter-may-go-through/) talks back to you. This behavior seems to have the ability to make the calmest of parents seethe with fury. But what are the best ways to actually handle this situation? As a mom going through raising teenagers, let me share what I am learning works best when your teenager talks back.
 
@@ -42,18 +42,18 @@ It takes effort, patience and sometimes creativity to deal with teenagers. What 
 
 ## Related Posts
 
-- [7 Ways to Make Errands Less Stressful when You Hav...](https://parenting.allwomenstalk.com/ways-to-make-errands-less-stressful-when-you-have-children/)
-- [7 Ways to Keep Your Kids Safe Anywhere ...](https://parenting.allwomenstalk.com/ways-to-keep-your-kids-safe-anywhere/)
-- [7 Very Important Things to Look for in a Day Care ...](https://parenting.allwomenstalk.com/very-important-things-to-look-for-in-a-day-care-center/)
-- [7 Ways to Stop Having Bedtime Battles with Your Ch...](https://parenting.allwomenstalk.com/ways-to-stop-having-bedtime-battles-with-your-children/)
-- [7 Signs Your Child is Ready for Contact Lenses ...](https://parenting.allwomenstalk.com/signs-your-child-is-ready-for-contact-lenses/)
-- [7 Tips on How Not to Yell at Your Child ...](https://parenting.allwomenstalk.com/tips-on-how-not-to-yell-at-your-child/)
-- [7 Things to do when Giving Your Kid the Sex Talk ....](https://parenting.allwomenstalk.com/things-to-do-when-giving-your-kid-the-sex-talk/)
-- [7 Things Every Parent Should Know about CyberBully...](https://parenting.allwomenstalk.com/things-every-parent-should-know-about-cyber-bullying/)
-- [10 Ways to Survive Your Child's Teen Years ...](https://parenting.allwomenstalk.com/ways-to-survive-your-childs-teen-years/)
-- [7 Ways of Helping Your Child Understand What Your ...](https://parenting.allwomenstalk.com/ways-of-helping-your-child-understand-what-your-divorce-means-for-them/)
-- [7 Tips on Raising Teenage Boys ...](https://allwomenstalk.com/7-tips-on-raising-teenage-boys/)
-- [7 Tips on Keeping Your Teen Safe ...](https://allwomenstalk.com/7-tips-on-keeping-your-teen-safe/)
+- [7 Ways to Make Errands Less Stressful when You Have Children](https://parenting.allwomenstalk.com/ways-to-make-errands-less-stressful-when-you-have-children/)
+- [7 Very Important Things to Look for in a Day Care Center](https://parenting.allwomenstalk.com/very-important-things-to-look-for-in-a-day-care-center/)
+- [7 Signs Your Child is Ready for Contact Lenses](https://parenting.allwomenstalk.com/signs-your-child-is-ready-for-contact-lenses/)
+- [7 Things to do when Giving Your Kid the Sex Talk](https://parenting.allwomenstalk.com/things-to-do-when-giving-your-kid-the-sex-talk/)
+- [10 Ways to Survive Your Child's Teen Years](https://parenting.allwomenstalk.com/ways-to-survive-your-childs-teen-years/)
+- [7 Ways of Helping Your Child Understand What Your Divorce Means for Them](https://parenting.allwomenstalk.com/ways-of-helping-your-child-understand-what-your-divorce-means-for-them/)
+- [7 Ways to Keep Your Kids Safe Anywhere](https://parenting.allwomenstalk.com/ways-to-keep-your-kids-safe-anywhere/)
+- [7 Ways to Stop Having Bedtime Battles with Your Children](https://parenting.allwomenstalk.com/ways-to-stop-having-bedtime-battles-with-your-children/)
+- [7 Tips on How Not to Yell at Your Child](https://parenting.allwomenstalk.com/tips-on-how-not-to-yell-at-your-child/)
+- [7 Things Every Parent Should Know about CyberBullying](https://parenting.allwomenstalk.com/things-every-parent-should-know-about-cyber-bullying/)
+- [7 Tips on Raising Teenage Boys](https://allwomenstalk.com/7-tips-on-raising-teenage-boys/)
+- [7 Tips on Keeping Your Teen Safe](https://allwomenstalk.com/7-tips-on-keeping-your-teen-safe/)
 
 ## Site Information
 

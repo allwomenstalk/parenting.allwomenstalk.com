@@ -1,12 +1,12 @@
 ---
-title: "7 Fun and Special Mom and Son Date Ideas ..."
-description: "Cook a Special Meal Together; Watch His Favorite Movie and Snuggle; Surprise Him by Visiting a Toy Store for Something New"
+title: "7 Fun and Special Mom and Son Date Ideas"
+description: "I absolutely love the idea of spending focused time with my son and having special mom and son date ideas to act on throughout the month."
 url: "https://parenting.allwomenstalk.com/fun-and-special-mom-and-son-date-ideas/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2014-03-11"
 ---
 
-# 7 Fun and Special Mom and Son Date Ideas ...
+# 7 Fun and Special Mom and Son Date Ideas
 
 I absolutely love the idea of spending focused time with my son and having special mom and son date ideas to act on throughout the month. There's something so unique and rewarding about setting aside special moments of intentional play that show your sweet boy that you love him deeply. Sometimes it can be challenging to come up with mom and son date ideas that are interesting, not too expensive and also worthwhile. Here are some idea for you and your boy that I think you'll enjoy!
 
@@ -42,18 +42,18 @@ As children get older and others are added to the family, it can be hard to main
 
 ## Related Posts
 
-- [date ideas for broke couples](https://love.allwomenstalk.com/fun-date-ideas-you-can-do-on-a-25-budget/)
-- [7 Exciting Things about Spring That You Can Start ...](https://lifestyle.allwomenstalk.com/exciting-things-about-spring-that-you-can-start-looking-forward-to/)
-- [7 Wonderful Ways to Celebrate Life ...](https://inspiration.allwomenstalk.com/wonderful-ways-to-celebrate-life/)
-- [7 Places to Get Free Stuff on Your Birthday ...](https://money.allwomenstalk.com/places-to-get-free-stuff-on-your-birthday/)
-- [fun places to go in brooklyn](https://travel.allwomenstalk.com/fun-things-to-do-in-brooklyn/)
-- [7 Super Perfect Ways to Celebrate St. Patrick's Da...](https://lifestyle.allwomenstalk.com/super-perfect-ways-to-celebrate-st-patricks-day/)
+- [7 New Types of Dances That You Should Try](https://fitness.allwomenstalk.com/new-types-of-dances-that-you-should-try/)
+- [7 Super Perfect Ways to Celebrate St. Patrick's Day](https://lifestyle.allwomenstalk.com/super-perfect-ways-to-celebrate-st-patricks-day/)
+- [7 Exciting Things about Spring That You Can Start Looking Forward to](https://lifestyle.allwomenstalk.com/exciting-things-about-spring-that-you-can-start-looking-forward-to/)
 - [how to make the work week more enjoyable](https://lifestyle.allwomenstalk.com/productive-and-fun-ways-to-spend-work-week-evenings/)
-- [7 Fun Backyard Games to Please Any Kid ...](https://parenting.allwomenstalk.com/fun-backyard-games-to-please-any-kid/)
-- [7 New Types of Dances That You Should Try ...](https://fitness.allwomenstalk.com/new-types-of-dances-that-you-should-try/)
-- [7 Creative Ways to Celebrate National Poetry Month...](https://books.allwomenstalk.com/creative-ways-to-celebrate-national-poetry-month/)
-- [7 Inspiring Romantic Date Ideas ...](https://allwomenstalk.com/7-inspiring-romantic-date-ideas/)
-- [7 Activities I Love Doing with My Dad ...](https://allwomenstalk.com/7-activities-i-love-doing-with-my-dad/)
+- [7 Wonderful Ways to Celebrate Life](https://inspiration.allwomenstalk.com/wonderful-ways-to-celebrate-life/)
+- [7 Fun Backyard Games to Please Any Kid](https://parenting.allwomenstalk.com/fun-backyard-games-to-please-any-kid/)
+- [7 Creative Ways to Celebrate National Poetry Month](https://books.allwomenstalk.com/creative-ways-to-celebrate-national-poetry-month/)
+- [7 Places to Get Free Stuff on Your Birthday](https://money.allwomenstalk.com/places-to-get-free-stuff-on-your-birthday/)
+- [date ideas for broke couples](https://love.allwomenstalk.com/fun-date-ideas-you-can-do-on-a-25-budget/)
+- [fun places to go in brooklyn](https://travel.allwomenstalk.com/fun-things-to-do-in-brooklyn/)
+- [7 Inspiring Romantic Date Ideas](https://allwomenstalk.com/7-inspiring-romantic-date-ideas/)
+- [7 Activities I Love Doing with My Dad](https://allwomenstalk.com/7-activities-i-love-doing-with-my-dad/)
 
 ## Site Information
 

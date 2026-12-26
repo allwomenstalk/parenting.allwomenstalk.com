@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for How to Start a Childcare Share with Your Friends ..."
-description: "Ask Your Mom Friends about Their Schedules; Define the Rules; Have Mom and Kid Meet and Greets; Make Sure Everyone is up to Date on CPR"
+title: "7 Tips for How to Start a Childcare Share with Your Friends"
+description: "I don't know about you but when school started and I had to start looking for childcare, I started scouring every source possible to find out how to…"
 url: "https://parenting.allwomenstalk.com/tips-for-how-to-start-a-childcare-share-with-your-friends/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for How to Start a Childcare Share with Your Friends ...
+# 7 Tips for How to Start a Childcare Share with Your Friends
 
 I don't know about you but when school started and I had to start looking for childcare, I started scouring every source possible to find out how to start a childcare share. Then, I did it. I got together with all of my mom friends and we really talked about how to start a childcare share. Then we actually started watching each other's kids and it has been great. But, there was a lot of trial and error at first. Now that all the kinks are worked out, I want to share a little bit of my experience and help you moms out there start your own careshares!
 
@@ -42,18 +42,18 @@ Well ladies, these are my tips for how to start a successful childcare share. Ar
 
 ## Related Posts
 
-- [9 Tips on How to Get Your Kids to Exercise ...](https://parenting.allwomenstalk.com/tips-on-how-to-get-your-kids-to-exercise/)
-- [7 Ways to Talk to Your Kids about Death ...](https://parenting.allwomenstalk.com/ways-to-talk-to-your-kids-about-death/)
-- [7 Fun Experiments to do with Your Kids Today ...](https://parenting.allwomenstalk.com/fun-experiments-to-do-with-your-kids-today/)
-- [7 Ways to Help Your Shy Child ...](https://parenting.allwomenstalk.com/ways-to-help-your-shy-child/)
-- [7 Very Useful Tips to Ensure Your Child's Safety ....](https://parenting.allwomenstalk.com/very-useful-tips-to-ensure-your-childs-safety/)
-- [7 Simple Things Children Can Teach You about Life ...](https://parenting.allwomenstalk.com/simple-things-children-can-teach-you-about-life/)
-- [7 Ways to Help Your Kids Study ...](https://parenting.allwomenstalk.com/ways-to-help-your-kids-study/)
-- [7 Perfect Parenthood Planning Tips for LGBT Famili...](https://parenting.allwomenstalk.com/perfect-parenthood-planning-tips-for-lgbt-families/)
-- [9 Brilliant Tips to Help Your Child Succeed ...](https://parenting.allwomenstalk.com/brilliant-tips-to-help-your-child-succeed/)
-- [7 Tips for Getting Your Kids Ready for the First D...](https://parenting.allwomenstalk.com/tips-for-getting-your-kids-ready-for-the-first-day-of-school/)
-- [7 Ways to Bond with Your Stepchildren ...](https://parenting.allwomenstalk.com/ways-to-bond-with-your-stepchildren/)
-- [7 Smart Ways to Cut Childcare Costs ...](https://money.allwomenstalk.com/smart-ways-to-cut-childcare-costs/)
+- [7 Perfect Parenthood Planning Tips for LGBT Families](https://parenting.allwomenstalk.com/perfect-parenthood-planning-tips-for-lgbt-families/)
+- [7 Tips for Getting Your Kids Ready for the First Day of School](https://parenting.allwomenstalk.com/tips-for-getting-your-kids-ready-for-the-first-day-of-school/)
+- [9 Tips on How to Get Your Kids to Exercise](https://parenting.allwomenstalk.com/tips-on-how-to-get-your-kids-to-exercise/)
+- [7 Ways to Talk to Your Kids about Death](https://parenting.allwomenstalk.com/ways-to-talk-to-your-kids-about-death/)
+- [7 Simple Things Children Can Teach You about Life](https://parenting.allwomenstalk.com/simple-things-children-can-teach-you-about-life/)
+- [7 Ways to Help Your Shy Child](https://parenting.allwomenstalk.com/ways-to-help-your-shy-child/)
+- [7 Ways to Help Your Kids Study](https://parenting.allwomenstalk.com/ways-to-help-your-kids-study/)
+- [7 Very Useful Tips to Ensure Your Child's Safety](https://parenting.allwomenstalk.com/very-useful-tips-to-ensure-your-childs-safety/)
+- [9 Brilliant Tips to Help Your Child Succeed](https://parenting.allwomenstalk.com/brilliant-tips-to-help-your-child-succeed/)
+- [7 Fun Experiments to do with Your Kids Today](https://parenting.allwomenstalk.com/fun-experiments-to-do-with-your-kids-today/)
+- [7 Ways to Bond with Your Stepchildren](https://parenting.allwomenstalk.com/ways-to-bond-with-your-stepchildren/)
+- [7 Smart Ways to Cut Childcare Costs](https://money.allwomenstalk.com/smart-ways-to-cut-childcare-costs/)
 
 ## Site Information
 

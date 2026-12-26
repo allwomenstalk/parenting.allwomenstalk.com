@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Mail to Kids That They Will Love ..."
-description: "Art Supplies; Flip Flops; A Ball; Candy; Shovel and Pail"
+title: "7 Things to Mail to Kids That They Will Love"
+description: "If you know a child who needs a bit of cheering up, or just a fun surprise, check out this list of things to mail to kids and head on down to your post…"
 url: "https://parenting.allwomenstalk.com/things-to-mail-to-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 7 Things to Mail to Kids That They Will Love ...
+# 7 Things to Mail to Kids That They Will Love
 
 If you know a child who needs a bit of cheering up, or just a fun surprise, check out this list of things to mail to kids and head on down to your post office! Many people do not know that you don’t need a box as long as the object is less than 13 ounces, meets height and length criteria and has the proper postage for its weight. If they meet the requirements, you can mail items in the blue drop off boxes or in the post office lobby without wrapping (in most cases). Occasionally the item may be returned or the recipient will be advised that “items must be wrapped,” but the majority of the time the items are delivered without incident. These things to mail to kids should not require any wrapping and are all 13 ounces or less!
 
@@ -57,17 +57,17 @@ I hope you send one of these fun and thoughtful gifts to a child in your life to
 ## Related Posts
 
 - [child wants to be vegetarian](https://parenting.allwomenstalk.com/ways-to-cope-with-a-vegetarian-child/)
+- [what to do when your child is bullying others](https://parenting.allwomenstalk.com/tips-for-when-your-child-is-bullying-other-kids-at-school/)
+- [therapy metaphors](https://health.allwomenstalk.com/short-therapeutic-metaphors-for-the-child-within/)
 - [i love being an only child](https://parenting.allwomenstalk.com/amazing-things-about-being-and-having-an-only-child/)
-- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
 - [fraternal twins](https://parenting.allwomenstalk.com/tips-for-raising-fraternal-twins/)
 - [apps to help kids talk](https://apps.allwomenstalk.com/best-apps-to-teach-your-child-to-read/)
-- [what to do when your child is bullying others](https://parenting.allwomenstalk.com/tips-for-when-your-child-is-bullying-other-kids-at-school/)
+- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
 - [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
-- [therapy metaphors](https://health.allwomenstalk.com/short-therapeutic-metaphors-for-the-child-within/)
-- [how can i help my community as a kid](https://parenting.allwomenstalk.com/ways-children-can-volunteer-in-their-community/)
 - [losing a parent you weren't close to quotes](https://inspiration.allwomenstalk.com/ways-to-cope-after-losing-a-parent-at-a-very-young-age/)
-- [7 Ways to Express Your Love to Your Kids ...](https://allwomenstalk.com/7-ways-to-express-your-love-to-your-kids/)
-- [7 Great Magazines for Kids ...](https://allwomenstalk.com/7-great-magazines-for-kids/)
+- [how can i help my community as a kid](https://parenting.allwomenstalk.com/ways-children-can-volunteer-in-their-community/)
+- [7 Ways to Express Your Love to Your Kids](https://allwomenstalk.com/7-ways-to-express-your-love-to-your-kids/)
+- [7 Great Magazines for Kids](https://allwomenstalk.com/7-great-magazines-for-kids/)
 
 ## Site Information
 

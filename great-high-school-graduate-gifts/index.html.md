@@ -1,12 +1,12 @@
 ---
-title: "7 Great High School Graduate Gifts ..."
-description: "Nice Pair of Headphones; Charm Bracelet; A Car; Bike/Skateboard; Laptop"
+title: "7 Great High School Graduate Gifts"
+description: "High school kids seem to want any and everything and the answer is often no, but graduation is the perfect excuse to get them one of many great high…"
 url: "https://parenting.allwomenstalk.com/great-high-school-graduate-gifts/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Great High School Graduate Gifts ...
+# 7 Great High School Graduate Gifts
 
 High school kids seem to want any and everything and the answer is often no, but graduation is the perfect excuse to get them one of many great high school graduate gifts. If you’re anything like my parents, or have parents like mine, they would want you to earn the things they give you. You know, treat your first car like a Camaro and they’ll think about getting you one. Of course they did spoil me, because I wasn’t a bad kid, but they saved the big gifts for special occasions, graduation being one. If you don’t spoil your kid, niece, nephew, or whoever the graduate may be to you on the regular, explore some ideas to get them great high school graduate gifts. Here, I present a few for you.
 
@@ -42,18 +42,18 @@ Gift giving is always tricky, but for certain age groups you realize the trend a
 
 ## Related Posts
 
+- [awful gifts](https://lifestyle.allwomenstalk.com/of-the-worst-gifts-to-give-your-friends/)
 - [harry potter candy amazon](https://lifestyle.allwomenstalk.com/harry-potter-themed-party-and-gift-ideas/)
-- [things to get for my boyfriend on his birthday](https://love.allwomenstalk.com/things-to-get-him-for-his-birthday/)
-- [healthy easter baskets](https://health.allwomenstalk.com/ideas-for-a-healthier-easter-basket/)
-- [twin birthday presents](https://parenting.allwomenstalk.com/practical-gifts-for-twins-on-their-birthday/)
-- [how to light up someone's mood](https://lifestyle.allwomenstalk.com/gift-ideas-for-a-friend-that-are-sure-to-brighten-her-day/)
 - [lingerie gift for bride](https://wedding.allwomenstalk.com/bridal-shower-gifts-any-bride-will-love-to-receive/)
+- [healthy easter baskets](https://health.allwomenstalk.com/ideas-for-a-healthier-easter-basket/)
 - [harry potter thank you gifts](https://lifestyle.allwomenstalk.com/awesome-gifts-for-someone-who-loves-harry-potter/)
+- [things to get for my boyfriend on his birthday](https://love.allwomenstalk.com/things-to-get-him-for-his-birthday/)
 - [pink things to put in a gift basket](https://parenting.allwomenstalk.com/fun-things-to-put-in-your-childrens-easter-baskets/)
 - [gift ideas for long distance relationships](https://love.allwomenstalk.com/gift-ideas-to-survive-a-long-distance-relationship/)
-- [awful gifts](https://lifestyle.allwomenstalk.com/of-the-worst-gifts-to-give-your-friends/)
-- [7 Best Gifts for Teachers ...](https://lifestyle.allwomenstalk.com/best-gifts-for-teachers/)
-- [8 Great Graduation Gifts ...](https://allwomenstalk.com/8-great-graduation-gifts/)
+- [how to light up someone's mood](https://lifestyle.allwomenstalk.com/gift-ideas-for-a-friend-that-are-sure-to-brighten-her-day/)
+- [twin birthday presents](https://parenting.allwomenstalk.com/practical-gifts-for-twins-on-their-birthday/)
+- [7 Best Gifts for Teachers](https://lifestyle.allwomenstalk.com/best-gifts-for-teachers/)
+- [8 Great Graduation Gifts](https://allwomenstalk.com/8-great-graduation-gifts/)
 
 ## Site Information
 

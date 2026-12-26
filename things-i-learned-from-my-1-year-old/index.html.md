@@ -1,12 +1,12 @@
 ---
-title: "7 Things I Learned from My 1 Year Old ..."
-description: "Nothing is Just Mine; Licking the Floor is an Appropriate Response to Anger; No Two Days Are EVER the Same; Food Changes Flavor after Every Meal"
+title: "7 Things I Learned from My 1 Year Old"
+description: "One year ago I had my first baby and I was clueless about what motherhood really meant, but since then there are a lot of things that I’ve learned from…"
 url: "https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2013-07-23"
 ---
 
-# 7 Things I Learned from My 1 Year Old ...
+# 7 Things I Learned from My 1 Year Old
 
 One year ago I had my first baby and I was clueless about what motherhood really meant, but since then there are a lot of things that I’ve learned from my one year old. That seems like a silly statement but between diaper changes, mommy groups, sleepless nights and temper tantrums you learn a lot from your little one. Some of the things you learn are about them, some of them are about you, most of them are hilarious looking back. Without further ado, here is my list of the things that I learned from my one year old!
 
@@ -42,18 +42,18 @@ Well ladies, these are the things that I learned from my little bundle of joy in
 
 ## Related Posts
 
-- [babysitting tips and tricks](https://money.allwomenstalk.com/fun-and-simple-babysitting-tips-that-will-make-you-a-pro/)
 - [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
 - [losing a parent you weren't close to quotes](https://inspiration.allwomenstalk.com/ways-to-cope-after-losing-a-parent-at-a-very-young-age/)
-- [most searched parenting topics](https://parenting.allwomenstalk.com/crunchy-parenting-topics-that-are-highly-debated/)
-- [babysitter cancelled last minute](https://parenting.allwomenstalk.com/interesting-things-your-babysitter-will-never-tell-you/)
 - [how can i help my community as a kid](https://parenting.allwomenstalk.com/ways-children-can-volunteer-in-their-community/)
+- [babysitting tips and tricks](https://money.allwomenstalk.com/fun-and-simple-babysitting-tips-that-will-make-you-a-pro/)
 - [mom contact](https://parenting.allwomenstalk.com/clever-and-thoughtful-ways-to-connect-with-your-mom/)
 - [2 year old chores](https://parenting.allwomenstalk.com/chores-your-2-year-old-can-help-with/)
+- [babysitter cancelled last minute](https://parenting.allwomenstalk.com/interesting-things-your-babysitter-will-never-tell-you/)
+- [most searched parenting topics](https://parenting.allwomenstalk.com/crunchy-parenting-topics-that-are-highly-debated/)
 - [sonic food ideas for birthday party](https://parenting.allwomenstalk.com/ways-to-throw-a-sonic-party-for-your-child/)
 - [why do children bite?](https://parenting.allwomenstalk.com/important-reasons-why-children-bite-and-how-to-deal-with-it/)
-- [7 Ways to Make Your Little One Smile ...](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
-- [10 Things You Need to Know about Your Toddler ...](https://allwomenstalk.com/10-things-you-need-to-know-about-your-toddler/)
+- [7 Ways to Make Your Little One Smile](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
+- [10 Things You Need to Know about Your Toddler](https://allwomenstalk.com/10-things-you-need-to-know-about-your-toddler/)
 
 ## Site Information
 

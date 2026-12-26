@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do when Your Child Says Something Embarrassing ..."
-description: "Gently Correct Them; Apologize; Ignore It; Make a Quick Exit; Talk about the Incident Privately"
+title: "7 Things to do when Your Child Says Something Embarrassing"
+description: "You don’t have to be a parent for very long before you are faced with learning what to do when your child says something embarrassing."
 url: "https://parenting.allwomenstalk.com/things-to-do-when-your-child-says-something-embarrassing/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to do when Your Child Says Something Embarrassing ...
+# 7 Things to do when Your Child Says Something Embarrassing
 
 You don’t have to be a parent for very long before you are faced with learning what to do when your child says something embarrassing. Most children are wonderful at this by the time they are toddlers. It can make for some difficult and awkward situations. These are some things you can do when your child says something embarrassing.
 
@@ -42,18 +42,18 @@ Kids can certainly put you in a difficult position by saying something embarrass
 
 ## Related Posts
 
-- [7 Ways Parents Can Prevent Eating Disorders ...](https://parenting.allwomenstalk.com/ways-parents-can-prevent-eating-disorders/)
-- [7 Useful Tips for Parenting a Child with ADHD ...](https://parenting.allwomenstalk.com/useful-tips-for-parenting-a-child-with-adhd/)
-- [7 Ways to Be More Involved in Your Family ...](https://lifestyle.allwomenstalk.com/ways-to-be-more-involved-in-your-family/)
-- [7 Way to Get Your Child to Exercise and like It .....](https://parenting.allwomenstalk.com/way-to-get-your-child-to-exercise-and-like-it/)
-- [11 Fun Ways to Introduce Your Child to New Culture...](https://parenting.allwomenstalk.com/fun-ways-to-introduce-your-child-to-new-cultures/)
-- [7 Steps to Get Your Child Organized ...](https://parenting.allwomenstalk.com/steps-to-get-your-child-organized/)
-- [7 Harmless, but Gross, Health Issues You Might Com...](https://parenting.allwomenstalk.com/harmless-but-gross-health-issues-you-might-come-across-as-a-parent/)
-- [7 Things to Know about Montessori Schools if You A...](https://parenting.allwomenstalk.com/things-to-know-about-montessori-schools-if-you-are-considering-one/)
-- [7 Lessons to Teach Your Daughter about Childhood F...](https://parenting.allwomenstalk.com/lessons-to-teach-your-daughter-about-childhood-friendships/)
-- [7 Important Things Every Child Should do ...](https://parenting.allwomenstalk.com/important-things-every-child-should-do/)
-- [7 Ways to Calm an Unhappy Child ...](https://parenting.allwomenstalk.com/7-ways-to-calm-an-unhappy-child/)
-- [Top 7 Things to Teach Your Children ...](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Useful Tips for Parenting a Child with ADHD](https://parenting.allwomenstalk.com/useful-tips-for-parenting-a-child-with-adhd/)
+- [7 Ways to Be More Involved in Your Family](https://lifestyle.allwomenstalk.com/ways-to-be-more-involved-in-your-family/)
+- [7 Important Things Every Child Should do](https://parenting.allwomenstalk.com/important-things-every-child-should-do/)
+- [7 Harmless, but Gross, Health Issues You Might Come across as a Parent](https://parenting.allwomenstalk.com/harmless-but-gross-health-issues-you-might-come-across-as-a-parent/)
+- [7 Lessons to Teach Your Daughter about Childhood Friendships](https://parenting.allwomenstalk.com/lessons-to-teach-your-daughter-about-childhood-friendships/)
+- [7 Steps to Get Your Child Organized](https://parenting.allwomenstalk.com/steps-to-get-your-child-organized/)
+- [11 Fun Ways to Introduce Your Child to New Cultures](https://parenting.allwomenstalk.com/fun-ways-to-introduce-your-child-to-new-cultures/)
+- [7 Ways Parents Can Prevent Eating Disorders](https://parenting.allwomenstalk.com/ways-parents-can-prevent-eating-disorders/)
+- [7 Way to Get Your Child to Exercise and like It](https://parenting.allwomenstalk.com/way-to-get-your-child-to-exercise-and-like-it/)
+- [7 Things to Know about Montessori Schools if You Are considering One](https://parenting.allwomenstalk.com/things-to-know-about-montessori-schools-if-you-are-considering-one/)
+- [7 Ways to Calm an Unhappy Child](https://parenting.allwomenstalk.com/7-ways-to-calm-an-unhappy-child/)
+- [Top 7 Things to Teach Your Children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
 
 ## Site Information
 

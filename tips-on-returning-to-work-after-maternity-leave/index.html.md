@@ -1,12 +1,12 @@
 ---
-title: "8 Tips on Returning to Work after Maternity Leave ..."
-description: "Choose Their Carer Carefully; Advantages; Resist Checking in; Don't Bore Your Coworkers; Be Practical"
+title: "8 Tips on Returning to Work after Maternity Leave"
+description: "Returning to work after maternity leave can be a painful experience. Often you'd rather be at home with your baby than in an office."
 url: "https://parenting.allwomenstalk.com/tips-on-returning-to-work-after-maternity-leave/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Tips on Returning to Work after Maternity Leave ...
+# 8 Tips on Returning to Work after Maternity Leave
 
 Returning to work after maternity leave can be a painful experience. Often you'd rather be at home with your baby than in an office. However, the realities of life can mean that being a full-time mom isn't an option. You may have to go back for financial reasons, or because your future career would be affected. Here are some ideas for helping you cope with returning to work after maternity leave …
 
@@ -46,18 +46,18 @@ Even in the 21st century, mothers can be criticised for working or not working. 
 
 ## Related Posts
 
-- [7 Things to Think about before You Quit Your Job ....](https://money.allwomenstalk.com/things-to-think-about-before-you-quit-your-job/)
-- [7 Things to do on the First Day of a New Job ...](https://lifestyle.allwomenstalk.com/things-to-do-on-the-first-day-of-a-new-job/)
-- [find perfect balance](https://money.allwomenstalk.com/tips-on-how-to-find-the-perfect-balance-between-your-career-and-your-personal-life/)
-- [7 Great Tips That'll Help You Negotiate Your Salar...](https://lifestyle.allwomenstalk.com/great-tips-thatll-help-you-negotiate-your-salary/)
-- [9 Ways to Enhance Your Resume and Cover Letter and...](https://money.allwomenstalk.com/ways-to-enhance-your-resume-and-cover-letter-and-land-your-dream-job/)
-- [7 Ways to Be Happier at Work ...](https://inspiration.allwomenstalk.com/ways-to-be-happier-at-work/)
+- [7 Great Tips That'll Help You Negotiate Your Salary](https://lifestyle.allwomenstalk.com/great-tips-thatll-help-you-negotiate-your-salary/)
+- [7 Things to do on the First Day of a New Job](https://lifestyle.allwomenstalk.com/things-to-do-on-the-first-day-of-a-new-job/)
+- [7 Tips for Working from Home](https://lifestyle.allwomenstalk.com/tips-for-working-from-home/)
+- [7 Things to Think about before You Quit Your Job](https://money.allwomenstalk.com/things-to-think-about-before-you-quit-your-job/)
 - [ways your network can help](https://lifestyle.allwomenstalk.com/ways-networking-can-help-better-your-life/)
-- [7 Tips for Working from Home ...](https://lifestyle.allwomenstalk.com/tips-for-working-from-home/)
-- [9 Steps to the Perfect CV to Land Your Dream Job (...](https://money.allwomenstalk.com/steps-to-the-perfect-cv-to-land-your-dream-job-or-any-job/)
+- [7 Ways to Be Happier at Work](https://inspiration.allwomenstalk.com/ways-to-be-happier-at-work/)
 - [how to stop being a workaholic](https://money.allwomenstalk.com/great-tips-on-how-to-stop-being-a-workaholic/)
-- [8 Ways to Help New Parents ...](https://parenting.allwomenstalk.com/8-ways-to-help-new-parents/)
-- [8 Ways to Survive Life with a Newborn ...](https://parenting.allwomenstalk.com/8-ways-to-survive-life-with-a-newborn/)
+- [find perfect balance](https://money.allwomenstalk.com/tips-on-how-to-find-the-perfect-balance-between-your-career-and-your-personal-life/)
+- [9 Steps to the Perfect CV to Land Your Dream Job (or Any Job!)](https://money.allwomenstalk.com/steps-to-the-perfect-cv-to-land-your-dream-job-or-any-job/)
+- [9 Ways to Enhance Your Resume and Cover Letter and Land Your Dream Job](https://money.allwomenstalk.com/ways-to-enhance-your-resume-and-cover-letter-and-land-your-dream-job/)
+- [8 Ways to Help New Parents](https://parenting.allwomenstalk.com/8-ways-to-help-new-parents/)
+- [8 Ways to Survive Life with a Newborn](https://parenting.allwomenstalk.com/8-ways-to-survive-life-with-a-newborn/)
 
 ## Site Information
 

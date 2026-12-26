@@ -1,12 +1,12 @@
 ---
-title: "Every Mother Should Put These Things on Her to-do List ..."
-description: "Serve Nutritious Meals; Read to Your Child Daily; Slow down; Say I Love You Often; Value Education"
+title: "Every Mother Should Put These Things on Her to-do List"
+description: "Being a mother is hard and there’s just no way to be perfect at it. But of course you want to do the best you can!"
 url: "https://parenting.allwomenstalk.com/every-mother-should-put-these-things-on-her-to-do-list/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Every Mother Should Put These Things on Her to\-do List ...
+# Every Mother Should Put These Things on Her to\-do List
 
 Being a mother is hard and there’s just no way to be perfect at it. But of course you want to do the best you can! These’re some goals to work toward. Putting them on your to-do list, even mentally, will help make them happen more frequently.
 
@@ -42,18 +42,18 @@ These’re 7 things for mothers (and fathers) to put on their to-do lists. Do an
 
 ## Related Posts
 
-- [Here's How to Bond with Your Baby before It's Even...](https://parenting.allwomenstalk.com/heres-how-to-bond-with-your-baby-before-its-even-born/)
-- [heartburn during 3rd trimester](https://parenting.allwomenstalk.com/life-saving-infographics-for-moms-to-be/)
-- [7 Pregnancy Woes That You Can Turn around ...](https://parenting.allwomenstalk.com/pregnancy-woes-that-you-can-turn-around/)
-- [How Can You Tell if You're Actually Pregnant?](https://parenting.allwomenstalk.com/how-can-you-tell-if-youre-actually-pregnant/)
-- [Don't Forget These Fitness Rules when You Get Preg...](https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant/)
-- [Don't Forget These Fitness Rules, when You Get Pre...](https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant-2/)
-- [7 Easy Ways to Exercise when You Have a Baby on th...](https://parenting.allwomenstalk.com/easy-ways-to-exercise-when-you-have-a-baby-on-the-way/)
 - [What Should Mothers Know about Breastfeeding?](https://parenting.allwomenstalk.com/what-should-mothers-know-about-breastfeeding/)
-- [These Pictures Will Make You Want to Become a Pare...](https://parenting.allwomenstalk.com/these-pictures-will-make-you-want-to-become-a-parent/)
-- [7 Ways to Ease Back into Exercising after Giving B...](https://parenting.allwomenstalk.com/ways-to-ease-back-into-exercising-after-giving-birth/)
-- [7 Tips on Being a Happier Mom ...](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
-- [Ten Things to do before You Die ...](https://allwomenstalk.com/ten-things-to-do-before-you-die/)
+- [Here's How to Bond with Your Baby before It's Even Born](https://parenting.allwomenstalk.com/heres-how-to-bond-with-your-baby-before-its-even-born/)
+- [Don't Forget These Fitness Rules when You Get Pregnant](https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant/)
+- [How Can You Tell if You're Actually Pregnant?](https://parenting.allwomenstalk.com/how-can-you-tell-if-youre-actually-pregnant/)
+- [heartburn during 3rd trimester](https://parenting.allwomenstalk.com/life-saving-infographics-for-moms-to-be/)
+- [7 Pregnancy Woes That You Can Turn around](https://parenting.allwomenstalk.com/pregnancy-woes-that-you-can-turn-around/)
+- [These Pictures Will Make You Want to Become a Parent](https://parenting.allwomenstalk.com/these-pictures-will-make-you-want-to-become-a-parent/)
+- [Don't Forget These Fitness Rules, when You Get Pregnant](https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant-2/)
+- [7 Easy Ways to Exercise when You Have a Baby on the Way](https://parenting.allwomenstalk.com/easy-ways-to-exercise-when-you-have-a-baby-on-the-way/)
+- [7 Ways to Ease Back into Exercising after Giving Birth](https://parenting.allwomenstalk.com/ways-to-ease-back-into-exercising-after-giving-birth/)
+- [7 Tips on Being a Happier Mom](https://lifestyle.allwomenstalk.com/tips-on-being-a-happier-mom/)
+- [Ten Things to do before You Die](https://allwomenstalk.com/ten-things-to-do-before-you-die/)
 
 ## Site Information
 

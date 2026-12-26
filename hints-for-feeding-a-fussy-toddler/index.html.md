@@ -1,12 +1,12 @@
 ---
-title: "7 Hints for Feeding a Fussy Toddler ..."
-description: "Don’t Force Them; One Meal for All; No Need to Panic; No Treats; Set an Example"
+title: "7 Hints for Feeding a Fussy Toddler"
+description: "Many parents almost tear out their hair when trying to work out how to feed a fussy toddler."
 url: "https://parenting.allwomenstalk.com/hints-for-feeding-a-fussy-toddler/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Hints for Feeding a Fussy Toddler ...
+# 7 Hints for Feeding a Fussy Toddler
 
 Many parents almost tear out their hair when trying to work out how to feed a fussy toddler. Many young children go through a stage of refusing to eat certain foods, whether it is something that they haven’t tried before, or a food that they liked yesterday. This leaves their parents worrying that their child won’t be getting enough nutrition or calories. Don’t worry though, they will be fine. If you’re going through the “No! I don’t like that!” stage, here are some tips on how to feed a fussy toddler …
 
@@ -42,18 +42,18 @@ Dealing with a fussy toddler can be a bit of a nightmare, but try to be relaxed 
 
 ## Related Posts
 
-- [7 Kids Habits You Should Break ...](https://parenting.allwomenstalk.com/kids-habits-you-should-break/)
-- [8 Tips for Shopping with Kids ...](https://parenting.allwomenstalk.com/tips-for-shopping-with-kids/)
-- [9 Ways to Have a Better Relationship with Your Tee...](https://parenting.allwomenstalk.com/ways-to-have-a-better-relationship-with-your-teenager/)
-- [7 Scheduling Tips for Busy Families ...](https://health.allwomenstalk.com/scheduling-tips-for-busy-families/)
-- [why do kids throw tantrums](https://parenting.allwomenstalk.com/ways-to-teach-your-children-not-to-throw-tantrums/)
+- [7 Kids Habits You Should Break](https://parenting.allwomenstalk.com/kids-habits-you-should-break/)
+- [7 Scheduling Tips for Busy Families](https://health.allwomenstalk.com/scheduling-tips-for-busy-families/)
+- [7 Ways to Prevent Child Identity Theft](https://money.allwomenstalk.com/ways-to-prevent-child-identity-theft/)
+- [7 Tips for Fair Allowances for Your Kids](https://money.allwomenstalk.com/tips-for-fair-allowances-for-your-kids/)
+- [8 Tips on How to Cope with a Moody Teen](https://parenting.allwomenstalk.com/tips-on-how-to-cope-with-a-moody-teen/)
 - [how to teach preschoolers the alphabet](https://parenting.allwomenstalk.com/ways-to-teach-preschoolers-the-alphabet/)
-- [7 Ways to Prevent Child Identity Theft ...](https://money.allwomenstalk.com/ways-to-prevent-child-identity-theft/)
-- [7 Tips for Fair Allowances for Your Kids ...](https://money.allwomenstalk.com/tips-for-fair-allowances-for-your-kids/)
-- [Hotlines for Teenagers Needing Help ...](https://health.allwomenstalk.com/places-that-help-teenagers/)
-- [8 Tips on How to Cope with a Moody Teen ...](https://parenting.allwomenstalk.com/tips-on-how-to-cope-with-a-moody-teen/)
-- [Top 7 Snacks for Children ...](https://cooking.allwomenstalk.com/top-7-snacks-for-children/)
-- [7 Quick and Healthy Dinners ...](https://food.allwomenstalk.com/quick-and-healthy-dinners/)
+- [Hotlines for Teenagers Needing Help](https://health.allwomenstalk.com/places-that-help-teenagers/)
+- [8 Tips for Shopping with Kids](https://parenting.allwomenstalk.com/tips-for-shopping-with-kids/)
+- [why do kids throw tantrums](https://parenting.allwomenstalk.com/ways-to-teach-your-children-not-to-throw-tantrums/)
+- [9 Ways to Have a Better Relationship with Your Teenager](https://parenting.allwomenstalk.com/ways-to-have-a-better-relationship-with-your-teenager/)
+- [Top 7 Snacks for Children](https://cooking.allwomenstalk.com/top-7-snacks-for-children/)
+- [7 Quick and Healthy Dinners](https://food.allwomenstalk.com/quick-and-healthy-dinners/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Parents Don't Need to Know about You ..."
-description: "Your Sex Life; Children; Tattoos; Income; How You Spend Your Money"
+title: "7 Things Your Parents Don't Need to Know about You"
+description: "Do you feel that there are things your parents don't need to know about you?"
 url: "https://parenting.allwomenstalk.com/things-your-parents-dont-need-to-know-about-you/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 7 Things Your Parents Don't Need to Know about You ...
+# 7 Things Your Parents Don't Need to Know about You
 
 Do you feel that there are things your parents don't need to know about you? As much as we love them, parents can find it hard to accept that we're grown up and have our own ideas. Maybe there are things they don't want to know! Here are some of the things your parents don't need to know …
 
@@ -42,18 +42,18 @@ Some things should be kept from your parents because it's appropriate to be disc
 
 ## Related Posts
 
-- [first day at work funny](https://funny.allwomenstalk.com/worst-things-to-say-on-your-first-day-at-work/)
-- [three ways how travellers should be considerate to...](https://travel.allwomenstalk.com/things-you-should-never-do-on-public-transport/)
-- [what to say to a cop](https://funny.allwomenstalk.com/hilariously-ridiculous-things-you-should-never-say-to-a-police-officer/)
-- [7 Situations That Annoy Journalists ...](https://lifestyle.allwomenstalk.com/situations-that-annoy-journalists/)
-- [how much alone time do introverts need](https://inspiration.allwomenstalk.com/things-you-should-never-say-to-introverts/)
-- [7 Hilariously Terrible Online Dating Photos Men Sh...](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
-- [am i unattractive](https://inspiration.allwomenstalk.com/unattractive-personality-traits-you-should-consider-losing/)
-- [little girls taboo](https://parenting.allwomenstalk.com/toys-you-should-not-buy-for-your-little-girl/)
-- [average price for tattoos](https://lifestyle.allwomenstalk.com/types-of-tattoos-to-avoid/)
 - [put a foot in it](https://inspiration.allwomenstalk.com/things-to-do-when-you-put-your-foot-in-your-mouth/)
-- [9 Things You Should Keep Secret ...](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
-- [10 Things You Should Never Admit to Anyone ...](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
+- [am i unattractive](https://inspiration.allwomenstalk.com/unattractive-personality-traits-you-should-consider-losing/)
+- [7 Situations That Annoy Journalists](https://lifestyle.allwomenstalk.com/situations-that-annoy-journalists/)
+- [what to say to a cop](https://funny.allwomenstalk.com/hilariously-ridiculous-things-you-should-never-say-to-a-police-officer/)
+- [average price for tattoos](https://lifestyle.allwomenstalk.com/types-of-tattoos-to-avoid/)
+- [first day at work funny](https://funny.allwomenstalk.com/worst-things-to-say-on-your-first-day-at-work/)
+- [how much alone time do introverts need](https://inspiration.allwomenstalk.com/things-you-should-never-say-to-introverts/)
+- [three ways how travellers should be considerate towards travellers when using public transport](https://travel.allwomenstalk.com/things-you-should-never-do-on-public-transport/)
+- [7 Hilariously Terrible Online Dating Photos Men Should Avoid](https://funny.allwomenstalk.com/hilariously-terrible-online-dating-photos-men-should-avoid/)
+- [little girls taboo](https://parenting.allwomenstalk.com/toys-you-should-not-buy-for-your-little-girl/)
+- [9 Things You Should Keep Secret](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
+- [10 Things You Should Never Admit to Anyone](https://allwomenstalk.com/10-things-you-should-never-admit-to-anyone/)
 
 ## Site Information
 

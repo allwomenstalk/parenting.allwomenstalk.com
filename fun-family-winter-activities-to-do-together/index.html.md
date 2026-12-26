@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Family Winter Activities to do Together ..."
-description: "Holiday Lights; Ice Skating; Winter Sports; Play in the Snow; Volunteer"
+title: "7 Fun Family Winter Activities to do Together"
+description: "Don’t stay in the house when it’s cold, get out and enjoy family winter activities together!"
 url: "https://parenting.allwomenstalk.com/fun-family-winter-activities-to-do-together/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fun Family Winter Activities to do Together ...
+# 7 Fun Family Winter Activities to do Together
 
 Don’t stay in the house when it’s cold, get out and enjoy family winter activities together! Whether you just go for a walk in the park to take in the snowy winter scene or visit Santa at the Mall, there are plenty of things you can do that everyone in the family can appreciate. What family winter activities do you have planned for this season - any of these I wonder?
 
@@ -42,18 +42,18 @@ What are some family winter activities you have planned this season?
 
 ## Related Posts
 
-- [what to do with daughter](https://parenting.allwomenstalk.com/fantastic-activities-to-do-with-your-daughter-this-new-years-eve/)
 - [bucket list couples ideas](https://love.allwomenstalk.com/things-you-and-your-significant-other-should-put-on-your-couples-bucket-list/)
-- [new year what to do](https://lifestyle.allwomenstalk.com/important-things-to-do-in-the-new-year/)
-- [new year things](https://lifestyle.allwomenstalk.com/great-things-to-do-in-the-new-year/)
-- [carnival birthday shirt ideas](https://parenting.allwomenstalk.com/fun-ways-to-create-a-carnival-themed-birthday-party/)
 - [how to entertain yourself](https://teen.allwomenstalk.com/ways-to-entertain-yourself-when-you-are-home-alone/)
 - [ideas for spirit day at school](https://lifestyle.allwomenstalk.com/ideas-for-school-spirit-days-to-raise-the-mood/)
+- [what to do with daughter](https://parenting.allwomenstalk.com/fantastic-activities-to-do-with-your-daughter-this-new-years-eve/)
 - [how to volunteer at a library](https://books.allwomenstalk.com/cool-reasons-to-hang-out-at-the-library/)
-- [good luck traditions around the world](https://travel.allwomenstalk.com/new-year-traditions-around-the-world/)
 - [things to do on a snowy day](https://lifestyle.allwomenstalk.com/activities-for-kids-of-all-ages-to-do-in-snowy-weather/)
-- [7 Fun Outdoor Activities to Try This Winter ...](https://health.allwomenstalk.com/fun-outdoor-activities-to-try-this-winter/)
-- [8 Fun Things to do in the Snow with Kids ...](https://parenting.allwomenstalk.com/fun-things-to-do-in-the-snow-with-kids/)
+- [good luck traditions around the world](https://travel.allwomenstalk.com/new-year-traditions-around-the-world/)
+- [new year things](https://lifestyle.allwomenstalk.com/great-things-to-do-in-the-new-year/)
+- [new year what to do](https://lifestyle.allwomenstalk.com/important-things-to-do-in-the-new-year/)
+- [carnival birthday shirt ideas](https://parenting.allwomenstalk.com/fun-ways-to-create-a-carnival-themed-birthday-party/)
+- [7 Fun Outdoor Activities to Try This Winter](https://health.allwomenstalk.com/fun-outdoor-activities-to-try-this-winter/)
+- [8 Fun Things to do in the Snow with Kids](https://parenting.allwomenstalk.com/fun-things-to-do-in-the-snow-with-kids/)
 
 ## Site Information
 

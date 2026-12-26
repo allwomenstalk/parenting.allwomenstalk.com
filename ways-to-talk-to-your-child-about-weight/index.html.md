@@ -1,12 +1,12 @@
 ---
-title: "9 Ways to Talk to Your Child about Weight ..."
-description: "Preparing Yourself; Bringing up the Issue of Weight; Answering Questions about the Weight Issue; Keeping It Low Key; Don’t Be Phased"
+title: "9 Ways to Talk to Your Child about Weight"
+description: "Finding ways to talk to your child about weight can be very difficult for many parents, because it’s not discussed openly as a parenting issue, just a…"
 url: "https://parenting.allwomenstalk.com/ways-to-talk-to-your-child-about-weight/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Ways to Talk to Your Child about Weight ...
+# 9 Ways to Talk to Your Child about Weight
 
 Finding ways to talk to your child about weight can be very difficult for many parents, because it’s not discussed openly as a parenting issue, just a health issue, and no parent wants to hurt their child’s feelings. However, it’s important that you have this conversation because of the impact of being overweight or obese on your child’s future. Here are 9 ways to talk to your child about weight.
 
@@ -50,18 +50,18 @@ Hopefully these tips will be helpful to parents struggling to broach the issue o
 
 ## Related Posts
 
-- [7 Tips on Dealing with Your Child's Tantrums ...](https://parenting.allwomenstalk.com/tips-on-dealing-with-your-childs-tantrums/)
-- [7 Fun Things You Can do with Kids without Any Risk...](https://parenting.allwomenstalk.com/fun-things-you-can-do-with-kids-without-any-risk-of-injury/)
-- [7 Awesome Tips for Feeding a Picky Toddler ...](https://parenting.allwomenstalk.com/awesome-tips-for-feeding-a-picky-toddler/)
-- [7 Useful Tips for Talking to Your Child about Disa...](https://parenting.allwomenstalk.com/useful-tips-for-talking-to-your-child-about-disabilities/)
+- [9 Ways You Can Stay Involved with Your Children if You're a Long Distance Parent](https://parenting.allwomenstalk.com/ways-you-can-stay-involved-with-your-children-if-youre-a-long-distance-parent/)
+- [7 Tips for Getting Your Baby to Try New Foods](https://parenting.allwomenstalk.com/tips-for-getting-your-baby-to-try-new-foods/)
 - [learn numbers for toddlers](https://parenting.allwomenstalk.com/awesome-ways-to-teach-toddlers-numbers/)
+- [7 Useful Tips for Talking to Your Child about Disabilities](https://parenting.allwomenstalk.com/useful-tips-for-talking-to-your-child-about-disabilities/)
+- [7 Awesome Tips for Feeding a Picky Toddler](https://parenting.allwomenstalk.com/awesome-tips-for-feeding-a-picky-toddler/)
+- [7 Fun Things You Can do with Kids without Any Risk of Injury](https://parenting.allwomenstalk.com/fun-things-you-can-do-with-kids-without-any-risk-of-injury/)
+- [7 Tips on Dealing with Your Child's Tantrums](https://parenting.allwomenstalk.com/tips-on-dealing-with-your-childs-tantrums/)
 - [kid cudio](https://parenting.allwomenstalk.com/extremely-important-habits-to-strengthen-your-relationship-with-your-child/)
-- [7 Tips for Getting Your Baby to Try New Foods ...](https://parenting.allwomenstalk.com/tips-for-getting-your-baby-to-try-new-foods/)
-- [9 Crucial Things to Teach Your Children NOW before...](https://parenting.allwomenstalk.com/crucial-things-to-teach-your-children-now-before-its-too-late/)
-- [7 Ways to Help Your Teen Build a Healthy Body Imag...](https://parenting.allwomenstalk.com/ways-to-help-your-teen-build-a-healthy-body-image/)
-- [9 Ways You Can Stay Involved with Your Children if...](https://parenting.allwomenstalk.com/ways-you-can-stay-involved-with-your-children-if-youre-a-long-distance-parent/)
-- [20 Tips for Losing Weight ...](https://weightloss.allwomenstalk.com/tips-for-losing-weight-3/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [9 Crucial Things to Teach Your Children NOW before It's Too Late](https://parenting.allwomenstalk.com/crucial-things-to-teach-your-children-now-before-its-too-late/)
+- [7 Ways to Help Your Teen Build a Healthy Body Image](https://parenting.allwomenstalk.com/ways-to-help-your-teen-build-a-healthy-body-image/)
+- [20 Tips for Losing Weight](https://weightloss.allwomenstalk.com/tips-for-losing-weight-3/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
 
 ## Site Information
 

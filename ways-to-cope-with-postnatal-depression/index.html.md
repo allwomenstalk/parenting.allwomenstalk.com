@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Cope with Postnatal Depression ..."
-description: "Get out of the House; Soak up Some Sunshine; Get Together with a Girlfriend; Catch up on Sleep; Try Some Vitamin B"
+title: "7 Ways to Cope with Postnatal Depression"
+description: "Are you searching for some ways to cope with postnatal depression?"
 url: "https://parenting.allwomenstalk.com/ways-to-cope-with-postnatal-depression/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Cope with Postnatal Depression ...
+# 7 Ways to Cope with Postnatal Depression
 
 Are you searching for some ways to cope with postnatal depression? Postnatal depression, also referred to as postpartum depression, can be very difficult to deal with. There are many different levels of postnatal depression, from mild to severe. These are some helpful ways to cope with postnatal depression so you can get back to feeling like yourself.
 
@@ -42,18 +42,18 @@ Postnatal depression can be difficult but these are some things that can help. D
 
 ## Related Posts
 
-- [7 Ways to Make Peace with Your Post-Baby Body ...](https://parenting.allwomenstalk.com/ways-to-make-peace-with-your-post-baby-body/)
-- [Most Expectant Parents Make These Mistakes when Sh...](https://parenting.allwomenstalk.com/mistakes-expectant-parents-make-in-shopping-for-their-baby/)
-- [7 Things to Expect when You Become a Mom of Three ...](https://parenting.allwomenstalk.com/things-to-expect-when-you-become-a-mom-of-three/)
-- [7 Simple Ways to Manage Costs on Maternity Leave ....](https://money.allwomenstalk.com/simple-ways-to-manage-costs-on-maternity-leave/)
-- [7 Reasons Every Pregnancy is Just as Special as th...](https://parenting.allwomenstalk.com/reasons-every-pregnancy-is-just-as-special-as-the-first/)
-- [7 Things I Learned about Motherhood ...](https://parenting.allwomenstalk.com/things-i-learned-about-motherhood/)
-- [6 Helpful Tips for Moms to Live a Healthy Lifestyl...](https://health.allwomenstalk.com/helpful-tips-for-moms-to-live-a-healthy-lifestyle/)
-- [7 Gentle Exercises for Pregnant Women ...](https://fitness.allwomenstalk.com/gentle-exercises-for-pregnant-women/)
-- [7 Ways You Can Afford to Be a Stay at Home Mom ...](https://parenting.allwomenstalk.com/ways-you-can-afford-to-be-a-stay-at-home-mom/)
-- [7 Reasons for Perinatal Depression and What to do ...](https://parenting.allwomenstalk.com/reasons-for-perinatal-depression-and-what-to-do-about-it/)
-- [7 Ways to Relieve Stress While Pregnant ...](https://parenting.allwomenstalk.com/ways-to-relieve-stress-while-pregnant/)
-- [7 Ways to Cope with a Miscarriage ...](https://health.allwomenstalk.com/7-ways-to-cope-with-a-miscarriage/)
+- [7 Reasons for Perinatal Depression and What to do about It](https://parenting.allwomenstalk.com/reasons-for-perinatal-depression-and-what-to-do-about-it/)
+- [7 Gentle Exercises for Pregnant Women](https://fitness.allwomenstalk.com/gentle-exercises-for-pregnant-women/)
+- [7 Things to Expect when You Become a Mom of Three](https://parenting.allwomenstalk.com/things-to-expect-when-you-become-a-mom-of-three/)
+- [7 Ways You Can Afford to Be a Stay at Home Mom](https://parenting.allwomenstalk.com/ways-you-can-afford-to-be-a-stay-at-home-mom/)
+- [7 Simple Ways to Manage Costs on Maternity Leave](https://money.allwomenstalk.com/simple-ways-to-manage-costs-on-maternity-leave/)
+- [6 Helpful Tips for Moms to Live a Healthy Lifestyle](https://health.allwomenstalk.com/helpful-tips-for-moms-to-live-a-healthy-lifestyle/)
+- [7 Ways to Make Peace with Your Post-Baby Body](https://parenting.allwomenstalk.com/ways-to-make-peace-with-your-post-baby-body/)
+- [Most Expectant Parents Make These Mistakes when Shopping for Their Baby](https://parenting.allwomenstalk.com/mistakes-expectant-parents-make-in-shopping-for-their-baby/)
+- [7 Reasons Every Pregnancy is Just as Special as the First](https://parenting.allwomenstalk.com/reasons-every-pregnancy-is-just-as-special-as-the-first/)
+- [7 Things I Learned about Motherhood](https://parenting.allwomenstalk.com/things-i-learned-about-motherhood/)
+- [7 Ways to Relieve Stress While Pregnant](https://parenting.allwomenstalk.com/ways-to-relieve-stress-while-pregnant/)
+- [7 Ways to Cope with a Miscarriage](https://health.allwomenstalk.com/7-ways-to-cope-with-a-miscarriage/)
 
 ## Site Information
 

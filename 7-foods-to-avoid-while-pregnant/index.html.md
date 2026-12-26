@@ -1,12 +1,12 @@
 ---
-title: "7 Foods to Avoid While Pregnant ..."
-description: "Deli Meat; Raw Meats; Shellfish; Soft Cheeses; Unwashed Veggies"
+title: "7 Foods to Avoid While Pregnant"
+description: "Pregnancy is the most important time in your child's life. It's the time when all the parts that will make your baby who he will be are being developed."
 url: "https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 7 Foods to Avoid While Pregnant ...
+# 7 Foods to Avoid While Pregnant
 
 Pregnancy is the most important time in your child's life. It's the time when all the parts that will make your baby who he will be are being developed. It's vital that you keep yourself healthy and eat the right things to better your baby's development. So, without further ado, here are 7 foods you should avoid while pregnant.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [michaelswiet](https://web.archive.org/web/https://www.flickr.
 
 ## Related Posts
 
-- [9 Absolutely Mouthwatering Mood Foods to Drive Awa...](https://food.allwomenstalk.com/absolutely-mouthwatering-mood-foods-to-drive-away-those-blues/)
-- [9 Foods Named after People ...](https://celebs.allwomenstalk.com/9-foods-named-after-people/)
-- [healthy fast food dinner choices](https://diet.allwomenstalk.com/healthy-fast-foods-to-opt-for/)
-- [12 Iconic Foods ...](https://cooking.allwomenstalk.com/12-iconic-foods/)
-- [7 Quick but Nutritious Breakfast Ideas ...](https://diet.allwomenstalk.com/quick-but-nutritious-breakfast-ideas/)
-- [things that go together like peanut butter and jel...](https://cooking.allwomenstalk.com/7-foods-that-you-didnt-realize-go-together/)
-- [do carbonated drinks affect breast milk](https://parenting.allwomenstalk.com/8-foods-to-avoid-while-breastfeeding/)
-- [7 Foods I Didn't Think I'd like but do ...](https://cooking.allwomenstalk.com/7-foods-i-didnt-think-id-like-but-do/)
 - [great finger foods for babies](https://parenting.allwomenstalk.com/best-finger-foods-for-your-baby/)
-- [Top 9 Health Foods of 2012 ...](https://diet.allwomenstalk.com/top-health-foods-of/)
-- [7 Tropical Illnesses We Should All Avoid! ...](https://allwomenstalk.com/7-tropical-illnesses-we-should-all-avoid/)
-- [7 Foods to Avoid for a Good Night's Sleep ...](https://allwomenstalk.com/7-foods-to-avoid-for-a-good-nights-sleep/)
+- [do carbonated drinks affect breast milk](https://parenting.allwomenstalk.com/8-foods-to-avoid-while-breastfeeding/)
+- [9 Foods Named after People](https://celebs.allwomenstalk.com/9-foods-named-after-people/)
+- [7 Quick but Nutritious Breakfast Ideas](https://diet.allwomenstalk.com/quick-but-nutritious-breakfast-ideas/)
+- [Top 9 Health Foods of 2012](https://diet.allwomenstalk.com/top-health-foods-of/)
+- [9 Absolutely Mouthwatering Mood Foods to Drive Away Those Blues](https://food.allwomenstalk.com/absolutely-mouthwatering-mood-foods-to-drive-away-those-blues/)
+- [things that go together like peanut butter and jelly](https://cooking.allwomenstalk.com/7-foods-that-you-didnt-realize-go-together/)
+- [12 Iconic Foods](https://cooking.allwomenstalk.com/12-iconic-foods/)
+- [healthy fast food dinner choices](https://diet.allwomenstalk.com/healthy-fast-foods-to-opt-for/)
+- [7 Foods I Didn't Think I'd like but do](https://cooking.allwomenstalk.com/7-foods-i-didnt-think-id-like-but-do/)
+- [7 Tropical Illnesses We Should All Avoid!](https://allwomenstalk.com/7-tropical-illnesses-we-should-all-avoid/)
+- [7 Foods to Avoid for a Good Night's Sleep](https://allwomenstalk.com/7-foods-to-avoid-for-a-good-nights-sleep/)
 
 ## Site Information
 

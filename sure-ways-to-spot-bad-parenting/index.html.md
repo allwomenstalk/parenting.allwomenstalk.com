@@ -1,12 +1,12 @@
 ---
-title: "7 Sure Ways to Spot Bad Parenting ..."
-description: "Neglect; Over-Protection; Emotional Abuse; Physical Abuse; No Discipline"
+title: "7 Sure Ways to Spot Bad Parenting"
+description: "While I'm sure every preceding generation says this about the next, poor parenting choices seem to be a major problem today, and there are so many ways…"
 url: "https://parenting.allwomenstalk.com/sure-ways-to-spot-bad-parenting/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-08-30"
 ---
 
-# 7 Sure Ways to Spot Bad Parenting ...
+# 7 Sure Ways to Spot Bad Parenting
 
 While I'm sure every preceding generation says this about the next, poor parenting choices seem to be a major problem today, and there are so many ways to spot bad parenting! From outright physical abuse to more subtle (but just as harmful) lapses of parenting, who hasn't been tempted to step in once in a while? I've felt the need to tactfully step in a few times recently, so I thought I'd share a few of the ways to spot bad parenting, so you're aware, too.
 
@@ -43,17 +43,17 @@ Bad parenting is becoming more of an issue lately, isn't it? If you see signs of
 ## Related Posts
 
 - [don't fence me in dance moms](https://parenting.allwomenstalk.com/things-to-think-about-before-enrolling-your-daughter-in-ballet/)
-- [negotiate with parents](https://teen.allwomenstalk.com/helpful-tips-for-negotiating-with-your-parents/)
-- [childhood myths told by parents](https://parenting.allwomenstalk.com/creepy-myths-that-might-be-scaring-your-kids/)
-- [make difference in the world](https://teen.allwomenstalk.com/ways-teens-can-make-a-difference-in-the-world/)
-- [are parents responsible for their children's behav...](https://parenting.allwomenstalk.com/reasons-to-stop-blaming-parents-for-a-childs-misbehavior/)
 - [how to love studying everyday](https://parenting.allwomenstalk.com/ways-to-help-your-kids-to-love-studying/)
 - [stay connected to family](https://lifestyle.allwomenstalk.com/ways-to-stay-connected-with-your-family/)
-- [tween tumblr](https://parenting.allwomenstalk.com/ways-to-tell-that-your-child-has-entered-the-terrible-tweens/)
-- [how to discipline a child with oppositional defian...](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
 - [homework meltdown](https://parenting.allwomenstalk.com/tips-to-get-through-homework-time-without-a-meltdown-from-you-or-your-kid/)
-- [7 Most Frequent Parenting Mistakes ...](https://parenting.allwomenstalk.com/7-most-frequent-parenting-mistakes/)
-- [7 Times I Feel I'm a Bad Parent ...](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
+- [tween tumblr](https://parenting.allwomenstalk.com/ways-to-tell-that-your-child-has-entered-the-terrible-tweens/)
+- [negotiate with parents](https://teen.allwomenstalk.com/helpful-tips-for-negotiating-with-your-parents/)
+- [make difference in the world](https://teen.allwomenstalk.com/ways-teens-can-make-a-difference-in-the-world/)
+- [childhood myths told by parents](https://parenting.allwomenstalk.com/creepy-myths-that-might-be-scaring-your-kids/)
+- [how to discipline a child with oppositional defiant disorder](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
+- [are parents responsible for their children's behavior debate](https://parenting.allwomenstalk.com/reasons-to-stop-blaming-parents-for-a-childs-misbehavior/)
+- [7 Most Frequent Parenting Mistakes](https://parenting.allwomenstalk.com/7-most-frequent-parenting-mistakes/)
+- [7 Times I Feel I'm a Bad Parent](https://parenting.allwomenstalk.com/7-times-i-feel-im-a-bad-parent/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Babysitter Should Know ..."
-description: "Emergency Numbers; Important Health Information; Rules of the House; Routines; Rules You Expect Her to Follow"
+title: "7 Things Your Babysitter Should Know"
+description: "There are certain important things your babysitter should know before they look after your children."
 url: "https://parenting.allwomenstalk.com/things-your-babysitter-should-know/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things Your Babysitter Should Know ...
+# 7 Things Your Babysitter Should Know
 
 There are certain important things your babysitter should know before they look after your children. These things help them to give your children the best care possible. It can take a bit of time to cover them but you will be glad that you did. Ideally, it is a good idea to set up a time to go over all of the things your babysitter should know with them before they begin babysitting.
 
@@ -42,18 +42,18 @@ These are some important things your babysitter should know before they babysit.
 
 ## Related Posts
 
-- [7 Harmless, but Gross, Health Issues You Might Com...](https://parenting.allwomenstalk.com/harmless-but-gross-health-issues-you-might-come-across-as-a-parent/)
-- [7 Steps to Get Your Child Organized ...](https://parenting.allwomenstalk.com/steps-to-get-your-child-organized/)
-- [7 Lessons to Teach Your Daughter about Childhood F...](https://parenting.allwomenstalk.com/lessons-to-teach-your-daughter-about-childhood-friendships/)
-- [7 Important Things Every Child Should do ...](https://parenting.allwomenstalk.com/important-things-every-child-should-do/)
-- [7 Useful Tips for Parenting a Child with ADHD ...](https://parenting.allwomenstalk.com/useful-tips-for-parenting-a-child-with-adhd/)
-- [7 Ways Parents Can Prevent Eating Disorders ...](https://parenting.allwomenstalk.com/ways-parents-can-prevent-eating-disorders/)
-- [11 Fun Ways to Introduce Your Child to New Culture...](https://parenting.allwomenstalk.com/fun-ways-to-introduce-your-child-to-new-cultures/)
-- [7 Things to do when Your Child Says Something Emba...](https://parenting.allwomenstalk.com/things-to-do-when-your-child-says-something-embarrassing/)
-- [7 Way to Get Your Child to Exercise and like It .....](https://parenting.allwomenstalk.com/way-to-get-your-child-to-exercise-and-like-it/)
-- [7 Ways to Be More Involved in Your Family ...](https://lifestyle.allwomenstalk.com/ways-to-be-more-involved-in-your-family/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
-- [8 Things Every New Mom Should Know ...](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
+- [7 Things to do when Your Child Says Something Embarrassing](https://parenting.allwomenstalk.com/things-to-do-when-your-child-says-something-embarrassing/)
+- [7 Useful Tips for Parenting a Child with ADHD](https://parenting.allwomenstalk.com/useful-tips-for-parenting-a-child-with-adhd/)
+- [7 Ways to Be More Involved in Your Family](https://lifestyle.allwomenstalk.com/ways-to-be-more-involved-in-your-family/)
+- [7 Important Things Every Child Should do](https://parenting.allwomenstalk.com/important-things-every-child-should-do/)
+- [7 Harmless, but Gross, Health Issues You Might Come across as a Parent](https://parenting.allwomenstalk.com/harmless-but-gross-health-issues-you-might-come-across-as-a-parent/)
+- [7 Lessons to Teach Your Daughter about Childhood Friendships](https://parenting.allwomenstalk.com/lessons-to-teach-your-daughter-about-childhood-friendships/)
+- [7 Steps to Get Your Child Organized](https://parenting.allwomenstalk.com/steps-to-get-your-child-organized/)
+- [11 Fun Ways to Introduce Your Child to New Cultures](https://parenting.allwomenstalk.com/fun-ways-to-introduce-your-child-to-new-cultures/)
+- [7 Ways Parents Can Prevent Eating Disorders](https://parenting.allwomenstalk.com/ways-parents-can-prevent-eating-disorders/)
+- [7 Way to Get Your Child to Exercise and like It](https://parenting.allwomenstalk.com/way-to-get-your-child-to-exercise-and-like-it/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [8 Things Every New Mom Should Know](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Beautiful Video Where One Child Tells the Story of Everything His Mom Does for Him ..."
+title: "Beautiful Video Where One Child Tells the Story of Everything His Mom Does for Him"
 description: "Many moms who have to work feel guilty for what they’re doing, and many stay at home moms wonder if they’re actually doing everything they can to honor…"
 url: "https://parenting.allwomenstalk.com/touching-short-film-thanks-moms-around-the-world/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Beautiful Video Where One Child Tells the Story of Everything His Mom Does for Him ...
+# Beautiful Video Where One Child Tells the Story of Everything His Mom Does for Him
 
 Many moms who have to work feel guilty for what they’re doing, and many stay at home moms wonder if they’re actually doing everything they can to honor themselves and their kids. Either situation often causes women to feel like they’re doing something wrong, but Moms – you’re doing your best, and that is good enough! Your kids love you because you love them!
 
@@ -16,18 +16,18 @@ Share it now with your parents or kids.
 
 ## Related Posts
 
-- [Kids Are the Best Clients, and Here's Why ...](https://parenting.allwomenstalk.com/kids-are-the-best-clients-and-heres-why/)
-- [7 Ways Teens Can Be Activists ...](https://teen.allwomenstalk.com/ways-teens-can-be-activists/)
 - [why do babies like crinkle sounds](https://parenting.allwomenstalk.com/engaging-baby-toys-your-little-one-will-love/)
-- [7 Tips on Raising Bilingual Children ...](https://parenting.allwomenstalk.com/tips-on-raising-bilingual-children/)
-- [9 Infographics for Helping the Elderly in Your Fam...](https://health.allwomenstalk.com/infographics-for-helping-the-elderly-in-your-family/)
-- [7 Ways Video Games Can Educate Children ...](https://parenting.allwomenstalk.com/ways-video-games-can-educate-children/)
-- [Are You in Danger of Spoiling Your Kids? ...](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
-- [7 Things You Shouldn't Waste Time Stressing over a...](https://parenting.allwomenstalk.com/things-you-shouldnt-waste-time-stressing-over-as-a-parent/)
+- [Are You in Danger of Spoiling Your Kids?](https://parenting.allwomenstalk.com/warning-signs-you-may-be-spoiling-your-kids/)
 - [making vegetables fun for kids](https://parenting.allwomenstalk.com/ways-to-make-veggies-fun-for-your-kids/)
-- [7 Ways to Share Christmas Magic with Your Children...](https://parenting.allwomenstalk.com/ways-to-share-christmas-magic-with-your-children/)
-- [Cook's Love for Mother Earth Revealed...](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
-- [Music to Our Eyes ...](https://allwomenstalk.com/music-to-our-eyes/)
+- [7 Tips on Raising Bilingual Children](https://parenting.allwomenstalk.com/tips-on-raising-bilingual-children/)
+- [7 Ways Video Games Can Educate Children](https://parenting.allwomenstalk.com/ways-video-games-can-educate-children/)
+- [7 Ways to Share Christmas Magic with Your Children](https://parenting.allwomenstalk.com/ways-to-share-christmas-magic-with-your-children/)
+- [9 Infographics for Helping the Elderly in Your Family](https://health.allwomenstalk.com/infographics-for-helping-the-elderly-in-your-family/)
+- [Kids Are the Best Clients, and Here's Why](https://parenting.allwomenstalk.com/kids-are-the-best-clients-and-heres-why/)
+- [7 Ways Teens Can Be Activists](https://teen.allwomenstalk.com/ways-teens-can-be-activists/)
+- [7 Things You Shouldn't Waste Time Stressing over as a Parent](https://parenting.allwomenstalk.com/things-you-shouldnt-waste-time-stressing-over-as-a-parent/)
+- [Cook's Love for Mother Earth Revealed](https://celebs.allwomenstalk.com/cooks-love-for-mother-earth-revealed/)
+- [Music to Our Eyes](https://allwomenstalk.com/music-to-our-eyes/)
 
 ## Site Information
 

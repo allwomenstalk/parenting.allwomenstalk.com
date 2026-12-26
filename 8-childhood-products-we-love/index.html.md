@@ -1,12 +1,12 @@
 ---
-title: "8 Childhood Products We Love ..."
-description: "Jelly Shoes; Slap on Wrist Bracelet; Full House and Saved by the Bell; My Little Pony and Strawberry Shortcake; Video Games"
+title: "8 Childhood Products We Love"
+description: "Let’s see, I was born on January 4 of 1985. I am 26 years old today, so that means, I will be telling you products from the 80’s and 90’s."
 url: "https://parenting.allwomenstalk.com/8-childhood-products-we-love/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 8 Childhood Products We Love ...
+# 8 Childhood Products We Love
 
 Let’s see, I was born on January 4 of 1985. I am 26 years old today, so that means, I will be telling you products from the 80’s and 90’s. These are all things that I owned at one point. Actually, I came across some of my old toys and books from when I was a child not too long ago. Let me give you 8 childhood products we love …
 
@@ -48,18 +48,18 @@ Top Photo Credit: [CharmaineZoe](https://www.flickr.com/photos/charmainezoe/3372
 
 ## Related Posts
 
-- [marc jacobs laptop sleeve](https://lifestyle.allwomenstalk.com/nifty-neoprene-laptop-cases/)
-- [7 Great 2 in 1 Products to Try ...](https://beauty.allwomenstalk.com/great-in-1-products-to-try/)
+- [Shopping Tips: 8 Adorably Charming Things You Can Buy Pre-Loved](https://money.allwomenstalk.com/shopping-tips-adorably-charming-things-you-can-buy-used/)
 - [babies r us costumes](https://parenting.allwomenstalk.com/great-items-from-babiesrus/)
-- [Getting to Know ETSY Shop: Vint Design ...](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
+- [Shopping Tips: 8 Lovely and Indispensable Things You Should Always Buy New](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
 - [coolest cars under 18000](https://money.allwomenstalk.com/great-cars-under-18000/)
-- [Shopping Tips: 8 Adorably Charming Things You Can ...](https://money.allwomenstalk.com/shopping-tips-adorably-charming-things-you-can-buy-used/)
 - [refillable powder compact with mirror](https://makeup.allwomenstalk.com/stylish-compacts/)
-- [Shopping Tips: 8 Lovely and Indispensable Things Y...](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
-- [docking stations for ipods](https://lifestyle.allwomenstalk.com/fun-ipod-docks/)
+- [7 Great 2 in 1 Products to Try](https://beauty.allwomenstalk.com/great-in-1-products-to-try/)
 - [what i bought today](https://lifestyle.allwomenstalk.com/things-i-bought-today/)
-- [8 Free Craft Items for Kids ...](https://parenting.allwomenstalk.com/8-free-craft-items-for-kids/)
-- [7 Scrumptious Kid-Friendly Holiday Goodies the Lit...](https://food.allwomenstalk.com/scrumptious-kid-friendly-holiday-goodies-the-little-ones-will-love/)
+- [marc jacobs laptop sleeve](https://lifestyle.allwomenstalk.com/nifty-neoprene-laptop-cases/)
+- [docking stations for ipods](https://lifestyle.allwomenstalk.com/fun-ipod-docks/)
+- [Getting to Know ETSY Shop: Vint Design](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
+- [8 Free Craft Items for Kids](https://parenting.allwomenstalk.com/8-free-craft-items-for-kids/)
+- [7 Scrumptious Kid-Friendly Holiday Goodies the Little Ones Will Love](https://food.allwomenstalk.com/scrumptious-kid-friendly-holiday-goodies-the-little-ones-will-love/)
 
 ## Site Information
 

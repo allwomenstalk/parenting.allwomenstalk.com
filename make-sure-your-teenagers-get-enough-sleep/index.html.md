@@ -1,12 +1,12 @@
 ---
-title: "Make Sure Your Teenagers Get Enough Sleep ..."
-description: "Things on Their Mind; How’s School?; Keeping Fit; Watch Their Drinks; How’s Their Diet"
+title: "Make Sure Your Teenagers Get Enough Sleep"
+description: "Trying to get a teenager to go to bed when they’re watching something on TV, or are fully engrossed in a computer game, can be a difficult thing to do."
 url: "https://parenting.allwomenstalk.com/make-sure-your-teenagers-get-enough-sleep/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2019-03-09"
 ---
 
-# Make Sure Your Teenagers Get Enough Sleep ...
+# Make Sure Your Teenagers Get Enough Sleep
 
 Trying to get a [teenager](https://parenting.allwomenstalk.com/teenage-phases-your-daughter-may-go-through/) to go to bed when they’re watching something on TV, or are fully engrossed in a computer game, can be a difficult thing to do. Many teenagers don’t see the importance of going to bed at a set time or before it gets dark outside. It’s vital to instill a good sleep routine at an early age as it can affect the way they see sleeping routines as they get older. If they don’t feel that a sleeping pattern is important, then this is the message they might feed down to their own kids in the future. Here are some **ways to make sure your teenager gets enough sleep**.
 
@@ -40,18 +40,18 @@ It would also be worth checking that their sleep environment is a comfortable on
 
 ## Related Posts
 
-- [7 Tips to Stop Bedwetting ...](https://parenting.allwomenstalk.com/tips-to-stop-bedwetting/)
+- [Why You Shouldn't Hit the Snooze Button](https://health.allwomenstalk.com/why-you-shouldnt-hit-the-snooze-button/)
+- [7 Reasons Why Sleeping Early is Important](https://sleep.allwomenstalk.com/reasons-sleeping-early-is-important/)
+- [How You Can Use CBD Gummies for Better Sleep](https://allwomenstalk.com/use-cbd-gummies-for-better-sleep/)
+- [5 Easy Habits to Get Better Sleep](https://sleep.allwomenstalk.com/easy-habits-get-better-sleep/)
+- [15 Small Things to Drastically Improve Your Morning Routine](https://lifestyle.allwomenstalk.com/improve-morning-routine-tips/)
+- [7 Tips to Stop Bedwetting](https://parenting.allwomenstalk.com/tips-to-stop-bedwetting/)
 - [infant side sleep positioner](https://parenting.allwomenstalk.com/sleep-safety-tips-for-your-baby/)
-- [15 Small Things to Drastically Improve Your Mornin...](https://lifestyle.allwomenstalk.com/improve-morning-routine-tips/)
-- [7 Ways to Get Your Child to Sleep ...](https://parenting.allwomenstalk.com/7-ways-to-get-your-child-to-sleep/)
-- [5 Easy Habits to Get Better Sleep ...](https://sleep.allwomenstalk.com/easy-habits-get-better-sleep/)
-- [How You Can Use CBD Gummies for Better Sleep ...](https://allwomenstalk.com/use-cbd-gummies-for-better-sleep/)
-- [8 Problems Hypnotherapy Can Help ...](https://health.allwomenstalk.com/8-problems-hypnotherapy-can-help/)
-- [7 Reasons Why Sleeping Early is Important ...](https://sleep.allwomenstalk.com/reasons-sleeping-early-is-important/)
-- [Why You Shouldn't Hit the Snooze Button ...](https://health.allwomenstalk.com/why-you-shouldnt-hit-the-snooze-button/)
+- [7 Ways to Get Your Child to Sleep](https://parenting.allwomenstalk.com/7-ways-to-get-your-child-to-sleep/)
 - [gf bf sleep pic](https://beauty.allwomenstalk.com/pros-of-a-beauty-sleep/)
-- [Quick Tip: Allot Ample Sleep Time ...](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
-- [How to Have a Better Healthy Sleep ...](https://allwomenstalk.com/how-to-have-a-better-healthy-sleep/)
+- [8 Problems Hypnotherapy Can Help](https://health.allwomenstalk.com/8-problems-hypnotherapy-can-help/)
+- [Quick Tip: Allot Ample Sleep Time](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
+- [How to Have a Better Healthy Sleep](https://allwomenstalk.com/how-to-have-a-better-healthy-sleep/)
 
 ## Site Information
 

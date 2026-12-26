@@ -1,12 +1,12 @@
 ---
-title: "8 Foods to Avoid While Breastfeeding ..."
-description: "Alcohol; Caffeine; Chocolate; Excessive Sugar; Lactose"
+title: "8 Foods to Avoid While Breastfeeding"
+description: "Experts maintain that there are no foods that must be avoided while breastfeeding."
 url: "https://parenting.allwomenstalk.com/8-foods-to-avoid-while-breastfeeding/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 8 Foods to Avoid While Breastfeeding ...
+# 8 Foods to Avoid While Breastfeeding
 
 Experts maintain that there are no foods that must be avoided while breastfeeding. La Leche League International suggests mothers keep a close eye on baby and avoid foods they feel have caused adverse reactions in the child. What are the most common foods to look out for? Here are 8 [foods to avoid](https://food.allwomenstalk.com/critical-foods-to-avoid-if-you-suffer-from-anxiety/) while breastfeeding.
 
@@ -50,18 +50,18 @@ Top Photo Credit: [Ben Hill](https://www.flickr.com/photos/ben_hill/5029815859/)
 
 ## Related Posts
 
-- [7 Foods I Didn't Think I'd like but do ...](https://cooking.allwomenstalk.com/7-foods-i-didnt-think-id-like-but-do/)
-- [yummy frozen food](https://food.allwomenstalk.com/amazingly-yummy-and-healthy-frozen-foods/)
-- [Top 9 Health Foods of 2012 ...](https://diet.allwomenstalk.com/top-health-foods-of/)
-- [9 Foods Named after People ...](https://celebs.allwomenstalk.com/9-foods-named-after-people/)
-- [things that go together like peanut butter and jel...](https://cooking.allwomenstalk.com/7-foods-that-you-didnt-realize-go-together/)
+- [9 Foods Named after People](https://celebs.allwomenstalk.com/9-foods-named-after-people/)
+- [7 Quick but Nutritious Breakfast Ideas](https://diet.allwomenstalk.com/quick-but-nutritious-breakfast-ideas/)
+- [Top 9 Health Foods of 2012](https://diet.allwomenstalk.com/top-health-foods-of/)
+- [9 Absolutely Mouthwatering Mood Foods to Drive Away Those Blues](https://food.allwomenstalk.com/absolutely-mouthwatering-mood-foods-to-drive-away-those-blues/)
+- [things that go together like peanut butter and jelly](https://cooking.allwomenstalk.com/7-foods-that-you-didnt-realize-go-together/)
+- [12 Iconic Foods](https://cooking.allwomenstalk.com/12-iconic-foods/)
 - [healthy fast food dinner choices](https://diet.allwomenstalk.com/healthy-fast-foods-to-opt-for/)
-- [9 Absolutely Mouthwatering Mood Foods to Drive Awa...](https://food.allwomenstalk.com/absolutely-mouthwatering-mood-foods-to-drive-away-those-blues/)
-- [7 Quick but Nutritious Breakfast Ideas ...](https://diet.allwomenstalk.com/quick-but-nutritious-breakfast-ideas/)
-- [12 Iconic Foods ...](https://cooking.allwomenstalk.com/12-iconic-foods/)
-- [7 Healthy Snacks to Have before Dinner ...](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
-- [7 Foods to Avoid While Pregnant ...](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
-- [8 Food Additvies to Steer Clear of ...](https://diet.allwomenstalk.com/food-additvies-to-steer-clear-of/)
+- [7 Foods I Didn't Think I'd like but do](https://cooking.allwomenstalk.com/7-foods-i-didnt-think-id-like-but-do/)
+- [7 Healthy Snacks to Have before Dinner](https://diet.allwomenstalk.com/healthy-snacks-to-have-before-dinner/)
+- [yummy frozen food](https://food.allwomenstalk.com/amazingly-yummy-and-healthy-frozen-foods/)
+- [7 Foods to Avoid While Pregnant](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
+- [8 Food Additvies to Steer Clear of](https://diet.allwomenstalk.com/food-additvies-to-steer-clear-of/)
 
 ## Site Information
 

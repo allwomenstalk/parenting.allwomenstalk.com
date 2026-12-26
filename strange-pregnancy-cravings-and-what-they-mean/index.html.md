@@ -1,12 +1,12 @@
 ---
-title: "9 Strange Pregnancy Cravings and What They Mean ..."
-description: "Chocolate on Everything; Spice is Nice; Make It Rare; Dirty Deeds (Done Dirt Cheap); In a Pickle"
+title: "9 Strange Pregnancy Cravings and What They Mean"
+description: "Strange pregnancy cravings make for funny anecdotes, but they're also riddles."
 url: "https://parenting.allwomenstalk.com/strange-pregnancy-cravings-and-what-they-mean/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 9 Strange Pregnancy Cravings and What They Mean ...
+# 9 Strange Pregnancy Cravings and What They Mean
 
 Strange pregnancy cravings make for funny anecdotes, but they're also riddles. When you have weird cravings during pregnancy, your body's trying to tell you something. You may need more of a certain mineral or less of something else. Of course, you may also simply find the taste of pickles and chocolate ice cream really tasty. Still, it's a good idea to do some research and even talk to your doctor when you experience strange pregnancy cravings. Take a look at these and see if any of them sound familiar!
 
@@ -52,18 +52,18 @@ Sometimes a craving is just a craving and it doesn't necessarily point to anythi
 
 ## Related Posts
 
-- [opportunities in life](https://parenting.allwomenstalk.com/new-life-opportunities-to-enjoy-after-the-kids-are-grown/)
-- [what to bring for babysitting](https://parenting.allwomenstalk.com/must-have-items-to-bring-when-you-babysit/)
-- [baby chiropractor benefits](https://parenting.allwomenstalk.com/amazing-benefits-of-chiropractic-care-for-newborns/)
-- [how becoming a parent changes you](https://parenting.allwomenstalk.com/positive-and-negative-ways-life-changes-when-you-become-a-parent/)
-- [how to stay sane as a stay at home mom](https://parenting.allwomenstalk.com/tips-on-how-to-stay-sane-as-a-new-mom/)
 - [mommy needs a break](https://parenting.allwomenstalk.com/ways-for-moms-to-get-a-break-without-a-sitter/)
-- [motherhood easy](https://parenting.allwomenstalk.com/ways-to-make-motherhood-easier-in-the-early-years/)
-- [stepmom vs mom](https://parenting.allwomenstalk.com/important-things-every-stepmom-must-know-and-remember/)
-- [pros and cons of parenthood](https://parenting.allwomenstalk.com/pros-and-cons-of-postponing-parenthood/)
+- [how becoming a parent changes you](https://parenting.allwomenstalk.com/positive-and-negative-ways-life-changes-when-you-become-a-parent/)
 - [5 qualities of mother](https://parenting.allwomenstalk.com/lovable-qualities-of-a-great-mother/)
-- [8 Strangest Pregnancy Cravings ...](https://parenting.allwomenstalk.com/strangest-pregnancy-cravings/)
-- [7 Things a Pregnant Woman Needs in Her Diet ...](https://parenting.allwomenstalk.com/things-a-pregnant-woman-needs-in-her-diet/)
+- [baby chiropractor benefits](https://parenting.allwomenstalk.com/amazing-benefits-of-chiropractic-care-for-newborns/)
+- [what to bring for babysitting](https://parenting.allwomenstalk.com/must-have-items-to-bring-when-you-babysit/)
+- [motherhood easy](https://parenting.allwomenstalk.com/ways-to-make-motherhood-easier-in-the-early-years/)
+- [pros and cons of parenthood](https://parenting.allwomenstalk.com/pros-and-cons-of-postponing-parenthood/)
+- [stepmom vs mom](https://parenting.allwomenstalk.com/important-things-every-stepmom-must-know-and-remember/)
+- [how to stay sane as a stay at home mom](https://parenting.allwomenstalk.com/tips-on-how-to-stay-sane-as-a-new-mom/)
+- [opportunities in life](https://parenting.allwomenstalk.com/new-life-opportunities-to-enjoy-after-the-kids-are-grown/)
+- [8 Strangest Pregnancy Cravings](https://parenting.allwomenstalk.com/strangest-pregnancy-cravings/)
+- [7 Things a Pregnant Woman Needs in Her Diet](https://parenting.allwomenstalk.com/things-a-pregnant-woman-needs-in-her-diet/)
 
 ## Site Information
 

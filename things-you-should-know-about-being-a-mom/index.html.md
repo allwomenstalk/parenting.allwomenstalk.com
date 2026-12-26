@@ -1,12 +1,12 @@
 ---
-title: "I Miss My Mom - 7 Realities That Make Me Say That ..."
-description: "Sleep; Babies Love Non-Toys; Going out Will Never Be the Same; You Will Become That Annoying Parent with the Camera; Milestones Don’t Matter"
+title: "I Miss My Mom - 7 Realities That Make Me Say That"
+description: "If you’re anything like me, you’re a parent that missed the memo on all the unexpected things about being a parent, the things you should know about…"
 url: "https://parenting.allwomenstalk.com/things-you-should-know-about-being-a-mom/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2022-09-06"
 ---
 
-# I Miss My Mom \- 7 Realities That Make Me Say That ...
+# I Miss My Mom \- 7 Realities That Make Me Say That
 
 If you’re anything like me, you’re a parent that missed the memo on all the unexpected things about being a parent, the things you should know about being a mom, and the things no one tells you when you’re pregnant. Everyone likes to give unsolicited parenting advice but no one likes to really cover the issues faced as a new mom. I don’t know if it’s a gross oversight or just something that people gloss over when talking about how glamorous parenthood is but, either way, we’re pulling back the curtain, shattering the illusion.
 
@@ -42,18 +42,18 @@ It may seem a little bit like parenting is going to be more trouble than fun but
 
 ## Related Posts
 
-- [7 Marvelous, Meticulous Ways in Which We Can Benef...](https://lifestyle.allwomenstalk.com/marvelous-meticulous-ways-in-which-we-can-benefit-from-social-networking/)
-- [15 Common Dreams and Their Possible Meanings ...](https://paranormal.allwomenstalk.com/common-dreams-and-their-possible-meanings/)
-- [7 Wonderful Things to Learn from Your Grandmother ...](https://inspiration.allwomenstalk.com/wonderful-things-to-learn-from-your-grandmother/)
-- [9 Popular Myths about Mental Illness That Aren't T...](https://health.allwomenstalk.com/popular-myths-about-mental-illness-that-arent-true/)
-- [7 Important Lessons Schools Should Teach, but Don'...](https://lifestyle.allwomenstalk.com/important-lessons-schools-should-teach-but-dont/)
-- [7 Little, Wonderful Things to Love about Living .....](https://inspiration.allwomenstalk.com/little-wonderful-things-to-love-about-living/)
-- [7 Good Things to Know about Making Important Life ...](https://inspiration.allwomenstalk.com/good-things-to-know-about-making-important-life-decisions/)
+- [7 Things to Remember when You Have a Mental Illness](https://health.allwomenstalk.com/things-to-remember-when-you-have-a-mental-illness/)
 - [how to tone abs female](https://fitness.allwomenstalk.com/abs-lies-that-everyone-needs-to-know/)
+- [15 Common Dreams and Their Possible Meanings](https://paranormal.allwomenstalk.com/common-dreams-and-their-possible-meanings/)
+- [7 Marvelous, Meticulous Ways in Which We Can Benefit from Social Networking](https://lifestyle.allwomenstalk.com/marvelous-meticulous-ways-in-which-we-can-benefit-from-social-networking/)
 - [funny things to be thankful for](https://inspiration.allwomenstalk.com/things-to-be-thankful-for-even-when-the-going-gets-tough/)
-- [7 Things to Remember when You Have a Mental Illnes...](https://health.allwomenstalk.com/things-to-remember-when-you-have-a-mental-illness/)
-- [7 Flowers That Remind Me That Life is Good …](https://gardening.allwomenstalk.com/7-flowers-that-remind-me-that-life-is-good/)
-- [7 Books That Will Make You Cry ...](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
+- [7 Wonderful Things to Learn from Your Grandmother](https://inspiration.allwomenstalk.com/wonderful-things-to-learn-from-your-grandmother/)
+- [7 Good Things to Know about Making Important Life Decisions](https://inspiration.allwomenstalk.com/good-things-to-know-about-making-important-life-decisions/)
+- [9 Popular Myths about Mental Illness That Aren't True](https://health.allwomenstalk.com/popular-myths-about-mental-illness-that-arent-true/)
+- [7 Little, Wonderful Things to Love about Living](https://inspiration.allwomenstalk.com/little-wonderful-things-to-love-about-living/)
+- [7 Important Lessons Schools Should Teach, but Don't](https://lifestyle.allwomenstalk.com/important-lessons-schools-should-teach-but-dont/)
+- [7 Flowers That Remind Me That Life is Good](https://gardening.allwomenstalk.com/7-flowers-that-remind-me-that-life-is-good/)
+- [7 Books That Will Make You Cry](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
 
 ## Site Information
 

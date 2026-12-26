@@ -1,12 +1,12 @@
 ---
-title: "7 Creepy Myths That Might Be Scaring Your Kids ..."
-description: "Bloody Mary; Under the Bed; La Mala Hora; White Lady; Cuco the Child Eater"
+title: "7 Creepy Myths That Might Be Scaring Your Kids"
+description: "We all grew up with those creepy myths that scared the dickens out of us as kids. Truth be told, some of them still creep me out to this day."
 url: "https://parenting.allwomenstalk.com/creepy-myths-that-might-be-scaring-your-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2014-03-21"
 ---
 
-# 7 Creepy Myths That Might Be Scaring Your Kids ...
+# 7 Creepy Myths That Might Be Scaring Your Kids
 
 We all grew up with those creepy myths that scared the dickens out of us as kids. Truth be told, some of them still creep me out to this day. Imagine my horror when one of my kids came home totally freaked out because he heard one of these urban myths and was terrified to go to sleep that night. If your child suddenly can’t sleep, you might want to ask him if he’s heard something scary lately. In the meantime, read through these creepy myths so you have an idea of what you might be facing.
 
@@ -42,18 +42,18 @@ What creepy myth scared you most as a kid? Does it still scare you today?
 
 ## Related Posts
 
+- [how to discipline a child with oppositional defiant disorder](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
+- [are parents responsible for their children's behavior debate](https://parenting.allwomenstalk.com/reasons-to-stop-blaming-parents-for-a-childs-misbehavior/)
+- [signs toddlers are ready for potty training](https://parenting.allwomenstalk.com/easy-to-recognize-signs-that-your-toddler-is-ready-to-potty-train/)
 - [7 ways to build good relationship with my family](https://teen.allwomenstalk.com/ways-to-bond-with-your-parents/)
-- [anger management skills for kids](https://parenting.allwomenstalk.com/ways-to-teach-your-child-anger-management-skills/)
 - [kids playing in the playground](https://fitness.allwomenstalk.com/exercises-you-can-do-at-the-playground-while-your-kids-play/)
+- [anger management skills for kids](https://parenting.allwomenstalk.com/ways-to-teach-your-child-anger-management-skills/)
+- [how's your relationship with your parents](https://teen.allwomenstalk.com/ways-to-improve-your-relationship-with-your-parents/)
 - [computers games for toddlers](https://parenting.allwomenstalk.com/games-children-used-before-technology-came-along/)
 - [missing grandparents](https://parenting.allwomenstalk.com/ways-to-fill-in-the-gaps-left-by-far-away-or-missing-grandparents/)
-- [how to discipline a child with oppositional defian...](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
-- [are parents responsible for their children's behav...](https://parenting.allwomenstalk.com/reasons-to-stop-blaming-parents-for-a-childs-misbehavior/)
-- [signs toddlers are ready for potty training](https://parenting.allwomenstalk.com/easy-to-recognize-signs-that-your-toddler-is-ready-to-potty-train/)
 - [wearing activities](https://parenting.allwomenstalk.com/activities-that-your-kids-should-wear-a-helmet-for/)
-- [how's your relationship with your parents](https://teen.allwomenstalk.com/ways-to-improve-your-relationship-with-your-parents/)
-- [5 Vampire Myths ...](https://twilight.allwomenstalk.com/5-vampire-myths/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [5 Vampire Myths](https://twilight.allwomenstalk.com/5-vampire-myths/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
 
 ## Site Information
 

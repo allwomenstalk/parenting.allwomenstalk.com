@@ -1,12 +1,12 @@
 ---
-title: "7 Good Habits for Your Children That You Should Model Every Day ..."
-description: "Good Manners; Responsibility; Healthy Eating; Exercise; Empathy"
+title: "7 Good Habits for Your Children That You Should Model Every Day"
+description: "There are loads of good habits for your children to learn, but that means you have to teach them."
 url: "https://parenting.allwomenstalk.com/good-habits-for-your-children-that-you-should-model-every-day/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Good Habits for Your Children That You Should Model Every Day ...
+# 7 Good Habits for Your Children That You Should Model Every Day
 
 There are loads of good habits for your children to learn, but that means you have to teach them. One of the best ways to get your kids to learn these things is to model them each and every day. Kids absorb vast amounts of knowledge simply by observing the world around them. So it follows that the way you act is the way they’re going to act. I know that can be scary, and the occasional slip up is sure to happen, but if you show off good habits for your children, they’ll likely follow suit.
 
@@ -43,17 +43,17 @@ What do you model for your kids? Do you think it changes the way they think and 
 ## Related Posts
 
 - [signs of poor parenting](https://parenting.allwomenstalk.com/sure-ways-to-spot-bad-parenting/)
-- [stay connected to family](https://lifestyle.allwomenstalk.com/ways-to-stay-connected-with-your-family/)
-- [how to discipline a child with oppositional defian...](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
 - [don't fence me in dance moms](https://parenting.allwomenstalk.com/things-to-think-about-before-enrolling-your-daughter-in-ballet/)
-- [tween tumblr](https://parenting.allwomenstalk.com/ways-to-tell-that-your-child-has-entered-the-terrible-tweens/)
-- [childhood myths told by parents](https://parenting.allwomenstalk.com/creepy-myths-that-might-be-scaring-your-kids/)
-- [homework meltdown](https://parenting.allwomenstalk.com/tips-to-get-through-homework-time-without-a-meltdown-from-you-or-your-kid/)
 - [how to love studying everyday](https://parenting.allwomenstalk.com/ways-to-help-your-kids-to-love-studying/)
-- [make difference in the world](https://teen.allwomenstalk.com/ways-teens-can-make-a-difference-in-the-world/)
+- [stay connected to family](https://lifestyle.allwomenstalk.com/ways-to-stay-connected-with-your-family/)
+- [homework meltdown](https://parenting.allwomenstalk.com/tips-to-get-through-homework-time-without-a-meltdown-from-you-or-your-kid/)
+- [tween tumblr](https://parenting.allwomenstalk.com/ways-to-tell-that-your-child-has-entered-the-terrible-tweens/)
 - [negotiate with parents](https://teen.allwomenstalk.com/helpful-tips-for-negotiating-with-your-parents/)
-- [Top 7 Things to Teach Your Children ...](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [7 Healthy Habits to Teach Your Children ...](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
+- [make difference in the world](https://teen.allwomenstalk.com/ways-teens-can-make-a-difference-in-the-world/)
+- [childhood myths told by parents](https://parenting.allwomenstalk.com/creepy-myths-that-might-be-scaring-your-kids/)
+- [how to discipline a child with oppositional defiant disorder](https://parenting.allwomenstalk.com/ways-to-manage-oppositional-defiant-disorder-in-children/)
+- [Top 7 Things to Teach Your Children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Healthy Habits to Teach Your Children](https://parenting.allwomenstalk.com/7-healthy-habits-to-teach-your-children/)
 
 ## Site Information
 

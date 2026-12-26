@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Backyard Games to Please Any Kid ..."
-description: "Everybody’s It; Sack Hop Race; Ghost in the Graveyard; Sock Tag; Hide and Seek"
+title: "7 Fun Backyard Games to Please Any Kid"
+description: "The weather is starting to warm up, so fun backyard games are a must for keeping the little ones entertained."
 url: "https://parenting.allwomenstalk.com/fun-backyard-games-to-please-any-kid/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fun Backyard Games to Please Any Kid ...
+# 7 Fun Backyard Games to Please Any Kid
 
 The weather is starting to warm up, so fun backyard games are a must for keeping the little ones entertained. Playing outside is great for kids because it gets their little eyes pried off the television or tablet screen, it gives them a chance to burn some calories and some energy and it encourages them to use their imagination. Sometimes, though, it can be hard to get them started on outdoor fun, so use these fun backyard games to inspire them to have some fun, get some fresh air and do something new.
 
@@ -42,18 +42,18 @@ What’s your favorite backyard game? Would these choices keep your kids enterta
 
 ## Related Posts
 
-- [9 Themed Races That You'll Want to Run ...](https://running.allwomenstalk.com/themes-races-that-youll-want-to-run/)
+- [7 Creative Ways to Celebrate National Poetry Month](https://books.allwomenstalk.com/creative-ways-to-celebrate-national-poetry-month/)
+- [7 Places to Get Free Stuff on Your Birthday](https://money.allwomenstalk.com/places-to-get-free-stuff-on-your-birthday/)
 - [date ideas for broke couples](https://love.allwomenstalk.com/fun-date-ideas-you-can-do-on-a-25-budget/)
-- [7 Creative Ways to Celebrate National Poetry Month...](https://books.allwomenstalk.com/creative-ways-to-celebrate-national-poetry-month/)
-- [9 Fun Activities to Try with Your Child That Don't...](https://parenting.allwomenstalk.com/fun-activities-to-try-with-your-child-that-doesnt-involve-the-tv/)
-- [children s party themes](https://parenting.allwomenstalk.com/childrens-party-theme-ideas/)
-- [7 Ways to Make Memories That Will Last ...](https://diy.allwomenstalk.com/ways-to-make-memories-that-will-last/)
 - [fun places to go in brooklyn](https://travel.allwomenstalk.com/fun-things-to-do-in-brooklyn/)
-- [7 Great and Unexpected Things to do This Spring .....](https://lifestyle.allwomenstalk.com/great-and-unexpected-things-to-do-this-spring/)
-- [7 Places to Get Free Stuff on Your Birthday ...](https://money.allwomenstalk.com/places-to-get-free-stuff-on-your-birthday/)
+- [9 Fun Activities to Try with Your Child That Don't Involve the TV](https://parenting.allwomenstalk.com/fun-activities-to-try-with-your-child-that-doesnt-involve-the-tv/)
+- [9 Themed Races That You'll Want to Run](https://running.allwomenstalk.com/themes-races-that-youll-want-to-run/)
+- [7 Great and Unexpected Things to do This Spring](https://lifestyle.allwomenstalk.com/great-and-unexpected-things-to-do-this-spring/)
+- [7 Ways to Make Memories That Will Last](https://diy.allwomenstalk.com/ways-to-make-memories-that-will-last/)
+- [children s party themes](https://parenting.allwomenstalk.com/childrens-party-theme-ideas/)
 - [funny things to do on a first date](https://love.allwomenstalk.com/fun-things-to-do-on-a-first-date/)
-- [7 Games to Keep Your Children Active ...](https://allwomenstalk.com/7-games-to-keep-your-children-active/)
-- [7 Brain-boosting Games for Your Kids ...](https://allwomenstalk.com/7-brain-boosting-games-for-your-kids/)
+- [7 Games to Keep Your Children Active](https://allwomenstalk.com/7-games-to-keep-your-children-active/)
+- [7 Brain-boosting Games for Your Kids](https://allwomenstalk.com/7-brain-boosting-games-for-your-kids/)
 
 ## Site Information
 

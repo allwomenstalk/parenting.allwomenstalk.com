@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Ways to Ring in the New Year with Kids ..."
-description: "Host a New Year's Eve Bash; Make a Time Capsule; Prepare Food; Make Decorations; Change Your Time Zone"
+title: "7 Fun Ways to Ring in the New Year with Kids"
+description: "If you can't get a sitter for New Years Eve, I've got a list of ways to ring in the new year with kids."
 url: "https://parenting.allwomenstalk.com/fun-ways-to-ring-in-the-new-year-with-kids/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Fun Ways to Ring in the New Year with Kids ...
+# 7 Fun Ways to Ring in the New Year with Kids
 
 If you can't get a sitter for New Years Eve, I've got a list of ways to ring in the new year with kids. Though the evening may not be what you'd planned, it can still be amazing. With these activities you could easily start a new holiday tradition that the entire family will enjoy. Here are 7 fun ways to ring in the New Year with kids.
 
@@ -42,18 +42,18 @@ I hope some of these ideas work well for your family. How does your family ring 
 
 ## Related Posts
 
-- [7 Brilliant Picnic Ideas for a Crowd ...](https://lifestyle.allwomenstalk.com/brilliant-picnic-ideas-for-a-crowd/)
-- [7 Fabulous Snowy Day Activities to Keep Your Kids ...](https://parenting.allwomenstalk.com/fabulous-snowy-day-activities-to-keep-your-kids-entertained/)
-- [easy hobbies](https://lifestyle.allwomenstalk.com/easy-hobbies-you-can-start-right-now/)
-- [loreal color riche shadow violet](https://lifestyle.allwomenstalk.com/fun-and-fabulous-ways-to-spend-time-with-your-family/)
-- [fun things to do at home alone](https://lifestyle.allwomenstalk.com/fun-activities-for-when-youre-home-alone/)
-- [are there any interesting places to visit in your ...](https://travel.allwomenstalk.com/ways-to-explore-your-hometown-for-free/)
 - [new year new hobbies](https://diy.allwomenstalk.com/hobbies-to-take-up-in-the-new-year-to-boost-your-creativity/)
-- [8 Trending Party Ideas and Hacks That You Will Lov...](https://lifestyle.allwomenstalk.com/trending-party-ideas-and-hacks-that-you-will-love/)
+- [fun things to do at home alone](https://lifestyle.allwomenstalk.com/fun-activities-for-when-youre-home-alone/)
+- [easy hobbies](https://lifestyle.allwomenstalk.com/easy-hobbies-you-can-start-right-now/)
+- [7 Brilliant Picnic Ideas for a Crowd](https://lifestyle.allwomenstalk.com/brilliant-picnic-ideas-for-a-crowd/)
+- [are there any interesting places to visit in your hometown](https://travel.allwomenstalk.com/ways-to-explore-your-hometown-for-free/)
 - [what to do on your day off](https://lifestyle.allwomenstalk.com/things-to-do-on-your-day-off/)
-- [7 Board Games You SHOULD Have on Hand ...](https://lifestyle.allwomenstalk.com/board-games-you-must-have-on-hand/)
-- [7 Fun Ways to Keep the Kids Entertained on a Holid...](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
-- [7 Ridiculously Fun Ideas for Kids ...](https://allwomenstalk.com/7-ridiculously-fun-ideas-for-kids/)
+- [7 Fabulous Snowy Day Activities to Keep Your Kids Entertained](https://parenting.allwomenstalk.com/fabulous-snowy-day-activities-to-keep-your-kids-entertained/)
+- [8 Trending Party Ideas and Hacks That You Will Love](https://lifestyle.allwomenstalk.com/trending-party-ideas-and-hacks-that-you-will-love/)
+- [7 Board Games You SHOULD Have on Hand](https://lifestyle.allwomenstalk.com/board-games-you-must-have-on-hand/)
+- [loreal color riche shadow violet](https://lifestyle.allwomenstalk.com/fun-and-fabulous-ways-to-spend-time-with-your-family/)
+- [7 Fun Ways to Keep the Kids Entertained on a Holiday](https://parenting.allwomenstalk.com/fun-ways-to-keep-the-kids-entertained-on-a-holiday/)
+- [7 Ridiculously Fun Ideas for Kids](https://allwomenstalk.com/7-ridiculously-fun-ideas-for-kids/)
 
 ## Site Information
 

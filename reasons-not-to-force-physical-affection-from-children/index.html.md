@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Not to Force Physical Affection from Children ..."
-description: "Forced Affection Isn't Genuine; It's Not Respecting Personal Space; It Pushes Them out of Their Comfort Zone; It Teaches Children to Deny Gut Feelings"
+title: "7 Reasons Not to Force Physical Affection from Children"
+description: "Showing love is a natural part of the human experience, however there are some great reasons not to force physical affection from children that are…"
 url: "https://parenting.allwomenstalk.com/reasons-not-to-force-physical-affection-from-children/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Reasons Not to Force Physical Affection from Children ...
+# 7 Reasons Not to Force Physical Affection from Children
 
 Showing love is a natural part of the human experience, however there are some great reasons not to force physical affection from children that are really important! It may sound counter-intuitive not to expect or strongly encourage a hug or kiss from children, but it's actually the better route. Here are some valid reasons not to force physical affection from children that will have you thinking twice!
 
@@ -44,18 +44,18 @@ It can be sticky when navigating how to approach the topic of affection and chil
 
 ## Related Posts
 
-- [why i don't like festivals](https://music.allwomenstalk.com/reasons-to-give-music-festivals-a-miss/)
-- [should i get a tinder](https://love.allwomenstalk.com/reasons-why-you-should-stay-away-from-tinder/)
-- [why marriage counseling fails](https://love.allwomenstalk.com/main-reasons-why-couples-therapy-fails/)
-- [is it wrong to cheat back](https://love.allwomenstalk.com/reasons-why-you-shouldnt-take-back-a-cheater/)
-- [health reasons to put down phone](https://inspiration.allwomenstalk.com/reasons-to-put-your-phone-down/)
 - [signs you're being taken advantage of at work](https://money.allwomenstalk.com/signs-youre-too-nice-at-work-and-why-thats-a-bad-thing/)
-- [he didn't call me back](https://love.allwomenstalk.com/reasons-he-hasnt-called-yet/)
-- [reasons to change last name](https://love.allwomenstalk.com/reasons-for-and-against-changing-your-name-after-marriage/)
-- [definition of friendship](https://lifestyle.allwomenstalk.com/reasons-you-need-friends-more-than-a-partner/)
+- [should i get a tinder](https://love.allwomenstalk.com/reasons-why-you-should-stay-away-from-tinder/)
 - [it's okay to be selfish](https://lifestyle.allwomenstalk.com/times-when-its-okay-to-be-selfish/)
-- [7 Reasons Not to Have Sex during Your Teen Years ....](https://allwomenstalk.com/7-reasons-not-to-have-sex-during-your-teen-years/)
-- [8 Signs of Child Abuse ...](https://allwomenstalk.com/8-signs-of-child-abuse/)
+- [why i don't like festivals](https://music.allwomenstalk.com/reasons-to-give-music-festivals-a-miss/)
+- [is it wrong to cheat back](https://love.allwomenstalk.com/reasons-why-you-shouldnt-take-back-a-cheater/)
+- [why marriage counseling fails](https://love.allwomenstalk.com/main-reasons-why-couples-therapy-fails/)
+- [he didn't call me back](https://love.allwomenstalk.com/reasons-he-hasnt-called-yet/)
+- [definition of friendship](https://lifestyle.allwomenstalk.com/reasons-you-need-friends-more-than-a-partner/)
+- [reasons to change last name](https://love.allwomenstalk.com/reasons-for-and-against-changing-your-name-after-marriage/)
+- [health reasons to put down phone](https://inspiration.allwomenstalk.com/reasons-to-put-your-phone-down/)
+- [7 Reasons Not to Have Sex during Your Teen Years](https://allwomenstalk.com/7-reasons-not-to-have-sex-during-your-teen-years/)
+- [8 Signs of Child Abuse](https://allwomenstalk.com/8-signs-of-child-abuse/)
 
 ## Site Information
 

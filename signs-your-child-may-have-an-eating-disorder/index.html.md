@@ -1,12 +1,12 @@
 ---
-title: "7 Signs Your Child May Have an Eating Disorder ..."
-description: "Exercise; Restrictive Diet; Clothes & Image; Websites; Missing Meals"
+title: "7 Signs Your Child May Have an Eating Disorder"
+description: "What are the signs your child may have an eating disorder? People with eating disorders can be very clever about hiding their condition."
 url: "https://parenting.allwomenstalk.com/signs-your-child-may-have-an-eating-disorder/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Signs Your Child May Have an Eating Disorder ...
+# 7 Signs Your Child May Have an Eating Disorder
 
 What are the signs your child may have an eating disorder? People with eating disorders can be very clever about hiding their condition. It's important not to be paranoid, and panic that because your child isn't that hungry one day they're developing an issue with food. But equally you should be aware of any potential problems. Here are some signs your child may have an eating disorder …
 
@@ -42,18 +42,18 @@ None of these are definite proof that your child has an eating disorder, and thi
 
 ## Related Posts
 
-- [7 Side-Splitting Signs You're Suffering from Senio...](https://funny.allwomenstalk.com/signs-youre-suffering-from-senioritis/)
-- [7 Signs of Eating Disorders Teens Should Be Aware ...](https://teen.allwomenstalk.com/signs-of-eating-disorders-teens-should-be-aware-of/)
-- [7 Signs You Need to Let Go More with Your Teenager...](https://parenting.allwomenstalk.com/signs-you-need-to-let-go-more-with-your-teenager/)
-- [7 Signs You Might Be a Chronic Perfectionist ...](https://health.allwomenstalk.com/signs-you-might-be-a-chronic-perfectionist/)
+- [Telltale Signs of Chronic Anxiety That You Shouldn't Ignore](https://health.allwomenstalk.com/telltale-signs-of-chronic-anxiety-that-you-shouldnt-ignore/)
 - [signs it's behind](https://funny.allwomenstalk.com/signs-that-youre-behind-the-times/)
-- [9 Signs and Symptoms of Fibromyalgia ...](https://health.allwomenstalk.com/signs-and-symptoms-of-fibromyalgia/)
-- [7 SIgns of Dehydration That Shouldn't Be Ignored ....](https://health.allwomenstalk.com/signs-of-dehydration-that-shouldnt-be-ignored/)
-- [Telltale Signs of Chronic Anxiety That You Shouldn...](https://health.allwomenstalk.com/telltale-signs-of-chronic-anxiety-that-you-shouldnt-ignore/)
-- [7 Signs You're Exercising Too Hard and  You Should...](https://fitness.allwomenstalk.com/signs-youre-exercising-too-hard-and-you-should-slow-down/)
-- [7 Signs of Depression That Mean You Should Get Hel...](https://mindfulness.allwomenstalk.com/signs-of-depression-that-mean-you-should-get-help/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
-- [8 Signs You Have an Overeating Problem ...](https://allwomenstalk.com/8-signs-you-have-an-overeating-problem/)
+- [7 Signs You Might Be a Chronic Perfectionist](https://health.allwomenstalk.com/signs-you-might-be-a-chronic-perfectionist/)
+- [7 Signs You Need to Let Go More with Your Teenager](https://parenting.allwomenstalk.com/signs-you-need-to-let-go-more-with-your-teenager/)
+- [9 Signs and Symptoms of Fibromyalgia](https://health.allwomenstalk.com/signs-and-symptoms-of-fibromyalgia/)
+- [7 Side-Splitting Signs You're Suffering from Senioritis](https://funny.allwomenstalk.com/signs-youre-suffering-from-senioritis/)
+- [7 SIgns of Dehydration That Shouldn't Be Ignored](https://health.allwomenstalk.com/signs-of-dehydration-that-shouldnt-be-ignored/)
+- [7 Signs of Depression That Mean You Should Get Help](https://mindfulness.allwomenstalk.com/signs-of-depression-that-mean-you-should-get-help/)
+- [7 Signs of Eating Disorders Teens Should Be Aware of](https://teen.allwomenstalk.com/signs-of-eating-disorders-teens-should-be-aware-of/)
+- [7 Signs You're Exercising Too Hard and  You Should Slow down](https://fitness.allwomenstalk.com/signs-youre-exercising-too-hard-and-you-should-slow-down/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [8 Signs You Have an Overeating Problem](https://allwomenstalk.com/8-signs-you-have-an-overeating-problem/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for when You Miss Your Baby after Returning to Work ..."
-description: "Ease Back into Work if Possible; Call and See How Things Are Going; Remind Yourself They Are in Good Hands; Keep Photos Close by"
+title: "7 Tips for when You Miss Your Baby after Returning to Work"
+description: "Returning to work can be very difficult after you have your baby. You have this precious new little person in your life and you are very attached to them."
 url: "https://parenting.allwomenstalk.com/tips-for-when-you-miss-your-baby-after-returning-to-work/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Tips for when You Miss Your Baby after Returning to Work ...
+# 7 Tips for when You Miss Your Baby after Returning to Work
 
 Returning to work can be very difficult after you have your baby. You have this precious new little person in your life and you are very attached to them. Additionally, you have gotten into the routine of being with them all the time while you were on maternity leave. This can make returning to work difficult but these tips can help.
 
@@ -42,18 +42,18 @@ Returning to work after a baby can be difficult but these tips can help. What wa
 
 ## Related Posts
 
-- [baby apps for new parents](https://apps.allwomenstalk.com/educational-apps-for-new-parents/)
 - [baby crib safety](https://parenting.allwomenstalk.com/rules-of-crib-safety-you-should-follow-with-your-baby/)
 - [mom with a blog](https://parenting.allwomenstalk.com/great-mommy-blogs-to-help-you-with-your-journey-as-a-mom/)
-- [sneaky mom](https://parenting.allwomenstalk.com/ways-to-sneak-in-exercise-with-a-newborn/)
 - [babymoon quotes](https://travel.allwomenstalk.com/tips-to-enjoy-your-babymoon/)
 - [how to complain to mom about company](https://parenting.allwomenstalk.com/hilariously-silly-things-all-mothers-complain-about/)
+- [baby apps for new parents](https://apps.allwomenstalk.com/educational-apps-for-new-parents/)
+- [sneaky mom](https://parenting.allwomenstalk.com/ways-to-sneak-in-exercise-with-a-newborn/)
 - [how to buy baby carrier](https://parenting.allwomenstalk.com/things-to-consider-when-buying-a-baby-carrier/)
 - [life with twins](https://parenting.allwomenstalk.com/ways-having-twins-will-change-your-life/)
-- [signs you're a good mom](https://parenting.allwomenstalk.com/signs-you-will-be-a-great-mom/)
 - [how to be a happier mum](https://parenting.allwomenstalk.com/ways-to-be-a-happier-mom/)
-- [7 Simple Tips on Weaning Your Baby ...](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
-- [7 Ways to Learn More about Your Newborn ...](https://allwomenstalk.com/7-ways-to-learn-more-about-your-newborn/)
+- [signs you're a good mom](https://parenting.allwomenstalk.com/signs-you-will-be-a-great-mom/)
+- [7 Simple Tips on Weaning Your Baby](https://parenting.allwomenstalk.com/7-simple-tips-on-weaning-your-baby/)
+- [7 Ways to Learn More about Your Newborn](https://allwomenstalk.com/7-ways-to-learn-more-about-your-newborn/)
 
 ## Site Information
 

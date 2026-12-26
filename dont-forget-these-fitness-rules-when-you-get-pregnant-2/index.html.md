@@ -1,12 +1,12 @@
 ---
-title: "Don't Forget These Fitness Rules, when You Get Pregnant ..."
-description: "Listen to Your Body; Stay Hydrated; Switch up Your Workouts; Be Consistent; Choose Healthy Foods That Nourish You"
+title: "Don't Forget These Fitness Rules, when You Get Pregnant"
+description: "Congratulations mommy on your growing miracle inside. Over the next 40 weeks your body will change in preparation for delivery."
 url: "https://parenting.allwomenstalk.com/dont-forget-these-fitness-rules-when-you-get-pregnant-2/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Don't Forget These Fitness Rules, when You Get Pregnant ...
+# Don't Forget These Fitness Rules, when You Get Pregnant
 
 Congratulations mommy on your growing miracle inside. Over the next 40 weeks your body will change in preparation for delivery. And now that you have decided to continue your exercise, great job! But certain rules always hold true in fitness whether you are carrying yourself through life solo or carrying a child in you. Simple things like listening to your body, staying hydrated, switching up your workouts, staying consistent and choosing foods to fuel you and aid your recovery can help you stay on track. It is also important to get plenty of sleep and enjoy the process. Fitness is not about just working to achieve results but also bettering your physical and mental health. Life is a journey so enjoy the process and focus on the betterment of you so you can better the lives of others each and every day!
 
@@ -42,18 +42,18 @@ So follow the rules and stick to it so you can achieve incredible results! And m
 
 ## Related Posts
 
-- [7 Easy Ways to Exercise when You Have a Baby on th...](https://parenting.allwomenstalk.com/easy-ways-to-exercise-when-you-have-a-baby-on-the-way/)
-- [7 Ways to Ease Back into Exercising after Giving B...](https://parenting.allwomenstalk.com/ways-to-ease-back-into-exercising-after-giving-birth/)
-- [8 Truths Only Pregnant 🤰🤰🤰🤰 Women Can Relate t...](https://parenting.allwomenstalk.com/truths-only-pregnant-women-can-relate-to/)
-- [maximalist eyeshadow avant azure](https://parenting.allwomenstalk.com/sure-fire-ways-to-get-through-a-natural-labor-for-women-who-just-dont-want-their-epidural/)
-- [7 Things to Focus on for Women Who Are Terrified b...](https://parenting.allwomenstalk.com/things-to-focus-on-for-women-who-are-terrified-by-their-upcoming-natural-labor/)
+- [7 Easy Ways to Exercise when You Have a Baby on the Way](https://parenting.allwomenstalk.com/easy-ways-to-exercise-when-you-have-a-baby-on-the-way/)
+- [7 Ways to Ease Back into Exercising after Giving Birth](https://parenting.allwomenstalk.com/ways-to-ease-back-into-exercising-after-giving-birth/)
 - [does pushing a stroller burn more calories](https://parenting.allwomenstalk.com/burn-calories-with-your-baby-and-bond-at-the-same-time/)
-- [The Real Truth on the Benefits of Exercising While...](https://parenting.allwomenstalk.com/does-exercising-during-pregnancy-benefit-your-baby/)
-- [Awesome Tips for Mommys to Be 🤰🤰🤰🤰 to Stay Fit...](https://parenting.allwomenstalk.com/how-to-stay-in-shape-if-you-have-a-baby-on-the-way/)
-- [7 Life Changing Tips for Women Having the Toughest...](https://parenting.allwomenstalk.com/life-changing-tips-for-women-having-the-toughest-pregnancy-ever/)
-- [Things Only New Parents Can Appreciate ...](https://parenting.allwomenstalk.com/things-only-new-parents-can-appreciate/)
-- [7 Tips on Staying Fit during Pregnancy ...](https://allwomenstalk.com/7-tips-on-staying-fit-during-pregnancy/)
-- [8 Smart Ways to Exercise While Pregnant ...](https://parenting.allwomenstalk.com/smart-ways-to-exercise-while-pregnant/)
+- [The Real Truth on the Benefits of Exercising While Pregnant](https://parenting.allwomenstalk.com/does-exercising-during-pregnancy-benefit-your-baby/)
+- [Awesome Tips for Mommys to Be 🤰🤰🤰🤰 to Stay Fit during Pregnancy](https://parenting.allwomenstalk.com/how-to-stay-in-shape-if-you-have-a-baby-on-the-way/)
+- [maximalist eyeshadow avant azure](https://parenting.allwomenstalk.com/sure-fire-ways-to-get-through-a-natural-labor-for-women-who-just-dont-want-their-epidural/)
+- [7 Things to Focus on for Women Who Are Terrified by Their Upcoming Natural Labor](https://parenting.allwomenstalk.com/things-to-focus-on-for-women-who-are-terrified-by-their-upcoming-natural-labor/)
+- [Things Only New Parents Can Appreciate](https://parenting.allwomenstalk.com/things-only-new-parents-can-appreciate/)
+- [7 Life Changing Tips for Women Having the Toughest Pregnancy Ever](https://parenting.allwomenstalk.com/life-changing-tips-for-women-having-the-toughest-pregnancy-ever/)
+- [8 Truths Only Pregnant 🤰🤰🤰🤰 Women Can Relate to](https://parenting.allwomenstalk.com/truths-only-pregnant-women-can-relate-to/)
+- [7 Tips on Staying Fit during Pregnancy](https://allwomenstalk.com/7-tips-on-staying-fit-during-pregnancy/)
+- [8 Smart Ways to Exercise While Pregnant](https://parenting.allwomenstalk.com/smart-ways-to-exercise-while-pregnant/)
 
 ## Site Information
 

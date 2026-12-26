@@ -1,12 +1,12 @@
 ---
-title: "8 Things You Didn't Know about Pregnancy ..."
-description: "It’s Sexy – or Isn’t It?!; Baby Names Suck; The First Trimester is Scariest; You Are Already a Mom; The Pain Starts Early"
+title: "8 Things You Didn't Know about Pregnancy"
+description: "There can’t be many things you didn’t know about pregnancy, right? We’ve all seen it on TV."
 url: "https://parenting.allwomenstalk.com/things-you-didnt-know-about-pregnancy/"
 category: "parenting"
-last_updated: "2026-12-21"
+last_updated: "2021-05-07"
 ---
 
-# 8 Things You Didn't Know about Pregnancy ...
+# 8 Things You Didn't Know about Pregnancy
 
 There can’t be many things you didn’t know about pregnancy, right? We’ve all seen it on TV. Someone gets that "odd" feeling, pees on a stick, feels scared/stressed/happy/shocked, and then the morning sickness starts. Add in the boob growth, huge bumps, scan excitement and that labor always starts in the middle of the night, causing your husband to completely freak out, and the whole thing is almost scripted, right?! Er – it appears not. Here are the top 8 things you didn’t know about pregnancy…
 
@@ -46,18 +46,18 @@ Pregnancy is amazing, and everyone looks back with a smile. But when it’s happ
 
 ## Related Posts
 
+- [how to prepare your body for pregnancy after miscarriage](https://parenting.allwomenstalk.com/tips-for-preparing-to-get-pregnant-after-miscarriage/)
 - [when to start buying maternity clothes](https://money.allwomenstalk.com/ways-to-avoid-buying-maternity-clothes/)
+- [factors to consider when naming a child](https://parenting.allwomenstalk.com/things-to-consider-before-naming-your-baby/)
+- [baby diapers brands](https://parenting.allwomenstalk.com/best-diaper-brands-to-use/)
 - [emotionally ready for a baby](https://parenting.allwomenstalk.com/ways-to-mentally-prepare-for-a-baby/)
+- [can pedicure induce labor](https://parenting.allwomenstalk.com/ways-to-relax-while-pregnant/)
+- [flying while pregnant tips](https://parenting.allwomenstalk.com/tips-for-flying-while-pregnant/)
+- [7 friends drawing](https://lifestyle.allwomenstalk.com/ways-to-stay-connected-with-your-new-mom-friends/)
 - [how to clean newborn toys](https://parenting.allwomenstalk.com/things-to-sterilize-before-you-give-it-to-your-baby/)
 - [mom need a break](https://parenting.allwomenstalk.com/things-dads-can-do-to-give-mom-a-break/)
-- [7 friends drawing](https://lifestyle.allwomenstalk.com/ways-to-stay-connected-with-your-new-mom-friends/)
-- [how to prepare your body for pregnancy after misca...](https://parenting.allwomenstalk.com/tips-for-preparing-to-get-pregnant-after-miscarriage/)
-- [factors to consider when naming a child](https://parenting.allwomenstalk.com/things-to-consider-before-naming-your-baby/)
-- [can pedicure induce labor](https://parenting.allwomenstalk.com/ways-to-relax-while-pregnant/)
-- [baby diapers brands](https://parenting.allwomenstalk.com/best-diaper-brands-to-use/)
-- [flying while pregnant tips](https://parenting.allwomenstalk.com/tips-for-flying-while-pregnant/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [8 of the Worst Reasons to Get Pregnant ...](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [8 of the Worst Reasons to Get Pregnant](https://parenting.allwomenstalk.com/8-of-the-worst-reasons-to-get-pregnant/)
 
 ## Site Information
 
