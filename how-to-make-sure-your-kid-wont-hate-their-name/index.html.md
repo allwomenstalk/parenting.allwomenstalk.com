@@ -3,7 +3,7 @@ title: "How to Make Sure Your Kid Won't Hate Their Name"
 description: "Picking a name for your child is hard work. After all, you don't want to end up giving your bundle of joy a name that will get them made fun of."
 url: "https://parenting.allwomenstalk.com/how-to-make-sure-your-kid-wont-hate-their-name/"
 category: "parenting"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # How to Make Sure Your Kid Won't Hate Their Name
@@ -30,7 +30,8 @@ Television shows and movies have a huge impact on child naming. Of course, “'T
 
 ## 4. 20 Years from Now, when Your Kid Recounts the Origins of Her Name, Will It Be a Happy or Funny Story, or a “here’s Why I’m in Therapy” Story?
 
-[https://media.giphy.com/media/xTiTnBsY2m8imzA4tq/giphy.gif](https://media.giphy.com/media/xTiTnBsY2m8imzA4tq/giphy.gif)
+![20 Years from Now, when Your Kid Recounts the Origins of Her Name, Will It Be a Happy or Funny Story, or a “here’s Why I’m in Therapy” Story?](https://media.giphy.com/media/xTiTnBsY2m8imzA4tq/giphy.gif)
+
 You want your child to be proud of their name. That's why you have to pick something that you know they'd love.
 
 What's your favorite baby name?
