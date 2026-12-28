@@ -3,7 +3,7 @@ title: "Magical Things to do with the Kids on Christmas Eve"
 description: "Christmas Eve is a magical time for kids and it can be just as wonderful for parents as you watch your children experience it."
 url: "https://parenting.allwomenstalk.com/magical-things-to-do-with-the-kids-on-christmas-eve/"
 category: "parenting"
-last_updated: "2023-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Magical Things to do with the Kids on Christmas Eve
@@ -84,7 +84,8 @@ If you are religious or spiritual, take your kids to a service to celebrate your
 
 ## 13. Leave Letters for Santa
 
-[https://media.giphy.com/media/JuPW7DnqoFQVG/giphy.gif](https://media.giphy.com/media/JuPW7DnqoFQVG/giphy.gif)
+![Leave Letters for Santa](https://media.giphy.com/media/JuPW7DnqoFQVG/giphy.gif)
+
 Let your kids write Santa a thank-you letter and leave it with the milk and cookies.
 
 ## 14. See a Show
