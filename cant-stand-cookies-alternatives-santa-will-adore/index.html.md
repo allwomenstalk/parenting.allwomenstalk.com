@@ -3,7 +3,7 @@ title: "Can't Stand Cookies? 7 Alternatives Santa Will Adore"
 description: "Little kids assume that Santa loves to eat cookies, because that's what they've been taught by movies and books."
 url: "https://parenting.allwomenstalk.com/cant-stand-cookies-alternatives-santa-will-adore/"
 category: "parenting"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # Can't Stand Cookies? 7 Alternatives Santa Will Adore
@@ -12,12 +12,14 @@ Little kids assume that Santa loves to eat cookies, because that's what they've 
 
 ## 1. Brownies in Cookie Cutter Shapes
 
-[https://media.giphy.com/media/9JihohFuu1Kik/giphy.gif](https://media.giphy.com/media/9JihohFuu1Kik/giphy.gif)
+![Brownies in Cookie Cutter Shapes](https://media.giphy.com/media/9JihohFuu1Kik/giphy.gif)
+
 If your kids usually like to make cookies, because they get to use cookie cutters, you could make brownies instead this year. After all, you can use those cookie cutters on a plate of brownies just as easily as you would with a plate of cookies. The only difference is that Santa will get a change of pace, and get to eat something a little more scrumptious than usual.
 
 ## 2. Carrots for the Reindeer
 
-[https://media.giphy.com/media/13dLeyfZKjPrFe/giphy.gif](https://media.giphy.com/media/13dLeyfZKjPrFe/giphy.gif)
+![Carrots for the Reindeer](https://media.giphy.com/media/13dLeyfZKjPrFe/giphy.gif)
+
 Everyone focuses on Santa, but no one pays attention to the hard working reindeer. After all, Santa is receiving cookies from millions of kids in a short amount of time. He doesn't need anymore food to fuel him. The reindeer are the ones in need of a snack. Besides, they're the ones that have to fly around. Santa simply has to slide down a chimney.
 
 ## 3. Healthy Muffins
@@ -32,12 +34,14 @@ Everybody loves chocolate, so why wouldn't Santa? If you still have candy left o
 
 ## 5. Fruit
 
-[https://media.giphy.com/media/pYY3gFsEDxjZ6/giphy.gif](https://media.giphy.com/media/pYY3gFsEDxjZ6/giphy.gif)
+![Fruit](https://media.giphy.com/media/pYY3gFsEDxjZ6/giphy.gif)
+
 If you want to encourage your children to eat healthy, then don't tell them that Santa likes cookies. Let them know that even someone as special as Santa enjoys his health food. If they know that their favorite person in the world loves to eat apples and bananas, then they'll be more likely to do the same in the future.
 
 ## 6. Sandwiches
 
-[https://media.giphy.com/media/bQy5hTHy1O5Xy/giphy.gif](https://media.giphy.com/media/bQy5hTHy1O5Xy/giphy.gif)
+![Sandwiches](https://media.giphy.com/media/bQy5hTHy1O5Xy/giphy.gif)
+
 Maybe Santa doesn't want a little snack. Maybe he needs an entire meal in order to have the energy to put all the presents under the tree. Since you can't ask your kids to make a meal on the stove, you can ask them to create a sandwich for Santa. It'll fill his stomach.
 
 ## 7. A Thank You Note
