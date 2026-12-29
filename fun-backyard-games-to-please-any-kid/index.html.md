@@ -1,12 +1,12 @@
 ---
-title: "7 Fun Backyard Games to Please Any Kid"
+title: "8 Fun Backyard Games to Please Any Kid"
 description: "The weather is starting to warm up, so fun backyard games are a must for keeping the little ones entertained."
 url: "https://parenting.allwomenstalk.com/fun-backyard-games-to-please-any-kid/"
 category: "parenting"
 last_updated: "2018-12-07"
 ---
 
-# 7 Fun Backyard Games to Please Any Kid
+# 8 Fun Backyard Games to Please Any Kid
 
 The weather is starting to warm up, so fun backyard games are a must for keeping the little ones entertained. Playing outside is great for kids because it gets their little eyes pried off the television or tablet screen, it gives them a chance to burn some calories and some energy and it encourages them to use their imagination. Sometimes, though, it can be hard to get them started on outdoor fun, so use these fun backyard games to inspire them to have some fun, get some fresh air and do something new.
 
@@ -37,6 +37,10 @@ If you only have two whiny kids to entertain, tug of war is sure to do the trick
 ## 7. Snail’s Pace
 
 This is a fun variation on hopscotch that your kids can play in the driveway. Use sidewalk chalk to draw a spiral. Divide it into squares and put sequential numbers in each space. Each player must hop on one foot from the beginning to the end. If he or she is successful, he or she can write his or her initials in one square. The next player must skip that square. The longer the game goes on, the harder it is to get from the beginning to the end. Talk about fun!
+
+## 8. Bounce Houses
+
+A bounce house can turn an ordinary backyard gathering into an exciting play experience for kids. With plenty of room to jump, bounce, and burn off energy, it offers a fun activity that children can enjoy with friends and siblings. Parents can make birthday parties, family gatherings, or weekend playdates more memorable by adding an inflatable attraction to the backyard. Renting from [Busy Bee Jumpers](https://www.busybeejumpers.com/) is a convenient way to bring extra excitement to outdoor celebrations and give kids another reason to enjoy playing outside.
 
 What’s your favorite backyard game? Would these choices keep your kids entertained?
 
